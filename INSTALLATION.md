@@ -3,7 +3,7 @@
 Durée : environ 10 minutes pour la première installation. **Pour une mise à jour de contenu, une seule étape** (voir plus bas) : le thème crée et met à jour ses pages lui-même, il n'y a plus besoin d'« Outils, Importer ».
 
 ## Fichier à récupérer sur GitHub (dossier `dist/`)
-- `kadence-pascal.zip` : le thème enfant de Kadence, qui contient maintenant à la fois l'habillage (couleurs, polices, en-tête, pied de page, formulaire de contact) **et** le texte des 10 pages du site (Accueil, Documentaires, Films, Défense et sécurité, À propos, LAKELAB, Devis et contact, Mentions légales, Confidentialité, plus une page Thales protégée par mot de passe, à ne publier qu'après validation de Thales).
+- `kadence-pascal.zip` : le thème enfant de Kadence, qui contient maintenant à la fois l'habillage (couleurs, polices, en-tête, pied de page, formulaire de contact) **et** le texte des 20 pages du site (Accueil, Documentaires, Films, Défense et sécurité, À propos, LAKELAB, Devis et contact, Mentions légales, Confidentialité, Prestations, plus les pages du sous-menu « Défense et sécurité » : Industriels (Thales, Arquus, UNAC, Texelis/KNDS France), Médias (Opérationnels, Série Serval) et Histoire (Histoire du 1er RCP)).
 
 Ouvrez le fichier sur GitHub, puis cliquez sur l'icône « Download raw file » (flèche vers le bas, en haut à droite du fichier). S'il s'enregistre sous un autre nom, renommez-le en `kadence-pascal.zip`.
 
