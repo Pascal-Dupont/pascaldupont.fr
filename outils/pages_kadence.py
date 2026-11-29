@@ -610,33 +610,23 @@ def page_defense():
         blocs.append(P.section(video(c['showreel']) + ([P.ligne(c['showreel_legende'], 0.85, DOUX, 0, police=MONO)] if c.get('showreel_legende') else []),
                                padding=(0, 0, 0), padding_bas=(56, 40, 32)))
     blocs.append(P.section([P.chiffres(c['chiffres'])], padding=(16, 16, 8), padding_bas=(72, 56, 40)))
-    hi = c.get('histoire')
-    if hi:
-        fidh = films_par_id()
-        g_h = P.grille([P.carte(fidh[i]) for i in hi['films']], 4)
-        blocs.append(P.section(P.entete_section(hi['surtitre'], hi['titre'], hi['texte'], marge_bas=32) + [g_h, P.boutons(hi['boutons'], marge_haut=36)],
-                               fond=NUIT, ancre='histoire-1er-rcp',
-                               bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': [HEX[LIGNE], 'solid', 1], 'left': ['', '', ''], 'unit': 'px'}]))
     blocs.append(section_cas(P, c['cas']))
     fo = c['formats']
     blocs.append(P.section(P.entete_section(fo['surtitre'], fo['titre'], marge_bas=32) + P.lignes_titre_texte(fo['lignes'], numeros=True)))
-    ind = c['industrie']
-    fid = films_par_id()
-    blocs.append(P.section(P.entete_section(ind['surtitre'], ind['titre'], ind['texte'], marge_bas=32)
-                           + [P.grille([P.carte(fid[i]) for i in ind['films']], 4), P.boutons(ind['boutons'], marge_haut=36)],
-                           padding=(0, 0, 0), padding_bas=(96, 72, 56)))
     if c.get('coulisses'):
         blocs.append(galerie(P, c['coulisses'], 'coulisses'))
-    md = c.get('medias')
-    if md:
-        op, sa = md['operationnels'], md['salons']
-        blocs.append(P.section(P.entete_section(md['surtitre'], md['titre'], md['texte'], marge_bas=32) + [P.chiffres(md['chiffres']),
-            {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-            P.titre(op['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=20), P.grille([P.carte(fid[i]) for i in op['films']], 3),
-            {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-            P.titre(sa['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=12), P.ligne(sa['texte'], 1.0, DOUX, 20, largeur=720),
-            P.grille([P.carte(fid[i]) for i in sa['films']], 4)],
-            ancre='medias-defense', bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': [HEX[LIGNE], 'solid', 1], 'left': ['', '', ''], 'unit': 'px'}]))
+    do = c['domaines']
+    cols_domaines = []
+    for it in do['items']:
+        cols_domaines.append(P.colonne([
+            P.surtitre(it['surtitre'], marge_bas=8), P.titre(it['titre'], 3, taille=(1.9, 1.7, 1.5), marge_bas=12, interligne=1.15),
+            P.ligne(it['texte'], 1.0, DOUX, 16, interligne=1.55),
+            P.ligne('<a href="%s">En savoir plus →</a>' % it['url'], 0.9, TEXTE, 0, liens=(TEXTE, BERET_VIF)),
+        ], borderStyle=[{'top': [HEX[SABLE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}],
+            padding=[20, 0, 0, 0], paddingType='px'))
+    blocs.append(P.section(P.entete_section(do['surtitre'], do['titre'], marge_bas=36)
+                           + [P.rangee(cols_domaines, layout='equal', tablette='row', mobile='row', gouttiere=[40, 32, 0], gouttiere_v=[48, 40, 40], columns=3)],
+                           fond=ARDOISE, ancre='domaines', bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': [HEX[LIGNE], 'solid', 1], 'left': ['', '', ''], 'unit': 'px'}]))
     me, rf = c['methode'], c['references']
     etapes = {'name': 'core/list', 'attributes': {'ordered': True, 'className': 'pd-etapes'},
               'innerBlocks': [{'name': 'core/list-item', 'attributes': {'content': '<strong>%s</strong> %s' % (a, b)}} for a, b in me['etapes']]}
@@ -646,17 +636,10 @@ def page_defense():
     ], layout='equal', gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 40])], fond=ARDOISE,
         bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': [HEX[LIGNE], 'solid', 1], 'left': ['', '', ''], 'unit': 'px'}]))
     se = c['selection']
+    fid = films_par_id()
     grille = P.grille([P.carte(fid[i]) for i in se['films']], 3)
     grille['attributes']['className'] = 'pd-quinconce'
     blocs.append(P.section(P.entete_section(se['surtitre'], se['titre']) + [grille, P.boutons(se['boutons'], marge_haut=40)]))
-    sv = c['serval']
-    blocs.append(P.section(P.entete_section(sv['surtitre'], sv['titre'], sv['texte'], marge_bas=32) + [P.chiffres(sv['chiffres']),
-        {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-        P.rangee([P.colonne(citations(P, sv.get('citations', []))),
-                  P.colonne([P.titre(sv['presse']['titre'], 2, taille=(1.9, 1.75, 1.6), marge_bas=16), P.liste_dates(sv['presse']['lignes'])])],
-                 gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32],
-                 layout='equal')],
-        fond=ARDOISE, ancre='serval', bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}]))
     return c['titre'], blocs
 
 
@@ -688,6 +671,83 @@ def page_thales():
                       [{'name': 'core/spacer', 'attributes': {'height': '56px'}}, P.chiffres(c['chiffres']),
                        {'name': 'core/spacer', 'attributes': {'height': '40px'}}, P.ligne(c['mention'], 0.85, DOUX, 0, police=MONO)], padding=(24, 24, 16), padding_bas=(96, 72, 56))
     return c['titre'], [entete, films]
+
+
+def page_hub(cle):
+    """Page sommaire d'un domaine (Industriels, Médias, Histoire) : intro + une carte par sujet."""
+    P = Page(cle)
+    c = SITE['pages'][cle]
+    entete = P.entete_page(c['entete'])
+    cols = []
+    for it in c['items']:
+        cols.append(P.colonne([
+            P.titre(it['titre'], 2, taille=(1.9, 1.7, 1.5), marge_bas=12, interligne=1.15),
+            P.ligne(it['texte'], 1.0, DOUX, 16, interligne=1.55),
+            P.ligne('<a href="%s">En savoir plus →</a>' % it['url'], 0.9, TEXTE, 0, liens=(TEXTE, BERET_VIF)),
+        ], borderStyle=[{'top': [HEX[SABLE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}],
+            padding=[20, 0, 0, 0], paddingType='px'))
+    n = min(len(cols), 3) or 1
+    corps = P.section([P.rangee(cols, layout='equal', tablette='row' if n >= 2 else 'row', mobile='row', gouttiere=[40, 32, 0], gouttiere_v=[48, 40, 40], columns=n)],
+                      padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_industriel(cle):
+    """Page d'un industriel : intro + un ou plusieurs films réalisés pour lui."""
+    P = Page(cle.replace('/', '-'))
+    c = SITE['pages'][cle]
+    entete = P.entete_page(c['entete'])
+    fid = films_par_id()
+    corps = P.section([P.ligne(c['texte'], 1.0625, DOUX, 32, largeur=720), P.grille([P.carte(fid[i]) for i in c['films']], 3)],
+                      padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_operationnels():
+    P = Page('operationnels')
+    c = SITE['pages']['operationnels']
+    entete = P.entete_page(c['entete'])
+    fid = films_par_id()
+    op, sa = c['operationnels'], c['salons']
+    corps = P.section([P.chiffres(c['chiffres']),
+        {'name': 'core/spacer', 'attributes': {'height': '48px'}},
+        P.titre(op['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=20), P.grille([P.carte(fid[i]) for i in op['films']], 3),
+        {'name': 'core/spacer', 'attributes': {'height': '48px'}},
+        P.titre(sa['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=12), P.ligne(sa['texte'], 1.0, DOUX, 20, largeur=720),
+        P.grille([P.carte(fid[i]) for i in sa['films']], 4)], padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_serie_serval():
+    P = Page('serie-serval')
+    c = SITE['pages']['serie-serval']
+    entete = P.entete_page(c['entete'])
+    corps = P.section([P.chiffres(c['chiffres']),
+        {'name': 'core/spacer', 'attributes': {'height': '48px'}},
+        P.rangee([P.colonne(citations(P, c.get('citations', []))),
+                  P.colonne([P.titre(c['presse']['titre'], 2, taille=(1.9, 1.75, 1.6), marge_bas=16), P.liste_dates(c['presse']['lignes'])])],
+                 gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32], layout='equal')],
+        padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_histoire_1er_rcp():
+    P = Page('histoire-1er-rcp')
+    c = SITE['pages']['histoire-1er-rcp']
+    entete = P.entete_page(c['entete'])
+    fid = films_par_id()
+    corps = P.section([P.grille([P.carte(fid[i]) for i in c['films']], 4), P.boutons(c['boutons'], marge_haut=36)],
+                      padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_prestations():
+    P = Page('prestations')
+    c = SITE['pages']['prestations']
+    entete = P.entete_page(c['entete'])
+    corps = P.section(P.lignes_titre_texte(c['lignes'], numeros=True) + [P.boutons(c['boutons'], marge_haut=36)],
+                      padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
 
 
 def page_documentaires():
@@ -781,6 +841,11 @@ def page_legale(cle):
 PAGES = {
     'accueil': page_accueil, 'documentaires': page_documentaires, 'films': page_films, 'a-propos': page_apropos,
     'defense-et-securite': page_defense, 'thales': page_thales, 'lakelab': page_lakelab, 'contact': page_contact,
+    'industriels': lambda: page_hub('industriels'), 'arquus': lambda: page_industriel('arquus'),
+    'unac': lambda: page_industriel('unac'), 'texelis-knds': lambda: page_industriel('texelis-knds'),
+    'medias-defense': lambda: page_hub('medias-defense'), 'operationnels': page_operationnels, 'serie-serval': page_serie_serval,
+    'histoire': lambda: page_hub('histoire'), 'histoire-1er-rcp': page_histoire_1er_rcp,
+    'prestations': page_prestations,
     'mentions-legales': lambda: page_legale('mentions-legales'), 'confidentialite': lambda: page_legale('confidentialite'),
 }
 

@@ -660,114 +660,6 @@
           }
         ]
       },
-      "industrie": {
-        "surtitre": "Industrie de défense",
-        "titre": "Filmer les matériels et ceux qui les servent",
-        "texte": "Des films de présentation tournés en conditions réelles, au plus près des utilisateurs : le reportage d'Arquus à Milipol 2021 et les films réalisés pour le 1er RCP avec l'UNAC, Texelis (aujourd'hui KNDS France) et Thales.",
-        "films": [
-          "QMFdHoR7FxM",
-          "RCP3",
-          "RCP9",
-          "RCP10"
-        ],
-        "boutons": [
-          {
-            "texte": "Tous les films de défense",
-            "url": "/films/#films-defense",
-            "style": "contour"
-          }
-        ]
-      },
-      "serval": {
-        "surtitre": "Opération Serval · Mali, janvier à avril 2013",
-        "titre": "Une série vue plus de deux millions de fois",
-        "texte": "Mali, janvier à avril 2013 : dix-huit films montés au rythme des opérations, repris par la presse nationale et internationale.",
-        "chiffres": [
-          {
-            "valeur": "2 millions",
-            "texte": "de vues sur YouTube, pour les dix-huit films de la série"
-          },
-          {
-            "valeur": "625 000",
-            "texte": "vues pour « Montée en puissance », le film le plus vu"
-          },
-          {
-            "valeur": "345 000",
-            "texte": "vues pour « Combats dans l'Adrar des Ifhôgas », mis en ligne le 2 mars 2013"
-          },
-          {
-            "valeur": "+ 1 000",
-            "texte": "abonnés et plus de 1 000 partages sur Facebook et Twitter entre le 15 janvier et le 15 mars 2013"
-          }
-        ],
-        "presse": {
-          "titre": "Repris par la presse",
-          "lignes": [
-            [
-              "Le Figaro",
-              "29 janv. et 4 mars"
-            ],
-            [
-              "Ouest-France, Lignes de défense",
-              "29 janv."
-            ],
-            [
-              "La Voix du Nord",
-              "29 janv."
-            ],
-            [
-              "Zone Militaire (Opex 360)",
-              "24 janv., 2 et 28 mars"
-            ],
-            [
-              "The Aviationist (États-Unis)",
-              "28 janv."
-            ],
-            [
-              "Polska Zbrojna (Pologne)",
-              "7 févr., 4 et 27 mars"
-            ],
-            [
-              "Mali Actu",
-              "3 févr., 2 mars"
-            ],
-            [
-              "InfosDéfense",
-              "2 mars"
-            ],
-            [
-              "Sud Ouest",
-              "18 mars"
-            ],
-            [
-              "RP Défense",
-              "25 mars"
-            ],
-            [
-              "Le Parisien",
-              "3 mars"
-            ],
-            [
-              "Midi Libre",
-              "25 janv."
-            ]
-          ]
-        },
-        "citations": [
-          {
-            "texte": "Un très efficace montage vidéo.",
-            "source": "Philippe Chapleau, Lignes de défense (Ouest-France), 29 janvier 2013"
-          },
-          {
-            "texte": "Une vidéo synthétique mais forte, réalisée par le documentariste Pascal Dupont.",
-            "source": "Olivier Berger, Défense globale (La Voix du Nord), 29 janvier 2013"
-          },
-          {
-            "texte": "Deux vidéos, reprises en boucle par les chaînes d'information en continu.",
-            "source": "Le Figaro, 4 mars 2013, à propos de la compilation de 13 minutes sur les combats de l'Adrar des Ifoghas"
-          }
-        ]
-      },
       "cas": {
         "surtitre": "Études de cas",
         "titre": "Sur le terrain, et après",
@@ -787,14 +679,6 @@
             "intervention": "Quatre épisodes, quatre écritures, dont un plan-séquence de près de deux minutes, tournés et montés seul.",
             "resultat": "L'équivalent d'un 52 minutes en une dizaine de jours.",
             "lien": "https://www.youtube.com/playlist?list=PLpV-5U4pNRWlCMZO7UaqWA7eWqIAEeJV3"
-          },
-          {
-            "client": "Fondation Résilience · 2026",
-            "titre": "Classe Défense",
-            "contexte": "Montrer ce que des soldats blessés transmettent à des collégiens de Trappes, le temps d'un séjour dans un chalet d'altitude.",
-            "intervention": "Réalisation d'un documentaire de 26 minutes sans voix off et de six formats courts pour les réseaux.",
-            "resultat": "Plus de 40 000 vues des extraits en une semaine, 59 heures de visionnage du film, des relais du 13e BCA, du collège et de l'UNC.",
-            "lien": "https://www.youtube.com/watch?v=nPQhUB8pEj8"
           }
         ]
       },
@@ -837,59 +721,29 @@
           }
         ]
       },
-      "histoire": {
-        "surtitre": "Mémoire du 1er RCP",
-        "titre": "L'histoire du régiment, en chapitres",
-        "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production.",
-        "films": [
-          "RCP5",
-          "RCP6",
-          "RCP7",
-          "RCP4"
-        ],
-        "boutons": [
+      "domaines": {
+        "surtitre": "Défense et sécurité",
+        "titre": "Trois façons d'y contribuer",
+        "items": [
           {
-            "texte": "Toute la mémoire combattante",
-            "url": "/films/#films-memoire",
-            "style": "contour"
-          }
-        ]
-      },
-      "medias": {
-        "surtitre": "Salons et médias de défense",
-        "titre": "Collaborations avec les médias de défense",
-        "texte": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012.",
-        "chiffres": [
-          {
-            "valeur": "139 000",
-            "texte": "vues pour le film sur la frégate de défense et d'intervention de Naval Group"
+            "surtitre": "Industrie de défense",
+            "titre": "Industriels",
+            "texte": "Des films réalisés pour les industriels eux-mêmes : Thales, Arquus, l'UNAC et Texelis (KNDS France).",
+            "url": "/industriels/"
           },
           {
-            "valeur": "Depuis 2012",
-            "texte": "des captations à Eurosatory, pour la presse spécialisée"
+            "surtitre": "Salons et presse spécialisée",
+            "titre": "Médias",
+            "texte": "Des collaborations avec les médias du secteur défense : Opérationnels, et la série sur l'opération Serval.",
+            "url": "/medias-defense/"
+          },
+          {
+            "surtitre": "Mémoire combattante",
+            "titre": "Histoire",
+            "texte": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.",
+            "url": "/histoire/"
           }
-        ],
-        "operationnels": {
-          "titre": "Pour le magazine Opérationnels",
-          "films": [
-            "M9cVuGh9AEg",
-            "zrM2IovBxd8",
-            "rkVNQGSf9tE",
-            "cdmiJ98rPck",
-            "ygB4SjvIGg0"
-          ]
-        },
-        "salons": {
-          "titre": "Entretiens et captations de salon",
-          "texte": "Dont deux entretiens avec le dirigeant de PGM Précision, le fabricant du fusil Hécate II que j'ai pu côtoyer sur le terrain, en Côte d'Ivoire.",
-          "films": [
-            "ypQIBmMxru8",
-            "ZU_uP_fc4fY",
-            "F8hEzZFJXyI",
-            "XHaB_xejsi0",
-            "n7ahiCbSb0E"
-          ]
-        }
+        ]
       }
     },
     "lakelab": {
@@ -1209,6 +1063,302 @@
           }
         ]
       }
+    },
+    "industriels": {
+      "titre": "Industriels",
+      "entete": {
+        "surtitre": "Défense et sécurité",
+        "titre": "Industriels",
+        "texte": "Des films de présentation tournés en conditions réelles, au plus près des utilisateurs : le reportage d'Arquus à Milipol 2021 et les films réalisés pour le 1er RCP avec l'UNAC, Texelis (aujourd'hui KNDS France) et Thales."
+      },
+      "items": [
+        {
+          "titre": "Thales",
+          "texte": "Des films réalisés avec le 1er RCP dans le cadre du partenariat initié avec Thales, et des films de présentation de matériels pour TDA Armements, aujourd'hui Thales.",
+          "url": "/thales/"
+        },
+        {
+          "titre": "Arquus",
+          "texte": "Un reportage tourné à Milipol 2021, pour OPS TV, à l'occasion d'une présentation d'Arquus.",
+          "url": "/arquus/"
+        },
+        {
+          "titre": "UNAC",
+          "texte": "Un film issu du partenariat entre l'UNAC et le 1er RCP, sur la section robotique et renseignement du régiment.",
+          "url": "/unac/"
+        },
+        {
+          "titre": "Texelis / KNDS France",
+          "texte": "Un film court tourné lors du camp régimentaire 2025, dans le cadre du partenariat avec Texelis.",
+          "url": "/texelis-knds/"
+        }
+      ]
+    },
+    "arquus": {
+      "titre": "Arquus",
+      "entete": {
+        "surtitre": "Défense et sécurité · Industriels",
+        "titre": "Arquus",
+        "texte": "Un reportage tourné à Milipol 2021, pour OPS TV."
+      },
+      "texte": "Reportage réalisé à l'occasion d'une présentation d'Arquus à Milipol 2021, pour OPS TV, tourné en 4K.",
+      "films": [
+        "QMFdHoR7FxM"
+      ]
+    },
+    "unac": {
+      "titre": "UNAC",
+      "entete": {
+        "surtitre": "Défense et sécurité · Industriels",
+        "titre": "UNAC",
+        "texte": "Un film issu du partenariat entre l'UNAC et le 1er régiment de chasseurs parachutistes."
+      },
+      "texte": "Film réalisé avec le 1er RCP, sur la section robotique et renseignement du régiment, dans le cadre du partenariat entre l'UNAC et le régiment.",
+      "films": [
+        "RCP3"
+      ]
+    },
+    "texelis-knds": {
+      "titre": "Texelis / KNDS France",
+      "entete": {
+        "surtitre": "Défense et sécurité · Industriels",
+        "titre": "Texelis / KNDS France",
+        "texte": "Un film court tourné lors du camp régimentaire 2025, dans le cadre du partenariat avec Texelis."
+      },
+      "texte": "Film court réalisé avec le 1er RCP lors du camp régimentaire 2025, dans le cadre du partenariat avec Texelis, aujourd'hui KNDS France.",
+      "films": [
+        "RCP9"
+      ]
+    },
+    "medias-defense": {
+      "titre": "Médias",
+      "entete": {
+        "surtitre": "Défense et sécurité",
+        "titre": "Médias",
+        "texte": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012."
+      },
+      "items": [
+        {
+          "titre": "Opérationnels",
+          "texte": "La relance du canal audiovisuel du magazine, et des captations de salon depuis 2012.",
+          "url": "/operationnels/"
+        },
+        {
+          "titre": "Série Serval",
+          "texte": "Mali, 2013 : dix-huit films repris par la presse nationale et internationale.",
+          "url": "/serie-serval/"
+        }
+      ]
+    },
+    "operationnels": {
+      "titre": "Opérationnels",
+      "entete": {
+        "surtitre": "Défense et sécurité · Médias",
+        "titre": "Opérationnels",
+        "texte": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012."
+      },
+      "chiffres": [
+        {
+          "valeur": "139 000",
+          "texte": "vues pour le film sur la frégate de défense et d'intervention de Naval Group"
+        },
+        {
+          "valeur": "Depuis 2012",
+          "texte": "des captations à Eurosatory, pour la presse spécialisée"
+        }
+      ],
+      "operationnels": {
+        "titre": "Pour le magazine Opérationnels",
+        "films": [
+          "M9cVuGh9AEg",
+          "zrM2IovBxd8",
+          "rkVNQGSf9tE",
+          "cdmiJ98rPck",
+          "ygB4SjvIGg0"
+        ]
+      },
+      "salons": {
+        "titre": "Entretiens et captations de salon",
+        "texte": "Dont deux entretiens avec le dirigeant de PGM Précision, le fabricant du fusil Hécate II que j'ai pu côtoyer sur le terrain, en Côte d'Ivoire.",
+        "films": [
+          "ypQIBmMxru8",
+          "ZU_uP_fc4fY",
+          "F8hEzZFJXyI",
+          "XHaB_xejsi0",
+          "n7ahiCbSb0E"
+        ]
+      }
+    },
+    "serie-serval": {
+      "titre": "Série Serval",
+      "entete": {
+        "surtitre": "Défense et sécurité · Médias",
+        "titre": "Une série vue plus de deux millions de fois",
+        "texte": "Mali, janvier à avril 2013 : dix-huit films montés au rythme des opérations, repris par la presse nationale et internationale."
+      },
+      "chiffres": [
+        {
+          "valeur": "2 millions",
+          "texte": "de vues sur YouTube, pour les dix-huit films de la série"
+        },
+        {
+          "valeur": "625 000",
+          "texte": "vues pour « Montée en puissance », le film le plus vu"
+        },
+        {
+          "valeur": "345 000",
+          "texte": "vues pour « Combats dans l'Adrar des Ifhôgas », mis en ligne le 2 mars 2013"
+        },
+        {
+          "valeur": "+ 1 000",
+          "texte": "abonnés et plus de 1 000 partages sur Facebook et Twitter entre le 15 janvier et le 15 mars 2013"
+        }
+      ],
+      "presse": {
+        "titre": "Repris par la presse",
+        "lignes": [
+          [
+            "Le Figaro",
+            "29 janv. et 4 mars"
+          ],
+          [
+            "Ouest-France, Lignes de défense",
+            "29 janv."
+          ],
+          [
+            "La Voix du Nord",
+            "29 janv."
+          ],
+          [
+            "Zone Militaire (Opex 360)",
+            "24 janv., 2 et 28 mars"
+          ],
+          [
+            "The Aviationist (États-Unis)",
+            "28 janv."
+          ],
+          [
+            "Polska Zbrojna (Pologne)",
+            "7 févr., 4 et 27 mars"
+          ],
+          [
+            "Mali Actu",
+            "3 févr., 2 mars"
+          ],
+          [
+            "InfosDéfense",
+            "2 mars"
+          ],
+          [
+            "Sud Ouest",
+            "18 mars"
+          ],
+          [
+            "RP Défense",
+            "25 mars"
+          ],
+          [
+            "Le Parisien",
+            "3 mars"
+          ],
+          [
+            "Midi Libre",
+            "25 janv."
+          ]
+        ]
+      },
+      "citations": [
+        {
+          "texte": "Un très efficace montage vidéo.",
+          "source": "Philippe Chapleau, Lignes de défense (Ouest-France), 29 janvier 2013"
+        },
+        {
+          "texte": "Une vidéo synthétique mais forte, réalisée par le documentariste Pascal Dupont.",
+          "source": "Olivier Berger, Défense globale (La Voix du Nord), 29 janvier 2013"
+        },
+        {
+          "texte": "Deux vidéos, reprises en boucle par les chaînes d'information en continu.",
+          "source": "Le Figaro, 4 mars 2013, à propos de la compilation de 13 minutes sur les combats de l'Adrar des Ifoghas"
+        }
+      ]
+    },
+    "histoire": {
+      "titre": "Histoire",
+      "entete": {
+        "surtitre": "Défense et sécurité",
+        "titre": "Histoire",
+        "texte": "La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes, et d'autres travaux à venir."
+      },
+      "items": [
+        {
+          "titre": "L'histoire du régiment, en chapitres",
+          "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production.",
+          "url": "/histoire-1er-rcp/"
+        }
+      ]
+    },
+    "histoire-1er-rcp": {
+      "titre": "Histoire du 1er RCP",
+      "entete": {
+        "surtitre": "Mémoire du 1er RCP",
+        "titre": "L'histoire du régiment, en chapitres",
+        "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production."
+      },
+      "films": [
+        "RCP5",
+        "RCP6",
+        "RCP7",
+        "RCP4"
+      ],
+      "boutons": [
+        {
+          "texte": "Toute la mémoire combattante",
+          "url": "/films/#films-memoire",
+          "style": "contour"
+        }
+      ]
+    },
+    "prestations": {
+      "titre": "Prestations",
+      "entete": {
+        "surtitre": "Pour les institutions et les entreprises",
+        "titre": "Prestations",
+        "texte": "Le regard d'un documentariste au service de vos projets, avec une attention particulière pour la défense et la sécurité."
+      },
+      "lignes": [
+        {
+          "titre": "Films institutionnels et documentaires",
+          "texte": "Du repérage à la livraison. <strong>Références : 1er RCP, Fondation Résilience, FA3R.</strong> Un récit sobre, fidèle à ceux que l'on filme."
+        },
+        {
+          "titre": "Portraits filmés",
+          "texte": "Recueillir la parole d'un témoin, d'un chef, d'une équipe, et la mettre en images pour durer."
+        },
+        {
+          "titre": "Captation d'événements",
+          "texte": "Salons, journées portes ouvertes, cérémonies, exercices : tourner sur le vif et monter vite."
+        },
+        {
+          "titre": "Stratégie et communication",
+          "texte": "Définir ce qu'il faut montrer, à qui, et sur quels supports, avant de tourner."
+        },
+        {
+          "titre": "Montage et post-production",
+          "texte": "Montage, étalonnage et sous-titrage de vos propres images."
+        }
+      ],
+      "boutons": [
+        {
+          "texte": "Demander un devis",
+          "url": "/contact/",
+          "style": "plein"
+        },
+        {
+          "texte": "Défense et sécurité",
+          "url": "/defense-et-securite/",
+          "style": "contour"
+        }
+      ]
     }
   },
   "films": {

@@ -258,22 +258,15 @@ function pd_synchroniser_pages() {
 	return $resultat;
 }
 
-function pd_creer_menu( $nom, $elements ) {
-	$menu = wp_get_nav_menu_object( $nom );
-	if ( $menu ) {
-		wp_delete_nav_menu( $menu->term_id );
-	}
-	$menu_id = wp_create_nav_menu( $nom );
-	if ( is_wp_error( $menu_id ) ) {
-		return 0;
-	}
+function pd_ajouter_elements_menu( $menu_id, $elements, $parent_id = 0 ) {
 	foreach ( $elements as $element ) {
 		if ( array_key_exists( 'page', $element ) && empty( $element['page'] ) ) {
 			continue; // page absente (supprimée) : pas d'entrée de menu
 		}
 		$classes = isset( $element['classes'] ) ? $element['classes'] : '';
+		$item_id = 0;
 		if ( ! empty( $element['page'] ) ) {
-			wp_update_nav_menu_item(
+			$item_id = wp_update_nav_menu_item(
 				$menu_id,
 				0,
 				array(
@@ -283,10 +276,11 @@ function pd_creer_menu( $nom, $elements ) {
 					'menu-item-type'      => 'post_type',
 					'menu-item-status'    => 'publish',
 					'menu-item-classes'   => $classes,
+					'menu-item-parent-id' => $parent_id,
 				)
 			);
 		} elseif ( ! empty( $element['url'] ) ) {
-			wp_update_nav_menu_item(
+			$item_id = wp_update_nav_menu_item(
 				$menu_id,
 				0,
 				array(
@@ -295,15 +289,31 @@ function pd_creer_menu( $nom, $elements ) {
 					'menu-item-type'    => 'custom',
 					'menu-item-status'  => 'publish',
 					'menu-item-classes' => $classes,
+					'menu-item-parent-id' => $parent_id,
 				)
 			);
 		}
+		if ( $item_id && ! is_wp_error( $item_id ) && ! empty( $element['enfants'] ) ) {
+			pd_ajouter_elements_menu( $menu_id, $element['enfants'], $item_id );
+		}
 	}
+}
+
+function pd_creer_menu( $nom, $elements ) {
+	$menu = wp_get_nav_menu_object( $nom );
+	if ( $menu ) {
+		wp_delete_nav_menu( $menu->term_id );
+	}
+	$menu_id = wp_create_nav_menu( $nom );
+	if ( is_wp_error( $menu_id ) ) {
+		return 0;
+	}
+	pd_ajouter_elements_menu( $menu_id, $elements );
 	return (int) $menu_id;
 }
 
 // Changer cette valeur à chaque nouvel envoi des pages : le réglage automatique (accueil, menus) est alors refait.
-const PD_VERSION_INSTALLATION = '3.1.0';
+const PD_VERSION_INSTALLATION = '3.2.0';
 
 function pd_installer_site() {
 	$p = pd_synchroniser_pages(); // crée ou met à jour chaque page à partir du thème ; voir plus haut
@@ -349,7 +359,37 @@ function pd_installer_site() {
 		array(
 			array( 'titre' => 'Documentaires', 'page' => $p['documentaires'] ),
 			array( 'titre' => 'Films', 'page' => $p['films'] ),
-			array( 'titre' => 'Défense et sécurité', 'page' => $p['defense-et-securite'] ),
+			array(
+				'titre'    => 'Défense et sécurité',
+				'page'     => $p['defense-et-securite'],
+				'enfants'  => array(
+					array(
+						'titre'   => 'Industriels',
+						'page'    => $p['industriels'],
+						'enfants' => array(
+							array( 'titre' => 'Thales', 'page' => $p['thales'] ),
+							array( 'titre' => 'Arquus', 'page' => $p['arquus'] ),
+							array( 'titre' => 'UNAC', 'page' => $p['unac'] ),
+							array( 'titre' => 'Texelis / KNDS France', 'page' => $p['texelis-knds'] ),
+						),
+					),
+					array(
+						'titre'   => 'Médias',
+						'page'    => $p['medias-defense'],
+						'enfants' => array(
+							array( 'titre' => 'Opérationnels', 'page' => $p['operationnels'] ),
+							array( 'titre' => 'Série Serval', 'page' => $p['serie-serval'] ),
+						),
+					),
+					array(
+						'titre'   => 'Histoire',
+						'page'    => $p['histoire'],
+						'enfants' => array(
+							array( 'titre' => 'Histoire du 1er RCP', 'page' => $p['histoire-1er-rcp'] ),
+						),
+					),
+				),
+			),
 			array( 'titre' => 'À propos', 'page' => $p['a-propos'] ),
 			array( 'titre' => 'LAKELAB', 'page' => $p['lakelab'] ),
 			array( 'titre' => 'Devis', 'page' => $p['contact'], 'classes' => 'pd-menu-devis' ),
@@ -358,7 +398,7 @@ function pd_installer_site() {
 	$pied = pd_creer_menu(
 		'Pied de page',
 		array(
-			array( 'titre' => 'Prestations', 'url' => '/#prestations', 'classes' => 'pd-ancre' ),
+			array( 'titre' => 'Prestations', 'page' => $p['prestations'] ),
 			array( 'titre' => 'Mentions légales', 'page' => $p['mentions-legales'] ),
 			array( 'titre' => 'Confidentialité', 'page' => $p['confidentialite'] ),
 		)
