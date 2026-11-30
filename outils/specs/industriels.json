@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/defense-et-securite/\">← Défense et sécurité</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-industriels-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Défense et sécurité",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-industriels-h1"
+        "uniqueID": "pd-industriels-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-industriels-h2"
+        "uniqueID": "pd-industriels-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-industriels-h3"
+        "uniqueID": "pd-industriels-h4"
        }
       }
      ]
@@ -322,7 +353,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h4"
+            "uniqueID": "pd-industriels-h5"
            }
           },
           {
@@ -350,7 +381,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h5"
+            "uniqueID": "pd-industriels-h6"
            }
           },
           {
@@ -381,7 +412,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-industriels-h6"
+            "uniqueID": "pd-industriels-h7"
            }
           }
          ]
@@ -459,7 +490,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h7"
+            "uniqueID": "pd-industriels-h8"
            }
           },
           {
@@ -487,7 +518,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h8"
+            "uniqueID": "pd-industriels-h9"
            }
           },
           {
@@ -518,7 +549,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-industriels-h9"
+            "uniqueID": "pd-industriels-h10"
            }
           }
          ]
@@ -596,7 +627,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h10"
+            "uniqueID": "pd-industriels-h11"
            }
           },
           {
@@ -624,7 +655,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h11"
+            "uniqueID": "pd-industriels-h12"
            }
           },
           {
@@ -655,7 +686,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-industriels-h12"
+            "uniqueID": "pd-industriels-h13"
            }
           }
          ]
@@ -733,7 +764,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h13"
+            "uniqueID": "pd-industriels-h14"
            }
           },
           {
@@ -761,7 +792,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-industriels-h14"
+            "uniqueID": "pd-industriels-h15"
            }
           },
           {
@@ -792,7 +823,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-industriels-h15"
+            "uniqueID": "pd-industriels-h16"
            }
           }
          ]
@@ -803,5 +834,6 @@
     }
    ]
   }
- ]
+ ],
+ "excerpt": "Des films réalisés pour les industriels de la défense eux-mêmes : Thales, Arquus, l'UNAC et Texelis (KNDS France)."
 }

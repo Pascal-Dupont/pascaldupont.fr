@@ -2351,7 +2351,7 @@
             "boutons": [
               {
                 "texte": "Lire l'histoire de la série",
-                "url": "/defense-et-securite/#serval",
+                "url": "/serie-serval/",
                 "style": "contour"
               }
             ]
@@ -2583,6 +2583,16 @@
     "lakelab": "LAKELAB est la contraction de « FabLab » et de « lac » : un laboratoire d'expérimentation au bord de l'eau. Lucile et moi y menons nos recherches en photographie, cinéma, musique et culture en général.",
     "contact": "Un film, un portrait, une captation ? Décrivez-moi votre idée, je vous réponds personnellement.",
     "thales": "Films de présentation réalisés avec Thales et avec le 1er RCP.",
-    "documentaires": "Documentaires d'auteur pour la télévision et pour les fondations : Classe Défense, La nuit leur appartient, Chroniques du 93, Voix d'Amazonie, portraits d'anciens."
+    "documentaires": "Documentaires d'auteur pour la télévision et pour les fondations : Classe Défense, La nuit leur appartient, Chroniques du 93, Voix d'Amazonie, portraits d'anciens.",
+    "industriels": "Des films réalisés pour les industriels de la défense eux-mêmes : Thales, Arquus, l'UNAC et Texelis (KNDS France).",
+    "arquus": "Un reportage tourné à Milipol 2021, pour OPS TV, à l'occasion d'une présentation d'Arquus.",
+    "unac": "Un film issu du partenariat entre l'UNAC et le 1er régiment de chasseurs parachutistes.",
+    "texelis-knds": "Un film tourné avec le 1er RCP, dans le cadre du partenariat avec Texelis, aujourd'hui KNDS France.",
+    "medias-defense": "Collaborations avec les médias de la défense : le magazine Opérationnels et la série sur l'opération Serval.",
+    "operationnels": "Films réalisés pour le magazine Opérationnels, et captations de salon depuis 2012.",
+    "serie-serval": "Mali, 2013 : dix-huit films sur l'opération Serval, vus plus de deux millions de fois et repris par la presse.",
+    "histoire": "La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes et des entretiens avec des vétérans.",
+    "histoire-1er-rcp": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.",
+    "prestations": "Films institutionnels et documentaires, portraits, captations d'événements, stratégie et communication."
   }
 }

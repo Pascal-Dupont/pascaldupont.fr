@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/defense-et-securite/\">← Défense et sécurité</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-medias-defense-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Défense et sécurité",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-medias-defense-h1"
+        "uniqueID": "pd-medias-defense-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-medias-defense-h2"
+        "uniqueID": "pd-medias-defense-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-medias-defense-h3"
+        "uniqueID": "pd-medias-defense-h4"
        }
       }
      ]
@@ -322,7 +353,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-medias-defense-h4"
+            "uniqueID": "pd-medias-defense-h5"
            }
           },
           {
@@ -350,7 +381,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-medias-defense-h5"
+            "uniqueID": "pd-medias-defense-h6"
            }
           },
           {
@@ -381,7 +412,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-medias-defense-h6"
+            "uniqueID": "pd-medias-defense-h7"
            }
           }
          ]
@@ -459,7 +490,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-medias-defense-h7"
+            "uniqueID": "pd-medias-defense-h8"
            }
           },
           {
@@ -487,7 +518,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-medias-defense-h8"
+            "uniqueID": "pd-medias-defense-h9"
            }
           },
           {
@@ -518,7 +549,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-medias-defense-h9"
+            "uniqueID": "pd-medias-defense-h10"
            }
           }
          ]
@@ -529,5 +560,6 @@
     }
    ]
   }
- ]
+ ],
+ "excerpt": "Collaborations avec les médias de la défense : le magazine Opérationnels et la série sur l'opération Serval."
 }

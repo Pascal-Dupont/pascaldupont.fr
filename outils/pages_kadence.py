@@ -643,10 +643,16 @@ def page_defense():
     return c['titre'], blocs
 
 
+def avec_retour(e, texte, url):
+    e = dict(e)
+    e['retour'] = {'texte': texte, 'url': url}
+    return e
+
+
 def page_thales():
     P = Page('thales')
     c = SITE['pages']['thales']
-    entete = P.entete_page(c['entete'])
+    entete = P.entete_page(avec_retour(c['entete'], '← Industriels', '/industriels/'))
     logo = {'name': 'core/group', 'attributes': {'layout': {'type': 'constrained'}, 'style': {'spacing': {'margin': {'bottom': '32px'}}}},
             'innerBlocks': [{'name': 'core/image', 'attributes': {'url': LOGOS + 'thales-transparent-blanc.png', 'alt': 'Logo Thales', 'width': '300px', 'sizeSlug': 'full'}}]}
     fid = films_par_id()
@@ -673,11 +679,17 @@ def page_thales():
     return c['titre'], [entete, films]
 
 
+RETOUR_HUB = {'industriels': ('← Défense et sécurité', '/defense-et-securite/'), 'medias-defense': ('← Défense et sécurité', '/defense-et-securite/')}
+
+
 def page_hub(cle):
     """Page sommaire d'un domaine (Industriels, Médias, Histoire) : intro + une carte par sujet."""
     P = Page(cle)
     c = SITE['pages'][cle]
-    entete = P.entete_page(c['entete'])
+    e = c['entete']
+    if cle in RETOUR_HUB:
+        e = avec_retour(e, *RETOUR_HUB[cle])
+    entete = P.entete_page(e)
     cols = []
     for it in c['items']:
         cols.append(P.colonne([
@@ -696,9 +708,10 @@ def page_industriel(cle):
     """Page d'un industriel : intro + un ou plusieurs films réalisés pour lui."""
     P = Page(cle.replace('/', '-'))
     c = SITE['pages'][cle]
-    entete = P.entete_page(c['entete'])
+    entete = P.entete_page(avec_retour(c['entete'], '← Industriels', '/industriels/'))
     fid = films_par_id()
-    corps = P.section([P.ligne(c['texte'], 1.0625, DOUX, 32, largeur=720), P.grille([P.carte(fid[i]) for i in c['films']], 3)],
+    n = min(max(len(c['films']), 2), 3)
+    corps = P.section([P.ligne(c['texte'], 1.0625, DOUX, 32, largeur=720), P.grille([P.carte(fid[i]) for i in c['films']], n)],
                       padding=(24, 24, 16), padding_bas=(96, 72, 56))
     return c['titre'], [entete, corps]
 
@@ -706,7 +719,7 @@ def page_industriel(cle):
 def page_operationnels():
     P = Page('operationnels')
     c = SITE['pages']['operationnels']
-    entete = P.entete_page(c['entete'])
+    entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
     fid = films_par_id()
     op, sa = c['operationnels'], c['salons']
     corps = P.section([P.chiffres(c['chiffres']),
@@ -721,7 +734,7 @@ def page_operationnels():
 def page_serie_serval():
     P = Page('serie-serval')
     c = SITE['pages']['serie-serval']
-    entete = P.entete_page(c['entete'])
+    entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
     bas = [{'name': 'core/spacer', 'attributes': {'height': '40px'}}, P.ligne(c['mention'], 0.85, DOUX, 0, police=MONO)] if c.get('mention') else []
     corps = P.section([P.chiffres(c['chiffres']),
         {'name': 'core/spacer', 'attributes': {'height': '48px'}},
@@ -735,7 +748,7 @@ def page_serie_serval():
 def page_histoire_1er_rcp():
     P = Page('histoire-1er-rcp')
     c = SITE['pages']['histoire-1er-rcp']
-    entete = P.entete_page(c['entete'])
+    entete = P.entete_page(avec_retour(c['entete'], '← Histoire', '/histoire/'))
     fid = films_par_id()
     corps = P.section([P.grille([P.carte(fid[i]) for i in c['films']], 4), P.boutons(c['boutons'], marge_haut=36)],
                       padding=(24, 24, 16), padding_bas=(96, 72, 56))

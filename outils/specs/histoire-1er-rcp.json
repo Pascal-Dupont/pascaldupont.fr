@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/histoire/\">← Histoire</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-histoire-1er-rcp-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Mémoire du 1er RCP",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-histoire-1er-rcp-h1"
+        "uniqueID": "pd-histoire-1er-rcp-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-histoire-1er-rcp-h2"
+        "uniqueID": "pd-histoire-1er-rcp-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-histoire-1er-rcp-h3"
+        "uniqueID": "pd-histoire-1er-rcp-h4"
        }
       }
      ]
@@ -295,7 +326,7 @@
             "link": "https://www.instagram.com/reel/DTN6GFljSIT/",
             "linkTarget": true,
             "linkTitle": "Voir « Histoire du régiment, chapitre 1 » (nouvel onglet)",
-            "uniqueID": "pd-histoire-1er-rcp-h4"
+            "uniqueID": "pd-histoire-1er-rcp-h5"
            }
           },
           {
@@ -329,7 +360,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h5"
+            "uniqueID": "pd-histoire-1er-rcp-h6"
            }
           },
           {
@@ -365,7 +396,7 @@
             "linkStyle": "hover_underline",
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
-            "uniqueID": "pd-histoire-1er-rcp-h6"
+            "uniqueID": "pd-histoire-1er-rcp-h7"
            }
           },
           {
@@ -393,7 +424,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h7"
+            "uniqueID": "pd-histoire-1er-rcp-h8"
            }
           },
           {
@@ -424,7 +455,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-histoire-1er-rcp-h8"
+            "uniqueID": "pd-histoire-1er-rcp-h9"
            }
           }
          ]
@@ -468,7 +499,7 @@
             "link": "https://www.instagram.com/reel/DVBzyCXjRPe/",
             "linkTarget": true,
             "linkTitle": "Voir « Histoire du régiment, chapitre 2 » (nouvel onglet)",
-            "uniqueID": "pd-histoire-1er-rcp-h9"
+            "uniqueID": "pd-histoire-1er-rcp-h10"
            }
           },
           {
@@ -502,7 +533,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h10"
+            "uniqueID": "pd-histoire-1er-rcp-h11"
            }
           },
           {
@@ -538,7 +569,7 @@
             "linkStyle": "hover_underline",
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
-            "uniqueID": "pd-histoire-1er-rcp-h11"
+            "uniqueID": "pd-histoire-1er-rcp-h12"
            }
           },
           {
@@ -566,7 +597,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h12"
+            "uniqueID": "pd-histoire-1er-rcp-h13"
            }
           },
           {
@@ -597,7 +628,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-histoire-1er-rcp-h13"
+            "uniqueID": "pd-histoire-1er-rcp-h14"
            }
           }
          ]
@@ -641,7 +672,7 @@
             "link": "https://www.instagram.com/reel/DZc5SQ1tEOr/",
             "linkTarget": true,
             "linkTitle": "Voir « Histoire du régiment, chapitre 3 » (nouvel onglet)",
-            "uniqueID": "pd-histoire-1er-rcp-h14"
+            "uniqueID": "pd-histoire-1er-rcp-h15"
            }
           },
           {
@@ -675,7 +706,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h15"
+            "uniqueID": "pd-histoire-1er-rcp-h16"
            }
           },
           {
@@ -711,7 +742,7 @@
             "linkStyle": "hover_underline",
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
-            "uniqueID": "pd-histoire-1er-rcp-h16"
+            "uniqueID": "pd-histoire-1er-rcp-h17"
            }
           },
           {
@@ -739,7 +770,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h17"
+            "uniqueID": "pd-histoire-1er-rcp-h18"
            }
           },
           {
@@ -770,7 +801,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-histoire-1er-rcp-h18"
+            "uniqueID": "pd-histoire-1er-rcp-h19"
            }
           }
          ]
@@ -814,7 +845,7 @@
             "link": "https://www.instagram.com/reel/DS0Fuk-DXkT/",
             "linkTarget": true,
             "linkTitle": "Voir « Les 80 ans de Jebsheim » (nouvel onglet)",
-            "uniqueID": "pd-histoire-1er-rcp-h19"
+            "uniqueID": "pd-histoire-1er-rcp-h20"
            }
           },
           {
@@ -848,7 +879,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h20"
+            "uniqueID": "pd-histoire-1er-rcp-h21"
            }
           },
           {
@@ -884,7 +915,7 @@
             "linkStyle": "hover_underline",
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
-            "uniqueID": "pd-histoire-1er-rcp-h21"
+            "uniqueID": "pd-histoire-1er-rcp-h22"
            }
           },
           {
@@ -912,7 +943,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-histoire-1er-rcp-h22"
+            "uniqueID": "pd-histoire-1er-rcp-h23"
            }
           },
           {
@@ -943,7 +974,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-histoire-1er-rcp-h23"
+            "uniqueID": "pd-histoire-1er-rcp-h24"
            }
           }
          ]
@@ -1099,5 +1130,6 @@
     }
    ]
   }
- ]
+ ],
+ "excerpt": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre."
 }

@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/industriels/\">← Industriels</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-texelis-knds-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Défense et sécurité · Industriels",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-texelis-knds-h1"
+        "uniqueID": "pd-texelis-knds-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-texelis-knds-h2"
+        "uniqueID": "pd-texelis-knds-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-texelis-knds-h3"
+        "uniqueID": "pd-texelis-knds-h4"
        }
       }
      ]
@@ -169,7 +200,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-texelis-knds-7-s",
+    "uniqueID": "pd-texelis-knds-6-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -203,7 +234,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-texelis-knds-8-c",
+      "uniqueID": "pd-texelis-knds-7-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -244,15 +275,15 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-texelis-knds-h4"
+        "uniqueID": "pd-texelis-knds-h5"
        }
       },
       {
        "name": "kadence/rowlayout",
        "attributes": {
-        "uniqueID": "pd-texelis-knds-6-r",
+        "uniqueID": "pd-texelis-knds-5-r",
         "kbVersion": 2,
-        "columns": 3,
+        "columns": 2,
         "colLayout": "equal",
         "mobileLayout": "row",
         "padding": [
@@ -329,7 +360,7 @@
             "link": "https://www.instagram.com/reel/DTnqKLuDc5q/",
             "linkTarget": true,
             "linkTitle": "Voir « Camp régimentaire 2025 » (nouvel onglet)",
-            "uniqueID": "pd-texelis-knds-h5"
+            "uniqueID": "pd-texelis-knds-h6"
            }
           },
           {
@@ -363,7 +394,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-texelis-knds-h6"
+            "uniqueID": "pd-texelis-knds-h7"
            }
           },
           {
@@ -399,7 +430,7 @@
             "linkStyle": "hover_underline",
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
-            "uniqueID": "pd-texelis-knds-h7"
+            "uniqueID": "pd-texelis-knds-h8"
            }
           },
           {
@@ -427,7 +458,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-texelis-knds-h8"
+            "uniqueID": "pd-texelis-knds-h9"
            }
           },
           {
@@ -458,7 +489,7 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-texelis-knds-h9"
+            "uniqueID": "pd-texelis-knds-h10"
            }
           }
          ]
@@ -476,20 +507,6 @@
           ]
          },
          "innerBlocks": []
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-texelis-knds-5-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": []
         }
        ]
       }
@@ -497,5 +514,6 @@
     }
    ]
   }
- ]
+ ],
+ "excerpt": "Un film tourné avec le 1er RCP, dans le cadre du partenariat avec Texelis, aujourd'hui KNDS France."
 }

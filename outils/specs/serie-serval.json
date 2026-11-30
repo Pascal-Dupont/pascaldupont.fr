@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/medias-defense/\">← Médias</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-serie-serval-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Défense et sécurité · Médias",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-serie-serval-h1"
+        "uniqueID": "pd-serie-serval-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-serie-serval-h2"
+        "uniqueID": "pd-serie-serval-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-serie-serval-h3"
+        "uniqueID": "pd-serie-serval-h4"
        }
       }
      ]
@@ -322,7 +353,7 @@
             "typography": "Newsreader",
             "googleFont": false,
             "fontWeight": "400",
-            "uniqueID": "pd-serie-serval-h4"
+            "uniqueID": "pd-serie-serval-h5"
            }
           },
           {
@@ -350,7 +381,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-serie-serval-h5"
+            "uniqueID": "pd-serie-serval-h6"
            }
           }
          ]
@@ -428,7 +459,7 @@
             "typography": "Newsreader",
             "googleFont": false,
             "fontWeight": "400",
-            "uniqueID": "pd-serie-serval-h6"
+            "uniqueID": "pd-serie-serval-h7"
            }
           },
           {
@@ -456,7 +487,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-serie-serval-h7"
+            "uniqueID": "pd-serie-serval-h8"
            }
           }
          ]
@@ -534,7 +565,7 @@
             "typography": "Newsreader",
             "googleFont": false,
             "fontWeight": "400",
-            "uniqueID": "pd-serie-serval-h8"
+            "uniqueID": "pd-serie-serval-h9"
            }
           },
           {
@@ -562,7 +593,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-serie-serval-h9"
+            "uniqueID": "pd-serie-serval-h10"
            }
           }
          ]
@@ -640,7 +671,7 @@
             "typography": "Newsreader",
             "googleFont": false,
             "fontWeight": "400",
-            "uniqueID": "pd-serie-serval-h10"
+            "uniqueID": "pd-serie-serval-h11"
            }
           },
           {
@@ -668,7 +699,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-serie-serval-h11"
+            "uniqueID": "pd-serie-serval-h12"
            }
           }
          ]
@@ -790,7 +821,7 @@
              16
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h12"
+            "uniqueID": "pd-serie-serval-h13"
            }
           },
           {
@@ -828,7 +859,7 @@
              18
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h13"
+            "uniqueID": "pd-serie-serval-h14"
            }
           },
           {
@@ -892,7 +923,7 @@
              16
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h14"
+            "uniqueID": "pd-serie-serval-h15"
            }
           },
           {
@@ -930,7 +961,7 @@
              18
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h15"
+            "uniqueID": "pd-serie-serval-h16"
            }
           },
           {
@@ -994,7 +1025,7 @@
              16
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h16"
+            "uniqueID": "pd-serie-serval-h17"
            }
           },
           {
@@ -1032,7 +1063,7 @@
              18
             ],
             "paddingType": "px",
-            "uniqueID": "pd-serie-serval-h17"
+            "uniqueID": "pd-serie-serval-h18"
            }
           }
          ]
@@ -1078,7 +1109,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-serie-serval-h18"
+            "uniqueID": "pd-serie-serval-h19"
            }
           },
           {
@@ -1272,12 +1303,13 @@
         "typography": "IBM Plex Mono",
         "googleFont": false,
         "fontWeight": "400",
-        "uniqueID": "pd-serie-serval-h19"
+        "uniqueID": "pd-serie-serval-h20"
        }
       }
      ]
     }
    ]
   }
- ]
+ ],
+ "excerpt": "Mali, 2013 : dix-huit films sur l'opération Serval, vus plus de deux millions de fois et repris par la presse."
 }

@@ -60,6 +60,37 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
+        "content": "<a href=\"/industriels/\">← Industriels</a>",
+        "htmlTag": "p",
+        "fontSize": [
+         0.9,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "linkColor": "palette4",
+        "linkHoverColor": "palette3",
+        "linkStyle": "underline",
+        "uniqueID": "pd-arquus-h1"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
         "content": "Défense et sécurité · Industriels",
         "htmlTag": "p",
         "typography": "IBM Plex Mono",
@@ -88,7 +119,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-arquus-h1"
+        "uniqueID": "pd-arquus-h2"
        }
       },
       {
@@ -125,7 +156,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-arquus-h2"
+        "uniqueID": "pd-arquus-h3"
        }
       },
       {
@@ -159,7 +190,7 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-arquus-h3"
+        "uniqueID": "pd-arquus-h4"
        }
       }
      ]
@@ -169,7 +200,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-arquus-7-s",
+    "uniqueID": "pd-arquus-6-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -203,7 +234,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-arquus-8-c",
+      "uniqueID": "pd-arquus-7-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -244,15 +275,15 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-arquus-h4"
+        "uniqueID": "pd-arquus-h5"
        }
       },
       {
        "name": "kadence/rowlayout",
        "attributes": {
-        "uniqueID": "pd-arquus-6-r",
+        "uniqueID": "pd-arquus-5-r",
         "kbVersion": 2,
-        "columns": 3,
+        "columns": 2,
         "colLayout": "equal",
         "mobileLayout": "row",
         "padding": [
@@ -329,7 +360,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-arquus-h5"
+            "uniqueID": "pd-arquus-h6"
            }
           },
           {
@@ -363,7 +394,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-arquus-h6"
+            "uniqueID": "pd-arquus-h7"
            }
           },
           {
@@ -394,7 +425,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-arquus-h7"
+            "uniqueID": "pd-arquus-h8"
            }
           },
           {
@@ -422,7 +453,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-arquus-h8"
+            "uniqueID": "pd-arquus-h9"
            }
           }
          ]
@@ -440,20 +471,6 @@
           ]
          },
          "innerBlocks": []
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-arquus-5-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": []
         }
        ]
       }
@@ -461,5 +478,6 @@
     }
    ]
   }
- ]
+ ],
+ "excerpt": "Un reportage tourné à Milipol 2021, pour OPS TV, à l'occasion d'une présentation d'Arquus."
 }
