@@ -169,7 +169,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-histoire-5-s",
+    "uniqueID": "pd-histoire-6-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -203,7 +203,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-histoire-6-c",
+      "uniqueID": "pd-histoire-7-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -216,9 +216,9 @@
       {
        "name": "kadence/rowlayout",
        "attributes": {
-        "uniqueID": "pd-histoire-4-r",
+        "uniqueID": "pd-histoire-5-r",
         "kbVersion": 2,
-        "columns": 1,
+        "columns": 2,
         "colLayout": "equal",
         "mobileLayout": "row",
         "padding": [
@@ -382,6 +382,143 @@
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
             "uniqueID": "pd-histoire-h6"
+           }
+          }
+         ]
+        },
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-histoire-4-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ],
+          "borderStyle": [
+           {
+            "top": [
+             "#c8b287",
+             "solid",
+             1
+            ],
+            "right": [
+             "",
+             "",
+             ""
+            ],
+            "bottom": [
+             "",
+             "",
+             ""
+            ],
+            "left": [
+             "",
+             "",
+             ""
+            ],
+            "unit": "px"
+           }
+          ],
+          "padding": [
+           20,
+           0,
+           0,
+           0
+          ],
+          "paddingType": "px"
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Entretiens avec des vétérans",
+            "level": 2,
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontSize": [
+             1.9,
+             1.7,
+             1.5
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.15,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             12,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-histoire-h7"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Le capitaine Raymond Locci et le commandant Everrard, parachutistes de la guerre d'Indochine, témoignent face caméra pour l'amicale du 1er RCP.",
+            "htmlTag": "p",
+            "fontSize": [
+             1.0,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.55,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             16,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-histoire-h8"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "<a href=\"/documentaires/#film-5\">En savoir plus →</a>",
+            "htmlTag": "p",
+            "fontSize": [
+             0.9,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.6,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             0,
+             ""
+            ],
+            "marginType": "px",
+            "linkColor": "palette3",
+            "linkHoverColor": "palette2",
+            "linkStyle": "underline",
+            "uniqueID": "pd-histoire-h9"
            }
           }
          ]

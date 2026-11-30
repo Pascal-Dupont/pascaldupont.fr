@@ -722,11 +722,12 @@ def page_serie_serval():
     P = Page('serie-serval')
     c = SITE['pages']['serie-serval']
     entete = P.entete_page(c['entete'])
+    bas = [{'name': 'core/spacer', 'attributes': {'height': '40px'}}, P.ligne(c['mention'], 0.85, DOUX, 0, police=MONO)] if c.get('mention') else []
     corps = P.section([P.chiffres(c['chiffres']),
         {'name': 'core/spacer', 'attributes': {'height': '48px'}},
         P.rangee([P.colonne(citations(P, c.get('citations', []))),
                   P.colonne([P.titre(c['presse']['titre'], 2, taille=(1.9, 1.75, 1.6), marge_bas=16), P.liste_dates(c['presse']['lignes'])])],
-                 gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32], layout='equal')],
+                 gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32], layout='equal')] + bas,
         padding=(24, 24, 16), padding_bas=(96, 72, 56))
     return c['titre'], [entete, corps]
 

@@ -1237,6 +1237,43 @@
          ]
         }
        ]
+      },
+      {
+       "name": "core/spacer",
+       "attributes": {
+        "height": "40px"
+       }
+      },
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
+        "content": "La série a bénéficié du soutien de Prod32 et de Beta Prod, cités au générique.",
+        "htmlTag": "p",
+        "fontSize": [
+         0.85,
+         "",
+         ""
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.6,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette4",
+        "margin": [
+         0,
+         "",
+         0,
+         ""
+        ],
+        "marginType": "px",
+        "typography": "IBM Plex Mono",
+        "googleFont": false,
+        "fontWeight": "400",
+        "uniqueID": "pd-serie-serval-h19"
+       }
       }
      ]
     }

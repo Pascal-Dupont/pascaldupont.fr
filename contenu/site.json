@@ -1280,7 +1280,8 @@
           "texte": "Deux vidéos, reprises en boucle par les chaînes d'information en continu.",
           "source": "Le Figaro, 4 mars 2013, à propos de la compilation de 13 minutes sur les combats de l'Adrar des Ifoghas"
         }
-      ]
+      ],
+      "mention": "La série a bénéficié du soutien de Prod32 et de Beta Prod, cités au générique."
     },
     "histoire": {
       "titre": "Histoire",
@@ -1294,6 +1295,11 @@
           "titre": "L'histoire du régiment, en chapitres",
           "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production.",
           "url": "/histoire-1er-rcp/"
+        },
+        {
+          "titre": "Entretiens avec des vétérans",
+          "texte": "Le capitaine Raymond Locci et le commandant Everrard, parachutistes de la guerre d'Indochine, témoignent face caméra pour l'amicale du 1er RCP.",
+          "url": "/documentaires/#film-5"
         }
       ]
     },

@@ -72,6 +72,7 @@
 - [x] Classe Défense retiré des « études de cas » de la page Défense et sécurité (reste présenté en détail sur Documentaires).
 - [x] Prestations devient une page dédiée (au lieu d'une simple ancre en pied de page), avec un premier volet Stratégie et communication ; Pascal développera un aspect coaching.
 - [ ] UNAC et Texelis/KNDS France : pages publiées avec une formulation prudente, sans accord écrit à ce jour pour les citer nommément. À faire valider dès que possible, comme pour Thales et Arquus.
-- [ ] Média « Prod32 » (Pascal Podalydès-wicz, rédacteur en chef de Raid) : quels films/projets, dans quel cadre ? À ajouter dans le sous-menu Médias une fois les faits fournis.
-- [ ] Histoire : « Entretiens avec des vétérans » (même films que la série 1er RCP, ou projet distinct ?) et page sur le montage du film « Le 9e RCP dans la bataille de Souk Ahras » (titre exact, année, lien, autorisation ECPAD/régiment) : en attente des éléments de Pascal.
+- [x] Prod32 : soutien sur la série Serval, cité au générique aux côtés de Beta Prod. Mention ajoutée en bas de la page Série Serval.
+- [x] Entretiens avec des vétérans : ce sont les films avec le capitaine Raymond Locci et le commandant Everrard (déjà sur Documentaires). Entrée ajoutée dans le sous-menu Histoire, renvoyant vers ces films.
+- [ ] Page sur le montage du film « Le 9e RCP dans la bataille de Souk Ahras » : reporté, « nous verrons en temps voulu ».
 - [ ] Classe Défense : commentaires élogieux à ajouter sous réserve de l'accord de leurs auteurs.
