@@ -211,19 +211,19 @@
     "padding": [
      24,
      "",
-     96,
+     56,
      ""
     ],
     "tabletPadding": [
      24,
      "",
-     72,
+     48,
      ""
     ],
     "mobilePadding": [
      16,
      "",
-     56,
+     40,
      ""
     ],
     "paddingUnit": "px",
@@ -244,6 +244,37 @@
       ]
      },
      "innerBlocks": [
+      {
+       "name": "kadence/advancedheading",
+       "attributes": {
+        "content": "Canal TB",
+        "level": 3,
+        "typography": "Newsreader",
+        "googleFont": false,
+        "fontWeight": "400",
+        "fontSize": [
+         1.5,
+         1.4,
+         1.3
+        ],
+        "sizeType": "rem",
+        "fontHeight": [
+         1.1,
+         "",
+         ""
+        ],
+        "fontHeightType": "",
+        "color": "palette3",
+        "margin": [
+         0,
+         "",
+         20,
+         ""
+        ],
+        "marginType": "px",
+        "uniqueID": "pd-theatrum-belli-h5"
+       }
+      },
       {
        "name": "kadence/rowlayout",
        "attributes": {
@@ -326,7 +357,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-theatrum-belli-h5"
+            "uniqueID": "pd-theatrum-belli-h6"
            }
           },
           {
@@ -357,7 +388,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h6"
+            "uniqueID": "pd-theatrum-belli-h7"
            }
           },
           {
@@ -385,7 +416,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h7"
+            "uniqueID": "pd-theatrum-belli-h8"
            }
           }
          ]
@@ -429,7 +460,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-theatrum-belli-h8"
+            "uniqueID": "pd-theatrum-belli-h9"
            }
           },
           {
@@ -460,7 +491,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h9"
+            "uniqueID": "pd-theatrum-belli-h10"
            }
           },
           {
@@ -488,7 +519,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h10"
+            "uniqueID": "pd-theatrum-belli-h11"
            }
           }
          ]
@@ -532,7 +563,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-theatrum-belli-h11"
+            "uniqueID": "pd-theatrum-belli-h12"
            }
           },
           {
@@ -563,7 +594,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h12"
+            "uniqueID": "pd-theatrum-belli-h13"
            }
           },
           {
@@ -591,7 +622,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h13"
+            "uniqueID": "pd-theatrum-belli-h14"
            }
           }
          ]
@@ -635,7 +666,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-theatrum-belli-h14"
+            "uniqueID": "pd-theatrum-belli-h15"
            }
           },
           {
@@ -669,7 +700,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h15"
+            "uniqueID": "pd-theatrum-belli-h16"
            }
           },
           {
@@ -700,7 +731,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h16"
+            "uniqueID": "pd-theatrum-belli-h17"
            }
           },
           {
@@ -728,7 +759,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h17"
+            "uniqueID": "pd-theatrum-belli-h18"
            }
           }
          ]
@@ -772,7 +803,7 @@
              0
             ],
             "marginUnit": "px",
-            "uniqueID": "pd-theatrum-belli-h18"
+            "uniqueID": "pd-theatrum-belli-h19"
            }
           },
           {
@@ -806,7 +837,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h19"
+            "uniqueID": "pd-theatrum-belli-h20"
            }
           },
           {
@@ -837,7 +868,7 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h20"
+            "uniqueID": "pd-theatrum-belli-h21"
            }
           },
           {
@@ -865,7 +896,610 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-theatrum-belli-h21"
+            "uniqueID": "pd-theatrum-belli-h22"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kadence/rowlayout",
+   "attributes": {
+    "uniqueID": "pd-theatrum-belli-17-s",
+    "kbVersion": 2,
+    "columns": 1,
+    "colLayout": "equal",
+    "align": "full",
+    "htmlTag": "section",
+    "bgColor": "palette8",
+    "textColor": "palette3",
+    "padding": [
+     96,
+     "",
+     96,
+     ""
+    ],
+    "tabletPadding": [
+     72,
+     "",
+     72,
+     ""
+    ],
+    "mobilePadding": [
+     56,
+     "",
+     56,
+     ""
+    ],
+    "paddingUnit": "px",
+    "maxWidth": 72,
+    "maxWidthUnit": "rem",
+    "anchor": "nuntius-belli",
+    "borderStyle": [
+     {
+      "top": [
+       "#2c3a49",
+       "solid",
+       1
+      ],
+      "right": [
+       "",
+       "",
+       ""
+      ],
+      "bottom": [
+       "",
+       "",
+       ""
+      ],
+      "left": [
+       "",
+       "",
+       ""
+      ],
+      "unit": "px"
+     }
+    ]
+   },
+   "innerBlocks": [
+    {
+     "name": "kadence/column",
+     "attributes": {
+      "uniqueID": "pd-theatrum-belli-18-c",
+      "kbVersion": 2,
+      "borderWidth": [
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "innerBlocks": [
+      {
+       "name": "kadence/rowlayout",
+       "attributes": {
+        "uniqueID": "pd-theatrum-belli-13-r",
+        "kbVersion": 2,
+        "columns": 2,
+        "colLayout": "equal",
+        "mobileLayout": "row",
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "paddingUnit": "px",
+        "columnGutter": "custom",
+        "tabletGutter": "custom",
+        "mobileGutter": "custom",
+        "customGutter": [
+         48,
+         40,
+         0
+        ],
+        "gutterType": "px",
+        "collapseGutter": "custom",
+        "tabletRowGutter": "custom",
+        "mobileRowGutter": "custom",
+        "customRowGutter": [
+         0,
+         0,
+         32
+        ],
+        "rowGutterType": "px"
+       },
+       "innerBlocks": [
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-theatrum-belli-11-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ]
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Lien armée-nation",
+            "htmlTag": "p",
+            "typography": "IBM Plex Mono",
+            "googleFont": false,
+            "fontWeight": "500",
+            "fontSize": [
+             0.75,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.5,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "letterSpacing": 0.14,
+            "letterSpacingType": "em",
+            "textTransform": "uppercase",
+            "color": "palette5",
+            "margin": [
+             0,
+             "",
+             16,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h23"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Nuntius Belli, 2011",
+            "level": 2,
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontSize": [
+             2.4,
+             2.1,
+             1.8
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.1,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             16,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h24"
+           }
+          },
+          {
+           "name": "core/paragraph",
+           "attributes": {
+            "content": "En 2011, avec Stéphane Gaudin, j'ai co-animé sur le site Theatrum Belli l'opération Nuntius Belli : recueillir des messages de soutien pour les soldats français engagés en Afghanistan, en dehors de toute considération politique.",
+            "style": {
+             "typography": {
+              "fontSize": "1.0625rem",
+              "lineHeight": "1.65"
+             },
+             "spacing": {
+              "margin": {
+               "top": "0",
+               "bottom": "1.1rem"
+              }
+             },
+             "color": {
+              "text": "#a9b6c0"
+             }
+            }
+           }
+          },
+          {
+           "name": "core/paragraph",
+           "attributes": {
+            "content": "Près de 2 000 messages en moins d'un mois, venus du monde entier, imprimés et acheminés jusqu'en Kapisa. Et une compilation de douze titres, offerts par une douzaine d'artistes, que j'ai coproduite et masterisée : cent exemplaires numérotés, envoyés aux soldats.",
+            "style": {
+             "typography": {
+              "fontSize": "1.0625rem",
+              "lineHeight": "1.65"
+             },
+             "spacing": {
+              "margin": {
+               "top": "0",
+               "bottom": "1.1rem"
+              }
+             },
+             "color": {
+              "text": "#a9b6c0"
+             }
+            }
+           }
+          },
+          {
+           "name": "core/paragraph",
+           "attributes": {
+            "content": "Depuis l'Afghanistan, les soldats de montagne de la 27e brigade d'infanterie de montagne ont adressé leurs remerciements à l'opération.",
+            "style": {
+             "typography": {
+              "fontSize": "1.0625rem",
+              "lineHeight": "1.65"
+             },
+             "spacing": {
+              "margin": {
+               "top": "0",
+               "bottom": "1.1rem"
+              }
+             },
+             "color": {
+              "text": "#a9b6c0"
+             }
+            }
+           }
+          }
+         ]
+        },
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-theatrum-belli-12-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ]
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Relayé par",
+            "level": 3,
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontSize": [
+             1.5,
+             1.4,
+             1.3
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.1,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             12,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h25"
+           }
+          },
+          {
+           "name": "core/table",
+           "attributes": {
+            "body": [
+             {
+              "cells": [
+               {
+                "content": "Secret Défense (Jean-Dominique Merchet, Marianne)",
+                "tag": "td"
+               },
+               {
+                "content": "5 déc. 2011",
+                "tag": "td"
+               }
+              ]
+             },
+             {
+              "cells": [
+               {
+                "content": "Pensées sur la planète (Pierre Bayle)",
+                "tag": "td"
+               },
+               {
+                "content": "12 déc. 2011",
+                "tag": "td"
+               }
+              ]
+             },
+             {
+              "cells": [
+               {
+                "content": "Lignes de défense (Ouest-France)",
+                "tag": "td"
+               },
+               {
+                "content": "déc. 2011",
+                "tag": "td"
+               }
+              ]
+             },
+             {
+              "cells": [
+               {
+                "content": "L'Est Républicain",
+                "tag": "td"
+               },
+               {
+                "content": "24 déc. 2011",
+                "tag": "td"
+               }
+              ]
+             }
+            ],
+            "hasFixedLayout": false,
+            "className": "pd-liste"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "core/spacer",
+       "attributes": {
+        "height": "40px"
+       }
+      },
+      {
+       "name": "kadence/rowlayout",
+       "attributes": {
+        "uniqueID": "pd-theatrum-belli-16-r",
+        "kbVersion": 2,
+        "columns": 2,
+        "colLayout": "equal",
+        "mobileLayout": "row",
+        "padding": [
+         0,
+         0,
+         0,
+         0
+        ],
+        "paddingUnit": "px",
+        "columnGutter": "custom",
+        "tabletGutter": "custom",
+        "mobileGutter": "custom",
+        "customGutter": [
+         32,
+         24,
+         0
+        ],
+        "gutterType": "px",
+        "collapseGutter": "custom",
+        "tabletRowGutter": "custom",
+        "mobileRowGutter": "custom",
+        "customRowGutter": [
+         0,
+         0,
+         28
+        ],
+        "rowGutterType": "px",
+        "firstColumnWidth": 40,
+        "secondColumnWidth": 60
+       },
+       "innerBlocks": [
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-theatrum-belli-14-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ]
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/image",
+           "attributes": {
+            "url": "/wp-content/themes/kadence-pascal/assets/photos/nuntius-jaquette-2011.jpg",
+            "alt": "La compilation, 2011. Production Pascal Dupont et Stéphane Gaudin, conception graphique Theatrum Belli.",
+            "borderRadius": [
+             2,
+             2,
+             2,
+             2
+            ],
+            "borderRadiusUnit": "px",
+            "marginDesktop": [
+             0,
+             0,
+             12,
+             0
+            ],
+            "marginUnit": "px",
+            "uniqueID": "pd-theatrum-belli-h26"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "La compilation, 2011",
+            "htmlTag": "p",
+            "typography": "IBM Plex Mono",
+            "googleFont": false,
+            "fontWeight": "500",
+            "fontSize": [
+             0.75,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.5,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "letterSpacing": 0.14,
+            "letterSpacingType": "em",
+            "textTransform": "uppercase",
+            "color": "palette5",
+            "margin": [
+             0,
+             "",
+             4,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h27"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Production Pascal Dupont et Stéphane Gaudin, conception graphique Theatrum Belli.",
+            "htmlTag": "p",
+            "fontSize": [
+             0.95,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.5,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             0,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h28"
+           }
+          }
+         ]
+        },
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-theatrum-belli-15-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ]
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/image",
+           "attributes": {
+            "url": "/wp-content/themes/kadence-pascal/assets/photos/nuntius-remerciement-27e-bim.jpg",
+            "alt": "Afghanistan, 2011. Le remerciement des soldats de montagne de la 27e brigade d'infanterie de montagne.",
+            "borderRadius": [
+             2,
+             2,
+             2,
+             2
+            ],
+            "borderRadiusUnit": "px",
+            "marginDesktop": [
+             0,
+             0,
+             12,
+             0
+            ],
+            "marginUnit": "px",
+            "uniqueID": "pd-theatrum-belli-h29"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Afghanistan, 2011",
+            "htmlTag": "p",
+            "typography": "IBM Plex Mono",
+            "googleFont": false,
+            "fontWeight": "500",
+            "fontSize": [
+             0.75,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.5,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "letterSpacing": 0.14,
+            "letterSpacingType": "em",
+            "textTransform": "uppercase",
+            "color": "palette5",
+            "margin": [
+             0,
+             "",
+             4,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h30"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Le remerciement des soldats de montagne de la 27e brigade d'infanterie de montagne.",
+            "htmlTag": "p",
+            "fontSize": [
+             0.95,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.5,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             0,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-theatrum-belli-h31"
            }
           }
          ]

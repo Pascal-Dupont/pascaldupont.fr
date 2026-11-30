@@ -365,6 +365,21 @@ def galerie(P, pa, ancre, fond=NUIT):
                      bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}])
 
 
+def bloc_engagement(P, en, ancre=None, fond=ARDOISE):
+    """Récit détaillé avec relais presse et photos légendées (ex. Nuntius Belli)."""
+    return P.section([P.rangee([
+        P.colonne([P.surtitre(en['surtitre']), P.titre(en['titre'], 2, taille=(2.4, 2.1, 1.8), marge_bas=16)] + [P.paragraphe(t, DOUX) for t in en['paragraphes']]),
+        P.colonne([P.titre(en['relais']['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=12), P.liste_dates(en['relais']['lignes'])]),
+    ], layout='equal', gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32])] + ([
+        {'name': 'core/spacer', 'attributes': {'height': '40px'}},
+        P.rangee([P.colonne([{'name': 'kadence/image', 'attributes': {'url': PHOTOS + im['fichier'], 'alt': '%s. %s' % (im['lieu'], im['legende']),
+                                                                   'borderRadius': [2, 2, 2, 2], 'borderRadiusUnit': 'px', 'marginDesktop': [0, 0, 12, 0], 'marginUnit': 'px'}},
+                             P.surtitre(im['lieu'], marge_bas=4), P.ligne(im['legende'], 0.95, DOUX, 0, interligne=1.5)]) for im in en['images']],
+                 layout='equal', firstColumnWidth=40, secondColumnWidth=60, gouttiere=[32, 24, 0], gouttiere_v=[0, 0, 28])] if en.get('images') else []),
+        fond=fond, ancre=ancre,
+        bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}])
+
+
 def citations(P, liste):
     """Citations de presse : texte en italique, source en petites capitales."""
     blocs = []
@@ -584,17 +599,7 @@ def page_apropos():
     blocs = [entete, bloc]
     en = c.get('engagement')
     if en:
-        blocs.append(P.section([P.rangee([
-            P.colonne([P.surtitre(en['surtitre']), P.titre(en['titre'], 2, taille=(2.4, 2.1, 1.8), marge_bas=16)] + [P.paragraphe(t, DOUX) for t in en['paragraphes']]),
-            P.colonne([P.titre(en['relais']['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=12), P.liste_dates(en['relais']['lignes'])]),
-        ], layout='equal', gouttiere=[48, 40, 0], gouttiere_v=[0, 0, 32])] + ([
-            {'name': 'core/spacer', 'attributes': {'height': '40px'}},
-            P.rangee([P.colonne([{'name': 'kadence/image', 'attributes': {'url': PHOTOS + im['fichier'], 'alt': '%s. %s' % (im['lieu'], im['legende']),
-                                                                       'borderRadius': [2, 2, 2, 2], 'borderRadiusUnit': 'px', 'marginDesktop': [0, 0, 12, 0], 'marginUnit': 'px'}},
-                                 P.surtitre(im['lieu'], marge_bas=4), P.ligne(im['legende'], 0.95, DOUX, 0, interligne=1.5)]) for im in en['images']],
-                     layout='equal', firstColumnWidth=40, secondColumnWidth=60, gouttiere=[32, 24, 0], gouttiere_v=[0, 0, 28])] if en.get('images') else []),
-            fond=ARDOISE, ancre='engagement',
-            bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}]))
+        blocs.append(bloc_engagement(P, en, ancre='engagement'))
     for pa, ancre in ((c.get('tournages'), 'tournages'), (c.get('parcours'), 'parcours')):
         if pa:
             blocs.append(galerie(P, pa, ancre))
@@ -734,8 +739,10 @@ def page_theatrum_belli():
     c = SITE['pages']['theatrum-belli']
     entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
     fid = films_par_id()
-    corps = P.section([P.grille([P.carte(fid[i]) for i in c['films']], 3)], padding=(24, 24, 16), padding_bas=(96, 72, 56))
-    return c['titre'], [entete, corps]
+    corps = P.section([P.titre('Canal TB', 3, taille=(1.5, 1.4, 1.3), marge_bas=20), P.grille([P.carte(fid[i]) for i in c['films']], 3)],
+                      padding=(24, 24, 16), padding_bas=(56, 48, 40))
+    nuntius = bloc_engagement(P, SITE['pages']['a-propos']['engagement'], ancre='nuntius-belli')
+    return c['titre'], [entete, corps, nuntius]
 
 
 def page_edr():
