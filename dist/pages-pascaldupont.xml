@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress/7.1.5" created="2026-11-30 08:22" -->
+	<!-- generator="WordPress/7.1.5" created="2026-11-30 08:27" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -29,7 +29,7 @@
 	<title>Pascal Dupont</title>
 	<link>https://pascaldupont.fr</link>
 	<description>Auteur-réalisateur documentaire</description>
-	<pubDate>Mon, 30 Nov 2026 08:22:30 +0000</pubDate>
+	<pubDate>Mon, 30 Nov 2026 08:27:28 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url></wp:base_site_url>
@@ -1961,17 +1961,17 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-47-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["#2c3a49","solid",1],"left":["","",""],"unit":"px"}],"anchor":"domaines","kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-48-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-48-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h71","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-46-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["#2c3a49","solid",1],"left":["","",""],"unit":"px"}],"anchor":"domaines","kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-47-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-defense-47-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h71","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-defense-et-securite-h71 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h71">Défense et sécurité</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h72","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",36,""],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-defense-et-securite-h72 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h72">Trois façons d'y contribuer</h2>
+<h2 class="kt-adv-headingpd-defense-et-securite-h72 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h72">Deux façons d'y contribuer</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-46-r","columns":3,"tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-45-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-43-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-defense-43-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h73","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-defense-et-securite-h73 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h73">Industrie de défense</p>
@@ -2007,34 +2007,16 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <p class="kt-adv-headingpd-defense-et-securite-h80 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h80"><a href="/medias-defense/">En savoir plus →</a></p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-45-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-45-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h81","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h81 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h81">Mémoire combattante</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h82","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
-<h3 class="kt-adv-headingpd-defense-et-securite-h82 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h82">Histoire</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h83","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h83 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h83">L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h84","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h84 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h84"><a href="/histoire/">En savoir plus →</a></p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-52-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["#2c3a49","solid",1],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-53-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-53-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-51-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[48,40,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-49-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-49-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h85","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[1.9,1.75,1.6],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-defense-et-securite-h85 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h85">Ma méthode</h2>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-51-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["#2c3a49","solid",1],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-52-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-defense-52-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-50-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[48,40,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-48-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-defense-48-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h81","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[1.9,1.75,1.6],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-headingpd-defense-et-securite-h81 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h81">Ma méthode</h2>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:list {"ordered":true,"className":"pd-etapes"} -->
@@ -2056,9 +2038,9 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:list --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-50-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-50-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h86","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[1.9,1.75,1.6],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-defense-et-securite-h86 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h86">Références</h2>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-49-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-defense-49-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h82","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[1.9,1.75,1.6],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-headingpd-defense-et-securite-h82 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h82">Références</h2>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:table {"hasFixedLayout":false,"className":"pd-liste"} -->
@@ -2069,142 +2051,142 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-64-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-65-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-defense-65-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h87","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h87 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h87">À voir</p>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-63-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-64-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-defense-64-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h83","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h83 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h83">À voir</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h88","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",40,""],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-defense-et-securite-h88 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h88">Quelques films</h2>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h84","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",40,""],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-headingpd-defense-et-securite-h84 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h84">Quelques films</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-60-r","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2,"className":"pd-quinconce"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-54-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-54-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DJWFjqas4Ez/","linkTarget":true,"linkTitle":"Voir « Section robotique et renseignement » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h89","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h89 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DJWFjqas4Ez/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Section robotique et renseignement » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp3.jpg" alt="Vignette du film « Section robotique et renseignement »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-defense-59-r","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2,"className":"pd-quinconce"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-53-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-defense-53-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DJWFjqas4Ez/","linkTarget":true,"linkTitle":"Voir « Section robotique et renseignement » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h85","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h85 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DJWFjqas4Ez/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Section robotique et renseignement » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp3.jpg" alt="Vignette du film « Section robotique et renseignement »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h90","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h90 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h90">Présentation</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h86","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h86 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h86">Présentation</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h91","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DJWFjqas4Ez/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<a href="https://www.instagram.com/reel/DJWFjqas4Ez/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h91 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h91 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h91">Section robotique et renseignement</h3></a>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h87","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DJWFjqas4Ez/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<a href="https://www.instagram.com/reel/DJWFjqas4Ez/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h87 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h87 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h87">Section robotique et renseignement</h3></a>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h92","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h92 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h92">Film issu du partenariat entre l'UNAC et le régiment</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h88","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h88 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h88">Film issu du partenariat entre l'UNAC et le régiment</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h93","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h93 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h93">Voir sur : <a href="https://www.instagram.com/reel/DJWFjqas4Ez/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://www.facebook.com/share/v/14vBqNnAZHc/" target="_blank" rel="noreferrer noopener">Facebook</a> · <a href="https://x.com/1erRCP/status/1920036721569202623" target="_blank" rel="noreferrer noopener">X</a></p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h89","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h89 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h89">Voir sur : <a href="https://www.instagram.com/reel/DJWFjqas4Ez/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://www.facebook.com/share/v/14vBqNnAZHc/" target="_blank" rel="noreferrer noopener">Facebook</a> · <a href="https://x.com/1erRCP/status/1920036721569202623" target="_blank" rel="noreferrer noopener">X</a></p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-54-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-defense-54-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DKbpGcdso3j/","linkTarget":true,"linkTitle":"Voir « JPO 2025, première partie » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h90","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h90 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DKbpGcdso3j/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « JPO 2025, première partie » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp1.jpg" alt="Vignette du film « JPO 2025, première partie »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h91","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h91 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h91">Reportage</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h92","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DKbpGcdso3j/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<a href="https://www.instagram.com/reel/DKbpGcdso3j/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h92 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h92 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h92">JPO 2025, première partie</h3></a>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h93","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h93 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h93">Journées portes ouvertes du régiment</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h94","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h94 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h94">Voir sur : <a href="https://www.instagram.com/reel/DKbpGcdso3j/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://www.facebook.com/share/v/1HcxhUaZkf/" target="_blank" rel="noreferrer noopener">Facebook</a></p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-55-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-55-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DKbpGcdso3j/","linkTarget":true,"linkTitle":"Voir « JPO 2025, première partie » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h94","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h94 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DKbpGcdso3j/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « JPO 2025, première partie » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp1.jpg" alt="Vignette du film « JPO 2025, première partie »" class="kb-img"/></div></a></figure>
+<article class="wp-block-kadence-column kadence-columnpd-defense-55-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DTnqKLuDc5q/","linkTarget":true,"linkTitle":"Voir « Camp régimentaire 2025 » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h95","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h95 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DTnqKLuDc5q/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Camp régimentaire 2025 » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp9.jpg" alt="Vignette du film « Camp régimentaire 2025 »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h95","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h95 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h95">Reportage</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h96","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h96 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h96">Film court</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h96","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DKbpGcdso3j/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<a href="https://www.instagram.com/reel/DKbpGcdso3j/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h96 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h96 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h96">JPO 2025, première partie</h3></a>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h97","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DTnqKLuDc5q/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<a href="https://www.instagram.com/reel/DTnqKLuDc5q/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h97 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h97 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h97">Camp régimentaire 2025</h3></a>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h97","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h97 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h97">Journées portes ouvertes du régiment</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h98","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h98 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h98">Film court, partenariat Texelis</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h98","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h98 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h98">Voir sur : <a href="https://www.instagram.com/reel/DKbpGcdso3j/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://www.facebook.com/share/v/1HcxhUaZkf/" target="_blank" rel="noreferrer noopener">Facebook</a></p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h99","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h99 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h99">Voir sur : <a href="https://www.instagram.com/reel/DTnqKLuDc5q/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://fb.watch/K4XCoYoq2P/" target="_blank" rel="noreferrer noopener">Facebook</a></p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-56-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-56-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.instagram.com/reel/DTnqKLuDc5q/","linkTarget":true,"linkTitle":"Voir « Camp régimentaire 2025 » (nouvel onglet)","uniqueID":"pd-defense-et-securite-h99","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h99 kb-image-is-ratio-size"><a href="https://www.instagram.com/reel/DTnqKLuDc5q/" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Camp régimentaire 2025 » (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="/wp-content/themes/kadence-pascal/assets/vignettes/rcp9.jpg" alt="Vignette du film « Camp régimentaire 2025 »" class="kb-img"/></div></a></figure>
+<article class="wp-block-kadence-column kadence-columnpd-defense-56-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=bhsuc7c241k","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h100","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h100 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=bhsuc7c241k" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/bhsuc7c241k/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 1 »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h100","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h100 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h100">Film court</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h101","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h101 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h101">European Defense Review</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h101","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"link":"https://www.instagram.com/reel/DTnqKLuDc5q/","linkTarget":true,"linkStyle":"hover_underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<a href="https://www.instagram.com/reel/DTnqKLuDc5q/" class="kb-advanced-heading-link kt-adv-heading-linkpd-defense-et-securite-h101 hls-hover_underline" target="_blank" rel="noopener noreferrer"><h3 class="kt-adv-headingpd-defense-et-securite-h101 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h101">Camp régimentaire 2025</h3></a>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h102","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-defense-et-securite-h102 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h102">EDR Show Daily, épisode 1</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h102","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h102 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h102">Film court, partenariat Texelis</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h103","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.85,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h103 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-defense-et-securite-h103">Voir sur : <a href="https://www.instagram.com/reel/DTnqKLuDc5q/" target="_blank" rel="noreferrer noopener">Instagram</a> · <a href="https://fb.watch/K4XCoYoq2P/" target="_blank" rel="noreferrer noopener">Facebook</a></p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h103","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-defense-et-securite-h103 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h103">Eurosatory 2022 · 6 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-57-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-57-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=bhsuc7c241k","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h104","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h104 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=bhsuc7c241k" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/bhsuc7c241k/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 1 »" class="kb-img"/></div></a></figure>
+<article class="wp-block-kadence-column kadence-columnpd-defense-57-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=QMFdHoR7FxM","linkTarget":true,"linkTitle":"Voir « Arquus à Milipol 2021 » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h104","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h104 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=QMFdHoR7FxM" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Arquus à Milipol 2021 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/QMFdHoR7FxM/hqdefault.jpg" alt="Vignette du film « Arquus à Milipol 2021 »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h105","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h105 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h105">European Defense Review</p>
+<p class="kt-adv-headingpd-defense-et-securite-h105 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h105">OPS TV</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h106","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-headingpd-defense-et-securite-h106 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h106">EDR Show Daily, épisode 1</h3>
+<h3 class="kt-adv-headingpd-defense-et-securite-h106 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h106">Arquus à Milipol 2021</h3>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h107","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h107 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h107">Eurosatory 2022 · 6 min</p>
+<p class="kt-adv-headingpd-defense-et-securite-h107 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h107">Reportage pour OPS TV, tourné en 4K · 1 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-58-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-58-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=QMFdHoR7FxM","linkTarget":true,"linkTitle":"Voir « Arquus à Milipol 2021 » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h108","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h108 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=QMFdHoR7FxM" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Arquus à Milipol 2021 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/QMFdHoR7FxM/hqdefault.jpg" alt="Vignette du film « Arquus à Milipol 2021 »" class="kb-img"/></div></a></figure>
+<article class="wp-block-kadence-column kadence-columnpd-defense-58-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=MX1rXj52K88","linkTarget":true,"linkTitle":"Voir « Capitaine Raymond Locci » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h108","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h108 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=MX1rXj52K88" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Capitaine Raymond Locci » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/MX1rXj52K88/hqdefault.jpg" alt="Vignette du film « Capitaine Raymond Locci »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h109","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h109 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h109">OPS TV</p>
+<p class="kt-adv-headingpd-defense-et-securite-h109 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h109">Amicale du 1er RCP</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h110","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-headingpd-defense-et-securite-h110 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h110">Arquus à Milipol 2021</h3>
+<h3 class="kt-adv-headingpd-defense-et-securite-h110 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h110">Capitaine Raymond Locci</h3>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h111","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h111 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h111">Reportage pour OPS TV, tourné en 4K · 1 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-defense-59-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-columnpd-defense-59-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=MX1rXj52K88","linkTarget":true,"linkTitle":"Voir « Capitaine Raymond Locci » sur YouTube (nouvel onglet)","uniqueID":"pd-defense-et-securite-h112","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-defense-et-securite-h112 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=MX1rXj52K88" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Capitaine Raymond Locci » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/MX1rXj52K88/hqdefault.jpg" alt="Vignette du film « Capitaine Raymond Locci »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h113","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h113 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h113">Amicale du 1er RCP</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-defense-et-securite-h114","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-headingpd-defense-et-securite-h114 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h114">Capitaine Raymond Locci</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h115","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h115 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h115">Brevet para 12204 · réalisé avec l'amicale du 1er RCP · septembre 2025 · plus de 33 000 vues · 1 h 36</p>
+<p class="kt-adv-headingpd-defense-et-securite-h111 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h111">Brevet para 12204 · réalisé avec l'amicale du 1er RCP · septembre 2025 · plus de 33 000 vues · 1 h 36</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-defense-61-g","margin":[{"desk":[40,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-defense-61-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-defense-62-b","text":"Demander un devis","link":"/contact/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /-->
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-defense-60-g","margin":[{"desk":[40,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-defense-60-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-defense-61-b","text":"Demander un devis","link":"/contact/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /-->
 
-<!-- wp:kadence/singlebtn {"uniqueID":"pd-defense-63-b","text":"Tous les films","link":"/films/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"palette3","background":"transparent","colorHover":"palette9","backgroundHover":"palette3","borderStyle":[{"top":["#a9b6c0","solid",1],"right":["#a9b6c0","solid",1],"bottom":["#a9b6c0","solid",1],"left":["#a9b6c0","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#e8e6e1","solid",1],"right":["#e8e6e1","solid",1],"bottom":["#e8e6e1","solid",1],"left":["#e8e6e1","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"inheritStyles":"outline","typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- wp:kadence/singlebtn {"uniqueID":"pd-defense-62-b","text":"Tous les films","link":"/films/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"palette3","background":"transparent","colorHover":"palette9","backgroundHover":"palette3","borderStyle":[{"top":["#a9b6c0","solid",1],"right":["#a9b6c0","solid",1],"bottom":["#a9b6c0","solid",1],"left":["#a9b6c0","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#e8e6e1","solid",1],"right":["#e8e6e1","solid",1],"bottom":["#e8e6e1","solid",1],"left":["#e8e6e1","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"inheritStyles":"outline","typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
 <!-- /wp:kadence/advancedbtn --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
@@ -2212,8 +2194,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>11</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-29 22:48:33]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-29 21:48:33]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-29 22:48:33]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-29 21:48:33]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 09:27:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 08:27:00]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[defense-et-securite]]></wp:post_name>
@@ -3996,7 +3978,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-2-c","kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-histoire-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h1","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h1">Défense et sécurité</p>
+<p class="kt-adv-headingpd-histoire-h1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h1">Mémoire combattante</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-histoire-h2","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
@@ -4046,8 +4028,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>14</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-29 22:48:33]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-29 21:48:33]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-30 09:22:04]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-30 08:22:04]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 09:27:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 08:27:15]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[histoire]]></wp:post_name>

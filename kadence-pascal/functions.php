@@ -381,13 +381,14 @@ function pd_installer_site() {
 							array( 'titre' => 'Série Serval', 'page' => $p['serie-serval'] ),
 						),
 					),
-					array(
-						'titre'   => 'Histoire',
-						'page'    => $p['histoire'],
-						'enfants' => array(
-							array( 'titre' => 'Histoire du 1er RCP', 'page' => $p['histoire-1er-rcp'] ),
-						),
-					),
+				),
+			),
+			array(
+				'titre'   => 'Histoire',
+				'page'    => $p['histoire'],
+				'enfants' => array(
+					array( 'titre' => 'Histoire du 1er RCP', 'page' => $p['histoire-1er-rcp'] ),
+					array( 'titre' => 'Entretiens avec des vétérans', 'url' => '/documentaires/#film-5' ),
 				),
 			),
 			array( 'titre' => 'À propos', 'page' => $p['a-propos'] ),

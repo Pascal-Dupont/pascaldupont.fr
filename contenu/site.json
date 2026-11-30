@@ -723,7 +723,7 @@
       },
       "domaines": {
         "surtitre": "Défense et sécurité",
-        "titre": "Trois façons d'y contribuer",
+        "titre": "Deux façons d'y contribuer",
         "items": [
           {
             "surtitre": "Industrie de défense",
@@ -736,12 +736,6 @@
             "titre": "Médias",
             "texte": "Des collaborations avec les médias du secteur défense : Opérationnels, et la série sur l'opération Serval.",
             "url": "/medias-defense/"
-          },
-          {
-            "surtitre": "Mémoire combattante",
-            "titre": "Histoire",
-            "texte": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.",
-            "url": "/histoire/"
           }
         ]
       }
@@ -1286,7 +1280,7 @@
     "histoire": {
       "titre": "Histoire",
       "entete": {
-        "surtitre": "Défense et sécurité",
+        "surtitre": "Mémoire combattante",
         "titre": "Histoire",
         "texte": "La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes, et d'autres travaux à venir."
       },

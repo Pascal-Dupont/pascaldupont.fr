@@ -625,7 +625,7 @@ def page_defense():
         ], borderStyle=[{'top': [HEX[SABLE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}],
             padding=[20, 0, 0, 0], paddingType='px'))
     blocs.append(P.section(P.entete_section(do['surtitre'], do['titre'], marge_bas=36)
-                           + [P.rangee(cols_domaines, layout='equal', tablette='row', mobile='row', gouttiere=[40, 32, 0], gouttiere_v=[48, 40, 40], columns=3)],
+                           + [P.rangee(cols_domaines, layout='equal', tablette='row', mobile='row', gouttiere=[40, 32, 0], gouttiere_v=[48, 40, 40], columns=len(cols_domaines))],
                            fond=ARDOISE, ancre='domaines', bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': [HEX[LIGNE], 'solid', 1], 'left': ['', '', ''], 'unit': 'px'}]))
     me, rf = c['methode'], c['references']
     etapes = {'name': 'core/list', 'attributes': {'ordered': True, 'className': 'pd-etapes'},
