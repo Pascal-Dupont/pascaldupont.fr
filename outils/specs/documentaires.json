@@ -717,13 +717,13 @@
           {
            "name": "kadence/image",
            "attributes": {
-            "url": "https://i.ytimg.com/vi/DOIkFS4peF8/hqdefault.jpg",
-            "alt": "Image du film « La nuit leur appartient »",
+            "url": "https://i.ytimg.com/vi/c4xGjV6-sNg/hqdefault.jpg",
+            "alt": "Image du film « Chroniques du 93 »",
             "useRatio": true,
             "ratio": "land169",
-            "link": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
+            "link": "https://www.youtube.com/watch?v=c4xGjV6-sNg",
             "linkTarget": true,
-            "linkTitle": "Voir « La nuit leur appartient » sur YouTube (nouvel onglet)",
+            "linkTitle": "Voir « Chroniques du 93 » sur YouTube (nouvel onglet)",
             "borderRadius": [
              2,
              2,
@@ -752,7 +752,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "W9 · 2008",
+            "content": "France 4 · 2010",
             "htmlTag": "p",
             "typography": "IBM Plex Mono",
             "googleFont": false,
@@ -786,7 +786,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "La nuit leur appartient",
+            "content": "Chroniques du 93",
             "level": 2,
             "typography": "Newsreader",
             "googleFont": false,
@@ -817,7 +817,7 @@
           {
            "name": "core/paragraph",
            "attributes": {
-            "content": "Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.",
+            "content": "En 2010, j'ai décidé de passer la barrière du périphérique. Caméra à l'épaule, j'ai suivi jour et nuit les policiers de la compagnie d'intervention et de sécurisation de Seine-Saint-Denis, d'Aubervilliers à Bobigny, d'Aulnay-sous-Bois à La Courneuve. Un énorme succès, et un film qui fait encore aujourd'hui référence sur les violences urbaines.",
             "style": {
              "typography": {
               "fontSize": "1.0625rem",
@@ -836,6 +836,108 @@
            }
           },
           {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "« À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93. »",
+            "htmlTag": "p",
+            "fontSize": [
+             1.35,
+             1.25,
+             1.15
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.35,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             6,
+             ""
+            ],
+            "marginType": "px",
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontStyle": "italic",
+            "borderStyle": [
+             {
+              "top": [
+               "",
+               "",
+               ""
+              ],
+              "right": [
+               "",
+               "",
+               ""
+              ],
+              "bottom": [
+               "",
+               "",
+               ""
+              ],
+              "left": [
+               "#c8b287",
+               "solid",
+               2
+              ],
+              "unit": "px"
+             }
+            ],
+            "padding": [
+             0,
+             0,
+             0,
+             16
+            ],
+            "paddingType": "px",
+            "uniqueID": "pd-documentaires-h10"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "France Télévisions, communiqué de presse, 9 novembre 2010",
+            "htmlTag": "p",
+            "fontSize": [
+             0.8,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.6,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             22,
+             ""
+            ],
+            "marginType": "px",
+            "typography": "IBM Plex Mono",
+            "googleFont": false,
+            "fontWeight": "400",
+            "padding": [
+             0,
+             0,
+             0,
+             18
+            ],
+            "paddingType": "px",
+            "uniqueID": "pd-documentaires-h11"
+           }
+          },
+          {
            "name": "core/list",
            "attributes": {
             "className": "pd-faits"
@@ -844,19 +946,25 @@
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "52 minutes, pour la centième d'Enquête d'action"
+              "content": "« Violences urbaines, chronique du 93 », écrit et réalisé par Pascal Dupont"
              }
             },
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "Remis en avant pour les cinq ans de l'émission"
+              "content": "52 minutes, inédit, dans la case documentaire « Nouveaux regards » de France 4"
              }
             },
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "Sur YouTube en six parties, enchaînées automatiquement"
+              "content": "Diffusé le 3 décembre 2010 à 20 h 35"
+             }
+            },
+            {
+             "name": "core/list-item",
+             "attributes": {
+              "content": "Production Beta Prod, avec la participation de France Télévisions"
              }
             }
            ]
@@ -902,7 +1010,7 @@
              "attributes": {
               "uniqueID": "pd-documentaires-11-b",
               "text": "Voir le film",
-              "link": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
+              "link": "https://www.youtube.com/watch?v=c4xGjV6-sNg",
               "borderRadius": [
                2,
                2,
@@ -1141,13 +1249,13 @@
           {
            "name": "kadence/image",
            "attributes": {
-            "url": "https://i.ytimg.com/vi/c4xGjV6-sNg/hqdefault.jpg",
-            "alt": "Image du film « Chroniques du 93 »",
+            "url": "https://i.ytimg.com/vi/DOIkFS4peF8/hqdefault.jpg",
+            "alt": "Image du film « La nuit leur appartient »",
             "useRatio": true,
             "ratio": "land169",
-            "link": "https://www.youtube.com/watch?v=c4xGjV6-sNg",
+            "link": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
             "linkTarget": true,
-            "linkTitle": "Voir « Chroniques du 93 » sur YouTube (nouvel onglet)",
+            "linkTitle": "Voir « La nuit leur appartient » sur YouTube (nouvel onglet)",
             "borderRadius": [
              2,
              2,
@@ -1155,7 +1263,7 @@
              2
             ],
             "borderRadiusUnit": "px",
-            "uniqueID": "pd-documentaires-h10"
+            "uniqueID": "pd-documentaires-h12"
            }
           }
          ]
@@ -1176,7 +1284,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "France 4 · 2010",
+            "content": "W9 · 2008",
             "htmlTag": "p",
             "typography": "IBM Plex Mono",
             "googleFont": false,
@@ -1204,13 +1312,13 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-documentaires-h11"
+            "uniqueID": "pd-documentaires-h13"
            }
           },
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "Chroniques du 93",
+            "content": "La nuit leur appartient",
             "level": 2,
             "typography": "Newsreader",
             "googleFont": false,
@@ -1235,13 +1343,13 @@
              ""
             ],
             "marginType": "px",
-            "uniqueID": "pd-documentaires-h12"
+            "uniqueID": "pd-documentaires-h14"
            }
           },
           {
            "name": "core/paragraph",
            "attributes": {
-            "content": "En 2010, j'ai décidé de passer la barrière du périphérique. Caméra à l'épaule, j'ai suivi jour et nuit les policiers de la compagnie d'intervention et de sécurisation de Seine-Saint-Denis, d'Aubervilliers à Bobigny, d'Aulnay-sous-Bois à La Courneuve. Un énorme succès, et un film qui fait encore aujourd'hui référence sur les violences urbaines.",
+            "content": "Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.",
             "style": {
              "typography": {
               "fontSize": "1.0625rem",
@@ -1260,108 +1368,6 @@
            }
           },
           {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "« À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93. »",
-            "htmlTag": "p",
-            "fontSize": [
-             1.35,
-             1.25,
-             1.15
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.35,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette3",
-            "margin": [
-             0,
-             "",
-             6,
-             ""
-            ],
-            "marginType": "px",
-            "typography": "Newsreader",
-            "googleFont": false,
-            "fontWeight": "400",
-            "fontStyle": "italic",
-            "borderStyle": [
-             {
-              "top": [
-               "",
-               "",
-               ""
-              ],
-              "right": [
-               "",
-               "",
-               ""
-              ],
-              "bottom": [
-               "",
-               "",
-               ""
-              ],
-              "left": [
-               "#c8b287",
-               "solid",
-               2
-              ],
-              "unit": "px"
-             }
-            ],
-            "padding": [
-             0,
-             0,
-             0,
-             16
-            ],
-            "paddingType": "px",
-            "uniqueID": "pd-documentaires-h13"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "France Télévisions, communiqué de presse, 9 novembre 2010",
-            "htmlTag": "p",
-            "fontSize": [
-             0.8,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.6,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             22,
-             ""
-            ],
-            "marginType": "px",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "400",
-            "padding": [
-             0,
-             0,
-             0,
-             18
-            ],
-            "paddingType": "px",
-            "uniqueID": "pd-documentaires-h14"
-           }
-          },
-          {
            "name": "core/list",
            "attributes": {
             "className": "pd-faits"
@@ -1370,25 +1376,19 @@
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "« Violences urbaines, chronique du 93 », écrit et réalisé par Pascal Dupont"
+              "content": "52 minutes, pour la centième d'Enquête d'action"
              }
             },
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "52 minutes, inédit, dans la case documentaire « Nouveaux regards » de France 4"
+              "content": "Remis en avant pour les cinq ans de l'émission"
              }
             },
             {
              "name": "core/list-item",
              "attributes": {
-              "content": "Diffusé le 3 décembre 2010 à 20 h 35"
-             }
-            },
-            {
-             "name": "core/list-item",
-             "attributes": {
-              "content": "Production Beta Prod, avec la participation de France Télévisions"
+              "content": "Sur YouTube en six parties, enchaînées automatiquement"
              }
             }
            ]
@@ -1434,7 +1434,7 @@
              "attributes": {
               "uniqueID": "pd-documentaires-18-b",
               "text": "Voir le film",
-              "link": "https://www.youtube.com/watch?v=c4xGjV6-sNg",
+              "link": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
               "borderRadius": [
                2,
                2,

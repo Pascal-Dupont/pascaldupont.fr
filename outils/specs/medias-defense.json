@@ -162,7 +162,7 @@
       {
        "name": "kadence/advancedheading",
        "attributes": {
-        "content": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012.",
+        "content": "Des collaborations avec les médias de la défense : Theatrum Belli, Opérationnels, European Defense Review, et la série sur l'opération Serval.",
         "htmlTag": "p",
         "fontSize": [
          1.15,
@@ -200,7 +200,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-medias-defense-6-s",
+    "uniqueID": "pd-medias-defense-8-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -234,7 +234,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-medias-defense-7-c",
+      "uniqueID": "pd-medias-defense-9-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -247,9 +247,9 @@
       {
        "name": "kadence/rowlayout",
        "attributes": {
-        "uniqueID": "pd-medias-defense-5-r",
+        "uniqueID": "pd-medias-defense-7-r",
         "kbVersion": 2,
-        "columns": 2,
+        "columns": 3,
         "colLayout": "equal",
         "mobileLayout": "row",
         "padding": [
@@ -328,7 +328,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "Opérationnels",
+            "content": "Theatrum Belli",
             "level": 2,
             "typography": "Newsreader",
             "googleFont": false,
@@ -359,7 +359,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "La relance du canal audiovisuel du magazine, et des captations de salon depuis 2012.",
+            "content": "La chaîne « Canal TB », Nuntius Belli et la veille sur les réseaux sociaux.",
             "htmlTag": "p",
             "fontSize": [
              1.0,
@@ -387,7 +387,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "<a href=\"/operationnels/\">En savoir plus →</a>",
+            "content": "<a href=\"/theatrum-belli/\">En savoir plus →</a>",
             "htmlTag": "p",
             "fontSize": [
              0.9,
@@ -465,7 +465,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "Série Serval",
+            "content": "Opérationnels",
             "level": 2,
             "typography": "Newsreader",
             "googleFont": false,
@@ -496,7 +496,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "Mali, 2013 : dix-huit films repris par la presse nationale et internationale.",
+            "content": "Le FED et Milipol 2021, et la relance de sa chaîne audiovisuelle.",
             "htmlTag": "p",
             "fontSize": [
              1.0,
@@ -519,6 +519,143 @@
             ],
             "marginType": "px",
             "uniqueID": "pd-medias-defense-h9"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "<a href=\"/operationnels/\">En savoir plus →</a>",
+            "htmlTag": "p",
+            "fontSize": [
+             0.9,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.6,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             0,
+             ""
+            ],
+            "marginType": "px",
+            "linkColor": "palette3",
+            "linkHoverColor": "palette2",
+            "linkStyle": "underline",
+            "uniqueID": "pd-medias-defense-h10"
+           }
+          }
+         ]
+        },
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-medias-defense-5-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ],
+          "borderStyle": [
+           {
+            "top": [
+             "#c8b287",
+             "solid",
+             1
+            ],
+            "right": [
+             "",
+             "",
+             ""
+            ],
+            "bottom": [
+             "",
+             "",
+             ""
+            ],
+            "left": [
+             "",
+             "",
+             ""
+            ],
+            "unit": "px"
+           }
+          ],
+          "padding": [
+           20,
+           0,
+           0,
+           0
+          ],
+          "paddingType": "px"
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Série Serval",
+            "level": 2,
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontSize": [
+             1.9,
+             1.7,
+             1.5
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.15,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             12,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-medias-defense-h11"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Mali, 2013 : dix-huit films repris par la presse nationale et internationale.",
+            "htmlTag": "p",
+            "fontSize": [
+             1.0,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.55,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             16,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-medias-defense-h12"
            }
           },
           {
@@ -549,7 +686,144 @@
             "linkColor": "palette3",
             "linkHoverColor": "palette2",
             "linkStyle": "underline",
-            "uniqueID": "pd-medias-defense-h10"
+            "uniqueID": "pd-medias-defense-h13"
+           }
+          }
+         ]
+        },
+        {
+         "name": "kadence/column",
+         "attributes": {
+          "uniqueID": "pd-medias-defense-6-c",
+          "kbVersion": 2,
+          "borderWidth": [
+           "",
+           "",
+           "",
+           ""
+          ],
+          "borderStyle": [
+           {
+            "top": [
+             "#c8b287",
+             "solid",
+             1
+            ],
+            "right": [
+             "",
+             "",
+             ""
+            ],
+            "bottom": [
+             "",
+             "",
+             ""
+            ],
+            "left": [
+             "",
+             "",
+             ""
+            ],
+            "unit": "px"
+           }
+          ],
+          "padding": [
+           20,
+           0,
+           0,
+           0
+          ],
+          "paddingType": "px"
+         },
+         "innerBlocks": [
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "EDR",
+            "level": 2,
+            "typography": "Newsreader",
+            "googleFont": false,
+            "fontWeight": "400",
+            "fontSize": [
+             1.9,
+             1.7,
+             1.5
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.15,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             12,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-medias-defense-h14"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "Le show daily d'Eurosatory 2022, pour European Defense Review.",
+            "htmlTag": "p",
+            "fontSize": [
+             1.0,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.55,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette4",
+            "margin": [
+             0,
+             "",
+             16,
+             ""
+            ],
+            "marginType": "px",
+            "uniqueID": "pd-medias-defense-h15"
+           }
+          },
+          {
+           "name": "kadence/advancedheading",
+           "attributes": {
+            "content": "<a href=\"/edr/\">En savoir plus →</a>",
+            "htmlTag": "p",
+            "fontSize": [
+             0.9,
+             "",
+             ""
+            ],
+            "sizeType": "rem",
+            "fontHeight": [
+             1.6,
+             "",
+             ""
+            ],
+            "fontHeightType": "",
+            "color": "palette3",
+            "margin": [
+             0,
+             "",
+             0,
+             ""
+            ],
+            "marginType": "px",
+            "linkColor": "palette3",
+            "linkHoverColor": "palette2",
+            "linkStyle": "underline",
+            "uniqueID": "pd-medias-defense-h16"
            }
           }
          ]

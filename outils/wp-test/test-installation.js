@@ -11,7 +11,7 @@ const path = require('path');
 
 const [BASE, ZIP, SORTIE] = process.argv.slice(2);
 const PAGES = ['', 'documentaires', 'films', 'a-propos', 'defense-et-securite', 'thales', 'lakelab', 'contact', 'mentions-legales', 'confidentialite',
-  'industriels', 'arquus', 'unac', 'texelis-knds', 'medias-defense', 'operationnels', 'serie-serval', 'histoire', 'histoire-1er-rcp', 'prestations'];
+  'industriels', 'arquus', 'unac', 'texelis-knds', 'medias-defense', 'operationnels', 'serie-serval', 'theatrum-belli', 'edr', 'histoire', 'histoire-1er-rcp', 'prestations'];
 const rapport = { etapes: [], pages: {}, erreursJS: [] };
 const note = (etape, ok, detail) => { rapport.etapes.push({ etape, ok, detail }); console.log((ok ? 'OK ' : 'ÉCHEC ') + etape + (detail ? ' : ' + detail : '')); };
 

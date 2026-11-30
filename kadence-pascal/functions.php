@@ -377,8 +377,10 @@ function pd_installer_site() {
 						'titre'   => 'Médias',
 						'page'    => $p['medias-defense'],
 						'enfants' => array(
+							array( 'titre' => 'Theatrum Belli', 'page' => $p['theatrum-belli'] ),
 							array( 'titre' => 'Opérationnels', 'page' => $p['operationnels'] ),
 							array( 'titre' => 'Série Serval', 'page' => $p['serie-serval'] ),
+							array( 'titre' => 'EDR', 'page' => $p['edr'] ),
 						),
 					),
 				),

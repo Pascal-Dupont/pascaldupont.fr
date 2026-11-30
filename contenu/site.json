@@ -734,7 +734,7 @@
           {
             "surtitre": "Salons et presse spécialisée",
             "titre": "Médias",
-            "texte": "Des collaborations avec les médias du secteur défense : Opérationnels, et la série sur l'opération Serval.",
+            "texte": "Des collaborations avec les médias du secteur : Theatrum Belli, Opérationnels, European Defense Review, et la série sur l'opération Serval.",
             "url": "/medias-defense/"
           }
         ]
@@ -930,18 +930,6 @@
           ]
         },
         {
-          "id": "DOIkFS4peF8",
-          "url": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
-          "etiquette": "W9 · 2008",
-          "titre": "La nuit leur appartient",
-          "texte": "Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.",
-          "faits": [
-            "52 minutes, pour la centième d'Enquête d'action",
-            "Remis en avant pour les cinq ans de l'émission",
-            "Sur YouTube en six parties, enchaînées automatiquement"
-          ]
-        },
-        {
           "id": "c4xGjV6-sNg",
           "url": "https://www.youtube.com/watch?v=c4xGjV6-sNg",
           "etiquette": "France 4 · 2010",
@@ -957,6 +945,18 @@
             "texte": "À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93.",
             "source": "France Télévisions, communiqué de presse, 9 novembre 2010"
           }
+        },
+        {
+          "id": "DOIkFS4peF8",
+          "url": "https://www.youtube.com/watch?v=DOIkFS4peF8&list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l",
+          "etiquette": "W9 · 2008",
+          "titre": "La nuit leur appartient",
+          "texte": "Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.",
+          "faits": [
+            "52 minutes, pour la centième d'Enquête d'action",
+            "Remis en avant pour les cinq ans de l'émission",
+            "Sur YouTube en six parties, enchaînées automatiquement"
+          ]
         },
         {
           "id": "yzubFqyXDmk",
@@ -1129,18 +1129,28 @@
       "entete": {
         "surtitre": "Défense et sécurité",
         "titre": "Médias",
-        "texte": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012."
+        "texte": "Des collaborations avec les médias de la défense : Theatrum Belli, Opérationnels, European Defense Review, et la série sur l'opération Serval."
       },
       "items": [
         {
+          "titre": "Theatrum Belli",
+          "texte": "La chaîne « Canal TB », Nuntius Belli et la veille sur les réseaux sociaux.",
+          "url": "/theatrum-belli/"
+        },
+        {
           "titre": "Opérationnels",
-          "texte": "La relance du canal audiovisuel du magazine, et des captations de salon depuis 2012.",
+          "texte": "Le FED et Milipol 2021, et la relance de sa chaîne audiovisuelle.",
           "url": "/operationnels/"
         },
         {
           "titre": "Série Serval",
           "texte": "Mali, 2013 : dix-huit films repris par la presse nationale et internationale.",
           "url": "/serie-serval/"
+        },
+        {
+          "titre": "EDR",
+          "texte": "Le show daily d'Eurosatory 2022, pour European Defense Review.",
+          "url": "/edr/"
         }
       ]
     },
@@ -1149,7 +1159,7 @@
       "entete": {
         "surtitre": "Défense et sécurité · Médias",
         "titre": "Opérationnels",
-        "texte": "Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012."
+        "texte": "La couverture du FED (Forum Entreprises Défense) 2021 et de Milipol 2021 pour le magazine, et la relance de sa chaîne audiovisuelle sur YouTube."
       },
       "chiffres": [
         {
@@ -1157,8 +1167,8 @@
           "texte": "vues pour le film sur la frégate de défense et d'intervention de Naval Group"
         },
         {
-          "valeur": "Depuis 2012",
-          "texte": "des captations à Eurosatory, pour la presse spécialisée"
+          "valeur": "FED et Milipol 2021",
+          "texte": "couverts pour le magazine, et relance de sa chaîne audiovisuelle sur YouTube"
         }
       ],
       "operationnels": {
@@ -1169,17 +1179,6 @@
           "rkVNQGSf9tE",
           "cdmiJ98rPck",
           "ygB4SjvIGg0"
-        ]
-      },
-      "salons": {
-        "titre": "Entretiens et captations de salon",
-        "texte": "Dont deux entretiens avec le dirigeant de PGM Précision, le fabricant du fusil Hécate II que j'ai pu côtoyer sur le terrain, en Côte d'Ivoire.",
-        "films": [
-          "ypQIBmMxru8",
-          "ZU_uP_fc4fY",
-          "F8hEzZFJXyI",
-          "XHaB_xejsi0",
-          "n7ahiCbSb0E"
         ]
       }
     },
@@ -1356,6 +1355,45 @@
         {
           "texte": "Défense et sécurité",
           "url": "/defense-et-securite/",
+          "style": "contour"
+        }
+      ]
+    },
+    "theatrum-belli": {
+      "titre": "Theatrum Belli",
+      "entete": {
+        "surtitre": "Défense et sécurité · Médias",
+        "titre": "Theatrum Belli",
+        "texte": "Chez Theatrum Belli, j'ai créé la chaîne YouTube « Canal TB », participé à Nuntius Belli et collaboré à la veille sur les réseaux sociaux."
+      },
+      "films": [
+        "ypQIBmMxru8",
+        "XHaB_xejsi0",
+        "n7ahiCbSb0E",
+        "QUhc5drglAs",
+        "J-EwxwK9gIQ"
+      ]
+    },
+    "edr": {
+      "titre": "EDR",
+      "entete": {
+        "surtitre": "Défense et sécurité · Médias",
+        "titre": "European Defense Review",
+        "texte": "Les films officiels du show daily d'Eurosatory 2022, pour le partenaire média du salon."
+      },
+      "texte": "Quatre épisodes, quatre écritures : cinématique, pop-rock avec un plan-séquence de près de deux minutes, électro, puis un retour au cinéma. L'équivalent d'un 52 minutes tourné et monté en une dizaine de jours.",
+      "showreel": "iUGtVSS_B7U",
+      "showreel_legende": "Showreel Eurosatory 2022 : images tournées avec les industriels et les forces.",
+      "films": [
+        "bhsuc7c241k",
+        "AcNQO-oy2UA",
+        "S3CpTXKa7iA",
+        "4PUFyZn7TV8"
+      ],
+      "boutons": [
+        {
+          "texte": "Tous les films Eurosatory 2022",
+          "url": "https://www.youtube.com/playlist?list=PLpV-5U4pNRWlCMZO7UaqWA7eWqIAEeJV3",
           "style": "contour"
         }
       ]
@@ -2593,6 +2631,8 @@
     "serie-serval": "Mali, 2013 : dix-huit films sur l'opération Serval, vus plus de deux millions de fois et repris par la presse.",
     "histoire": "La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes et des entretiens avec des vétérans.",
     "histoire-1er-rcp": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.",
-    "prestations": "Films institutionnels et documentaires, portraits, captations d'événements, stratégie et communication."
+    "prestations": "Films institutionnels et documentaires, portraits, captations d'événements, stratégie et communication.",
+    "theatrum-belli": "Chez Theatrum Belli : la chaîne Canal TB, Nuntius Belli, et des entretiens avec des experts de la défense.",
+    "edr": "Les films officiels du show daily d'Eurosatory 2022, pour European Defense Review, partenaire média du salon."
   }
 }

@@ -721,14 +721,33 @@ def page_operationnels():
     c = SITE['pages']['operationnels']
     entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
     fid = films_par_id()
-    op, sa = c['operationnels'], c['salons']
+    op = c['operationnels']
     corps = P.section([P.chiffres(c['chiffres']),
         {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-        P.titre(op['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=20), P.grille([P.carte(fid[i]) for i in op['films']], 3),
-        {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-        P.titre(sa['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=12), P.ligne(sa['texte'], 1.0, DOUX, 20, largeur=720),
-        P.grille([P.carte(fid[i]) for i in sa['films']], 4)], padding=(24, 24, 16), padding_bas=(96, 72, 56))
+        P.titre(op['titre'], 3, taille=(1.5, 1.4, 1.3), marge_bas=20), P.grille([P.carte(fid[i]) for i in op['films']], 3)],
+        padding=(24, 24, 16), padding_bas=(96, 72, 56))
     return c['titre'], [entete, corps]
+
+
+def page_theatrum_belli():
+    P = Page('theatrum-belli')
+    c = SITE['pages']['theatrum-belli']
+    entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
+    fid = films_par_id()
+    corps = P.section([P.grille([P.carte(fid[i]) for i in c['films']], 3)], padding=(24, 24, 16), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, corps]
+
+
+def page_edr():
+    P = Page('edr')
+    c = SITE['pages']['edr']
+    entete = P.entete_page(avec_retour(c['entete'], '← Médias', '/medias-defense/'))
+    fid = films_par_id()
+    showreel = P.section(video(c['showreel']) + [P.ligne(c['showreel_legende'], 0.85, DOUX, 0, police=MONO)],
+                         padding=(0, 0, 0), padding_bas=(40, 32, 24))
+    corps = P.section([P.ligne(c['texte'], 1.0625, DOUX, 32, largeur=720), P.grille([P.carte(fid[i]) for i in c['films']], 4),
+                       P.boutons(c['boutons'], marge_haut=36)], padding=(16, 16, 8), padding_bas=(96, 72, 56))
+    return c['titre'], [entete, showreel, corps]
 
 
 def page_serie_serval():
@@ -858,6 +877,7 @@ PAGES = {
     'industriels': lambda: page_hub('industriels'), 'arquus': lambda: page_industriel('arquus'),
     'unac': lambda: page_industriel('unac'), 'texelis-knds': lambda: page_industriel('texelis-knds'),
     'medias-defense': lambda: page_hub('medias-defense'), 'operationnels': page_operationnels, 'serie-serval': page_serie_serval,
+    'theatrum-belli': page_theatrum_belli, 'edr': page_edr,
     'histoire': lambda: page_hub('histoire'), 'histoire-1er-rcp': page_histoire_1er_rcp,
     'prestations': page_prestations,
     'mentions-legales': lambda: page_legale('mentions-legales'), 'confidentialite': lambda: page_legale('confidentialite'),

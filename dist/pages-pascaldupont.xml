@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress/7.1.5" created="2026-11-30 09:02" -->
+	<!-- generator="WordPress/7.1.5" created="2026-11-30 10:08" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -29,7 +29,7 @@
 	<title>Pascal Dupont</title>
 	<link>https://pascaldupont.fr</link>
 	<description>Auteur-réalisateur documentaire</description>
-	<pubDate>Mon, 30 Nov 2026 09:02:20 +0000</pubDate>
+	<pubDate>Mon, 30 Nov 2026 10:08:01 +0000</pubDate>
 	<language>en-US</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url></wp:base_site_url>
@@ -2000,7 +2000,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h79","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-defense-et-securite-h79 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h79">Des collaborations avec les médias du secteur défense : Opérationnels, et la série sur l'opération Serval.</p>
+<p class="kt-adv-headingpd-defense-et-securite-h79 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-defense-et-securite-h79">Des collaborations avec les médias du secteur : Theatrum Belli, Opérationnels, European Defense Review, et la série sur l'opération Serval.</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-defense-et-securite-h80","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
@@ -2194,8 +2194,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>11</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 09:27:48]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 08:27:48]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-30 09:27:48]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-30 08:27:48]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:07:03]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:07:03]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[defense-et-securite]]></wp:post_name>
@@ -2337,74 +2337,30 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-16-c","kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-documentaires-16-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-14-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[56,40,0],"colLayout":"equal","verticalAlignment":"middle","firstColumnWidth":55,"secondColumnWidth":45,"padding":[0,0,0,0],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-12-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-12-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=DOIkFS4peF8\u0026list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l","linkTarget":true,"linkTitle":"Voir « La nuit leur appartient » sur YouTube (nouvel onglet)","uniqueID":"pd-documentaires-h7","borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h7 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=DOIkFS4peF8&amp;list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l" class="kb-advanced-image-link" target="_blank" aria-label="Voir « La nuit leur appartient » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/DOIkFS4peF8/hqdefault.jpg" alt="Image du film « La nuit leur appartient »" class="kb-img"/></div></a></figure>
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-12-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=c4xGjV6-sNg","linkTarget":true,"linkTitle":"Voir « Chroniques du 93 » sur YouTube (nouvel onglet)","uniqueID":"pd-documentaires-h7","borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-documentaires-h7 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=c4xGjV6-sNg" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Chroniques du 93 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/c4xGjV6-sNg/hqdefault.jpg" alt="Image du film « Chroniques du 93 »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image --></div></div>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-13-c","kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-documentaires-13-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h8","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h8">W9 · 2008</p>
+<p class="kt-adv-headingpd-documentaires-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h8">France 4 · 2010</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-documentaires-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h9">La nuit leur appartient</h2>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
-<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:list {"className":"pd-faits"} -->
-<ul class="wp-block-list pd-faits"><!-- wp:list-item -->
-<li>52 minutes, pour la centième d'Enquête d'action</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Remis en avant pour les cinq ans de l'émission</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Sur YouTube en six parties, enchaînées automatiquement</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-documentaires-10-g","margin":[{"desk":[24,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.5,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-documentaires-10-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-documentaires-11-b","text":"Voir le film","link":"https://www.youtube.com/watch?v=DOIkFS4peF8\u0026list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l","target":"_blank","padding":[0.5,1,0.5,1],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.85,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
-<!-- /wp:kadence/advancedbtn --></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout --></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout -->
-
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-22-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[56,"",56,""],"maxWidthUnit":"rem","padding":[72,"",72,""],"mobilePadding":[40,"",40,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"anchor":"film-3","kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-23-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-23-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-21-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[56,40,0],"colLayout":"equal","verticalAlignment":"middle","firstColumnWidth":55,"secondColumnWidth":45,"padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-19-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-19-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=c4xGjV6-sNg","linkTarget":true,"linkTitle":"Voir « Chroniques du 93 » sur YouTube (nouvel onglet)","uniqueID":"pd-documentaires-h10","borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h10 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=c4xGjV6-sNg" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Chroniques du 93 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/c4xGjV6-sNg/hqdefault.jpg" alt="Image du film « Chroniques du 93 »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-20-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-20-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h11","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h11">France 4 · 2010</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h12","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-documentaires-h12 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h12">Chroniques du 93</h2>
+<h2 class="kt-adv-headingpd-documentaires-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h9">Chroniques du 93</h2>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
 <p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">En 2010, j'ai décidé de passer la barrière du périphérique. Caméra à l'épaule, j'ai suivi jour et nuit les policiers de la compagnie d'intervention et de sécurisation de Seine-Saint-Denis, d'Aubervilliers à Bobigny, d'Aulnay-sous-Bois à La Courneuve. Un énorme succès, et un film qui fait encore aujourd'hui référence sur les violences urbaines.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h13","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
-<p class="kt-adv-headingpd-documentaires-h13 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h13">« À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93. »</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h10","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
+<p class="kt-adv-headingpd-documentaires-h10 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h10">« À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93. »</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h14","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h14">France Télévisions, communiqué de presse, 9 novembre 2010</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h11","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h11">France Télévisions, communiqué de presse, 9 novembre 2010</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:list {"className":"pd-faits"} -->
@@ -2425,8 +2381,52 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-documentaires-10-g","margin":[{"desk":[24,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.5,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-documentaires-10-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-documentaires-11-b","text":"Voir le film","link":"https://www.youtube.com/watch?v=c4xGjV6-sNg","target":"_blank","padding":[0.5,1,0.5,1],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.85,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-22-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[56,"",56,""],"maxWidthUnit":"rem","padding":[72,"",72,""],"mobilePadding":[40,"",40,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"anchor":"film-3","kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-23-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-23-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-21-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[56,40,0],"colLayout":"equal","verticalAlignment":"middle","firstColumnWidth":55,"secondColumnWidth":45,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-19-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-19-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=DOIkFS4peF8\u0026list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l","linkTarget":true,"linkTitle":"Voir « La nuit leur appartient » sur YouTube (nouvel onglet)","uniqueID":"pd-documentaires-h12","borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-documentaires-h12 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=DOIkFS4peF8&amp;list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l" class="kb-advanced-image-link" target="_blank" aria-label="Voir « La nuit leur appartient » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/DOIkFS4peF8/hqdefault.jpg" alt="Image du film « La nuit leur appartient »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-20-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-20-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h13","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h13 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h13">W9 · 2008</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h14","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-headingpd-documentaires-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h14">La nuit leur appartient</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
+<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Journaliste reporter d'images pour M6, j'ai vite compris que l'actualité n'était pas ma voie. Je suis allé seul proposer ce film à W9 : les BAC de nuit de Paris, héritières du mythique commissaire Broussard, n'avaient, à ma connaissance, jamais été filmées. La chaîne, qui achetait surtout des programmes, en a fait l'une de ses premières productions internes, un tournant relevé par « Médias, le magazine », sur France 5.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"pd-faits"} -->
+<ul class="wp-block-list pd-faits"><!-- wp:list-item -->
+<li>52 minutes, pour la centième d'Enquête d'action</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Remis en avant pour les cinq ans de l'émission</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sur YouTube en six parties, enchaînées automatiquement</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
 <!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-documentaires-17-g","margin":[{"desk":[24,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.5,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-documentaires-17-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-documentaires-18-b","text":"Voir le film","link":"https://www.youtube.com/watch?v=c4xGjV6-sNg","target":"_blank","padding":[0.5,1,0.5,1],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.85,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-documentaires-17-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-documentaires-18-b","text":"Voir le film","link":"https://www.youtube.com/watch?v=DOIkFS4peF8\u0026list=PLJkQiJPLkeXLuPvm5WtKy5oCKN-U52G_l","target":"_blank","padding":[0.5,1,0.5,1],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.85,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
 <!-- /wp:kadence/advancedbtn --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
@@ -2722,8 +2722,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>12</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 09:27:48]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 08:27:48]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-30 09:27:48]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-30 08:27:48]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:07:19]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:07:19]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[documentaires]]></wp:post_name>
@@ -4620,39 +4620,67 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h4","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
-<p class="kt-adv-headingpd-medias-defense-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h4">Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012.</p>
+<p class="kt-adv-headingpd-medias-defense-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h4">Des collaborations avec les médias de la défense : Theatrum Belli, Opérationnels, European Defense Review, et la série sur l'opération Serval.</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-medias-defense-6-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-7-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-medias-defense-7-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-medias-defense-5-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-medias-defense-8-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-9-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-medias-defense-9-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-medias-defense-7-r","columns":3,"tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-3-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-medias-defense-3-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h5","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
-<h2 class="kt-adv-headingpd-medias-defense-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h5">Opérationnels</h2>
+<h2 class="kt-adv-headingpd-medias-defense-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h5">Theatrum Belli</h2>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h6","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-medias-defense-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h6">La relance du canal audiovisuel du magazine, et des captations de salon depuis 2012.</p>
+<p class="kt-adv-headingpd-medias-defense-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h6">La chaîne « Canal TB », Nuntius Belli et la veille sur les réseaux sociaux.</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h7","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-medias-defense-h7 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h7"><a href="/operationnels/">En savoir plus →</a></p>
+<p class="kt-adv-headingpd-medias-defense-h7 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h7"><a href="/theatrum-belli/">En savoir plus →</a></p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-4-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-medias-defense-4-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h8","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
-<h2 class="kt-adv-headingpd-medias-defense-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h8">Série Serval</h2>
+<h2 class="kt-adv-headingpd-medias-defense-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h8">Opérationnels</h2>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h9","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-medias-defense-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h9">Mali, 2013 : dix-huit films repris par la presse nationale et internationale.</p>
+<p class="kt-adv-headingpd-medias-defense-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h9">Le FED et Milipol 2021, et la relance de sa chaîne audiovisuelle.</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h10","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-medias-defense-h10 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h10"><a href="/serie-serval/">En savoir plus →</a></p>
+<p class="kt-adv-headingpd-medias-defense-h10 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h10"><a href="/operationnels/">En savoir plus →</a></p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-5-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-medias-defense-5-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h11","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
+<h2 class="kt-adv-headingpd-medias-defense-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h11">Série Serval</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h12","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
+<p class="kt-adv-headingpd-medias-defense-h12 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h12">Mali, 2013 : dix-huit films repris par la presse nationale et internationale.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h13","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-medias-defense-h13 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h13"><a href="/serie-serval/">En savoir plus →</a></p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-medias-defense-6-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-medias-defense-6-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h14","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
+<h2 class="kt-adv-headingpd-medias-defense-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h14">EDR</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h15","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
+<p class="kt-adv-headingpd-medias-defense-h15 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-medias-defense-h15">Le show daily d'Eurosatory 2022, pour European Defense Review.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-medias-defense-h16","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-medias-defense-h16 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-medias-defense-h16"><a href="/edr/">En savoir plus →</a></p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
@@ -4662,8 +4690,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>18</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 09:27:49]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 08:27:49]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-30 10:00:16]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-30 09:00:16]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:06:47]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:06:47]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[medias-defense]]></wp:post_name>
@@ -4863,135 +4891,55 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/operationnels/</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"20_c33acf-12","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_9863ab-6c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_9863ab-6c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"20_631783-89","color":"palette4","sizeType":"rem","margin":[0,"",20,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette4","linkHoverColor":"palette3","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-heading20_631783-89 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-heading20_631783-89"><a href="/medias-defense/">← Médias</a></p>
+		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-operationnels-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-2-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-operationnels-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h1","color":"palette4","sizeType":"rem","margin":[0,"",20,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette4","linkHoverColor":"palette3","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h1 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-operationnels-h1"><a href="/medias-defense/">← Médias</a></p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_df49f6-43","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_df49f6-43 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_df49f6-43">Défense et sécurité · Médias</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h2","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h2">Défense et sécurité · Médias</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"20_ee4401-7b","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
-<h1 class="kt-adv-heading20_ee4401-7b wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_ee4401-7b">Opérationnels</h1>
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-operationnels-h3","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
+<h1 class="kt-adv-headingpd-operationnels-h3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h3">Opérationnels</h1>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_2a7e57-77","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
-<p class="kt-adv-heading20_2a7e57-77 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_2a7e57-77">Au fil des salons, des collaborations ponctuelles avec des médias de référence du secteur : la relance du canal audiovisuel du magazine Opérationnels, et des captations à Eurosatory depuis 2012.</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h4","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h4">La couverture du FED (Forum Entreprises Défense) 2021 et de Milipol 2021 pour le magazine, et la relance de sa chaîne audiovisuelle sur YouTube.</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"20_1d6ec7-eb","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_7714d0-dc","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_7714d0-dc"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"20_5ffd04-6e","columns":4,"mobileLayout":"two-grid","tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[36,28,24],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_235e0b-65","padding":[16,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_235e0b-65"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"20_7ddc15-6d","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",10,""],"htmlTag":"p","fontSize":[2.8,2.6,2.4],"fontHeight":[1,"",""]} -->
-<p class="kt-adv-heading20_7ddc15-6d wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_7ddc15-6d">139 000</p>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-operationnels-12-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-13-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-operationnels-13-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-operationnels-5-r","columns":4,"mobileLayout":"two-grid","tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[36,28,24],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-3-c","padding":[16,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-operationnels-3-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h5","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",10,""],"htmlTag":"p","fontSize":[2.8,2.6,2.4],"fontHeight":[1,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h5">139 000</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_221cd5-a2","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_221cd5-a2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_221cd5-a2">vues pour le film sur la frégate de défense et d'intervention de Naval Group</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h6","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h6">vues pour le film sur la frégate de défense et d'intervention de Naval Group</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"20_229ba3-9a","padding":[16,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_229ba3-9a"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"20_b7ed08-cf","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",10,""],"htmlTag":"p","fontSize":[2.8,2.6,2.4],"fontHeight":[1,"",""]} -->
-<p class="kt-adv-heading20_b7ed08-cf wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_b7ed08-cf">Depuis 2012</p>
+<!-- wp:kadence/column {"id":2,"borderWidth":["","","",""],"uniqueID":"pd-operationnels-4-c","padding":[16,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-operationnels-4-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h7","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",10,""],"htmlTag":"p","fontSize":[2.8,2.6,2.4],"fontHeight":[1,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h7">FED et Milipol 2021</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_790f31-f2","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_790f31-f2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_790f31-f2">des captations à Eurosatory, pour la presse spécialisée</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h8","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h8">couverts pour le magazine, et relance de sa chaîne audiovisuelle sur YouTube</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"id":3,"borderWidth":["","","",""],"uniqueID":"20_785bf9-23","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_785bf9-23"><div class="kt-inside-inner-col"></div></div>
+<!-- wp:kadence/column {"id":3,"borderWidth":["","","",""],"uniqueID":"20_d498b1-ec","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column20_d498b1-ec"><div class="kt-inside-inner-col"></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"id":4,"borderWidth":["","","",""],"uniqueID":"20_01fbfe-5e","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-column20_01fbfe-5e"><div class="kt-inside-inner-col"></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout -->
-
-<!-- wp:spacer {"height":"48px"} -->
-<div style="height:48px" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_6b7b1b-a9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[1.5,1.4,1.3],"fontHeight":[1.1,"",""]} -->
-<h3 class="kt-adv-heading20_6b7b1b-a9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_6b7b1b-a9">Pour le magazine Opérationnels</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/rowlayout {"uniqueID":"20_a58f8b-cb","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_0722b4-de","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_0722b4-de pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=M9cVuGh9AEg","linkTarget":true,"linkTitle":"Voir « Naval Group, la frégate de défense et d'intervention (FDI) » sur YouTube (nouvel onglet)","uniqueID":"20_45cb92-76","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_45cb92-76 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=M9cVuGh9AEg" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Naval Group, la frégate de défense et d'intervention (FDI) » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/M9cVuGh9AEg/hqdefault.jpg" alt="Vignette du film « Naval Group, la frégate de défense et d'intervention (FDI) »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_22cea2-55","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_22cea2-55 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_22cea2-55">Naval Group, la frégate de défense et d'intervention (FDI)</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"20_e91f53-a7","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_e91f53-a7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_e91f53-a7">Pour le magazine Opérationnels · 139 000 vues · 4 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_c7f321-c6","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_c7f321-c6 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=zrM2IovBxd8","linkTarget":true,"linkTitle":"Voir « Naval Group, démonstrateur de drone sous-marin océanique » sur YouTube (nouvel onglet)","uniqueID":"20_c7db15-ca","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_c7db15-ca kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=zrM2IovBxd8" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Naval Group, démonstrateur de drone sous-marin océanique » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/zrM2IovBxd8/hqdefault.jpg" alt="Vignette du film « Naval Group, démonstrateur de drone sous-marin océanique »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_664cc4-a3","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_664cc4-a3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_664cc4-a3">Naval Group, démonstrateur de drone sous-marin océanique</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"20_1291c8-35","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_1291c8-35 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_1291c8-35">Pour le magazine Opérationnels · 1 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_d2e746-11","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_d2e746-11 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=rkVNQGSf9tE","linkTarget":true,"linkTitle":"Voir « Drone Safran Patroller, armée de Terre » sur YouTube (nouvel onglet)","uniqueID":"20_cad01a-8e","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_cad01a-8e kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=rkVNQGSf9tE" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Drone Safran Patroller, armée de Terre » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/rkVNQGSf9tE/hqdefault.jpg" alt="Vignette du film « Drone Safran Patroller, armée de Terre »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_a805a1-bc","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_a805a1-bc wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_a805a1-bc">Drone Safran Patroller, armée de Terre</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"20_26edb1-20","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_26edb1-20 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_26edb1-20">Pour le magazine Opérationnels · 19 000 vues · 3 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_535164-b6","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_535164-b6 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=cdmiJ98rPck","linkTarget":true,"linkTitle":"Voir « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 » sur YouTube (nouvel onglet)","uniqueID":"20_1d95fb-e0","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_1d95fb-e0 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=cdmiJ98rPck" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/cdmiJ98rPck/hqdefault.jpg" alt="Vignette du film « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_3ffa05-d9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_3ffa05-d9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_3ffa05-d9">Milipol 2021, sécurisation des Jeux olympiques de Paris 2024</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"20_a15d94-26","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_a15d94-26 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_a15d94-26">Conférence de presse, pour le magazine Opérationnels · 57 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_f78270-09","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_f78270-09 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=ygB4SjvIGg0","linkTarget":true,"linkTitle":"Voir « La France, Naval Group et l'Australie, retour sur une idylle » sur YouTube (nouvel onglet)","uniqueID":"20_41401f-34","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_41401f-34 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=ygB4SjvIGg0" class="kb-advanced-image-link" target="_blank" aria-label="Voir « La France, Naval Group et l'Australie, retour sur une idylle » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/ygB4SjvIGg0/hqdefault.jpg" alt="Vignette du film « La France, Naval Group et l'Australie, retour sur une idylle »" class="kb-img"/></div></a></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_47d560-d0","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_47d560-d0 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_47d560-d0">La France, Naval Group et l'Australie, retour sur une idylle</h3>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"20_7a4090-95","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_7a4090-95 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_7a4090-95">Pour le magazine Opérationnels · 12 min</p>
-<!-- /wp:kadence/advancedheading --></div></article>
+<!-- wp:kadence/column {"id":4,"borderWidth":["","","",""],"uniqueID":"20_26d60d-87","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column20_26d60d-87"><div class="kt-inside-inner-col"></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
@@ -4999,82 +4947,78 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <div style="height:48px" aria-hidden="true" class="wp-block-spacer"></div>
 <!-- /wp:spacer -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_4e98c5-90","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.5,1.4,1.3],"fontHeight":[1.1,"",""]} -->
-<h3 class="kt-adv-heading20_4e98c5-90 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_4e98c5-90">Entretiens et captations de salon</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[1.5,1.4,1.3],"fontHeight":[1.1,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h9">Pour le magazine Opérationnels</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_586d95-4e","color":"palette4","sizeType":"rem","margin":[0,"",20,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
-<p class="kt-adv-heading20_586d95-4e wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_586d95-4e">Dont deux entretiens avec le dirigeant de PGM Précision, le fabricant du fusil Hécate II que j'ai pu côtoyer sur le terrain, en Côte d'Ivoire.</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/rowlayout {"uniqueID":"20_a651c4-12","columns":4,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_28ca9c-6b","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_28ca9c-6b pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=ypQIBmMxru8","linkTarget":true,"linkTitle":"Voir « Chevaucher le Tigre » sur YouTube (nouvel onglet)","uniqueID":"20_73b1e4-60","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_73b1e4-60 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=ypQIBmMxru8" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Chevaucher le Tigre » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/ypQIBmMxru8/hqdefault.jpg" alt="Vignette du film « Chevaucher le Tigre »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-operationnels-11-r","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-6-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-operationnels-6-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=M9cVuGh9AEg","linkTarget":true,"linkTitle":"Voir « Naval Group, la frégate de défense et d'intervention (FDI) » sur YouTube (nouvel onglet)","uniqueID":"pd-operationnels-h10","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-operationnels-h10 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=M9cVuGh9AEg" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Naval Group, la frégate de défense et d'intervention (FDI) » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/M9cVuGh9AEg/hqdefault.jpg" alt="Vignette du film « Naval Group, la frégate de défense et d'intervention (FDI) »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_dea3f0-d7","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_dea3f0-d7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_dea3f0-d7">Chevaucher le Tigre</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h11","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h11">Naval Group, la frégate de défense et d'intervention (FDI)</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_e4fb9c-e8","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_e4fb9c-e8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_e4fb9c-e8">Eurosatory 2014 · 51 000 vues · 9 min</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h12","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h12 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h12">Pour le magazine Opérationnels · 139 000 vues · 4 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_94ab0e-2c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_94ab0e-2c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=ZU_uP_fc4fY","linkTarget":true,"linkTitle":"Voir « PGM Précision, entretien avec le dirigeant » sur YouTube (nouvel onglet)","uniqueID":"20_3f405a-a2","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_3f405a-a2 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=ZU_uP_fc4fY" class="kb-advanced-image-link" target="_blank" aria-label="Voir « PGM Précision, entretien avec le dirigeant » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/ZU_uP_fc4fY/hqdefault.jpg" alt="Vignette du film « PGM Précision, entretien avec le dirigeant »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-7-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-operationnels-7-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=zrM2IovBxd8","linkTarget":true,"linkTitle":"Voir « Naval Group, démonstrateur de drone sous-marin océanique » sur YouTube (nouvel onglet)","uniqueID":"pd-operationnels-h13","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-operationnels-h13 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=zrM2IovBxd8" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Naval Group, démonstrateur de drone sous-marin océanique » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/zrM2IovBxd8/hqdefault.jpg" alt="Vignette du film « Naval Group, démonstrateur de drone sous-marin océanique »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_0745bb-70","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_0745bb-70 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_0745bb-70">PGM Précision, entretien avec le dirigeant</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h14","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h14">Naval Group, démonstrateur de drone sous-marin océanique</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_b162ea-7f","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_b162ea-7f wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_b162ea-7f">Eurosatory 2014 · 8 min</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h15","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h15 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h15">Pour le magazine Opérationnels · 1 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_ab34dd-a7","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_ab34dd-a7 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=F8hEzZFJXyI","linkTarget":true,"linkTitle":"Voir « PGM Précision, présentation de l'Ultima Ratio » sur YouTube (nouvel onglet)","uniqueID":"20_8a3b03-bb","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_8a3b03-bb kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=F8hEzZFJXyI" class="kb-advanced-image-link" target="_blank" aria-label="Voir « PGM Précision, présentation de l'Ultima Ratio » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/F8hEzZFJXyI/hqdefault.jpg" alt="Vignette du film « PGM Précision, présentation de l'Ultima Ratio »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-8-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-operationnels-8-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=rkVNQGSf9tE","linkTarget":true,"linkTitle":"Voir « Drone Safran Patroller, armée de Terre » sur YouTube (nouvel onglet)","uniqueID":"pd-operationnels-h16","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-operationnels-h16 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=rkVNQGSf9tE" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Drone Safran Patroller, armée de Terre » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/rkVNQGSf9tE/hqdefault.jpg" alt="Vignette du film « Drone Safran Patroller, armée de Terre »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_96f2bd-47","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_96f2bd-47 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_96f2bd-47">PGM Précision, présentation de l'Ultima Ratio</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h17","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h17 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h17">Drone Safran Patroller, armée de Terre</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_fe5014-44","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_fe5014-44 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_fe5014-44">Eurosatory 2022 · 22 000 vues, diffusé sur leur propre chaîne · 25 min</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h18","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h18 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h18">Pour le magazine Opérationnels · 19 000 vues · 3 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_e93124-46","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_e93124-46 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=XHaB_xejsi0","linkTarget":true,"linkTitle":"Voir « Le général Vincent Desportes, à propos du Panhard CRAB » sur YouTube (nouvel onglet)","uniqueID":"20_8a49f8-f7","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_8a49f8-f7 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=XHaB_xejsi0" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Le général Vincent Desportes, à propos du Panhard CRAB » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/XHaB_xejsi0/hqdefault.jpg" alt="Vignette du film « Le général Vincent Desportes, à propos du Panhard CRAB »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-9-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-operationnels-9-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=cdmiJ98rPck","linkTarget":true,"linkTitle":"Voir « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 » sur YouTube (nouvel onglet)","uniqueID":"pd-operationnels-h19","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-operationnels-h19 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=cdmiJ98rPck" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/cdmiJ98rPck/hqdefault.jpg" alt="Vignette du film « Milipol 2021, sécurisation des Jeux olympiques de Paris 2024 »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_587fbb-5f","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_587fbb-5f wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_587fbb-5f">Le général Vincent Desportes, à propos du Panhard CRAB</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h20","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h20 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h20">Milipol 2021, sécurisation des Jeux olympiques de Paris 2024</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"20_cb6846-c5","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-heading20_cb6846-c5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_cb6846-c5">Eurosatory 2012 · 18 min</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h21","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h21 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h21">Conférence de presse, pour le magazine Opérationnels · 57 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"20_856df2-e8","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
-<article class="wp-block-kadence-column kadence-column20_856df2-e8 pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=n7ahiCbSb0E","linkTarget":true,"linkTitle":"Voir « Thales à Eurosatory 2012 » sur YouTube (nouvel onglet)","uniqueID":"20_b3394c-e8","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-image20_b3394c-e8 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=n7ahiCbSb0E" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Thales à Eurosatory 2012 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/n7ahiCbSb0E/hqdefault.jpg" alt="Vignette du film « Thales à Eurosatory 2012 »" class="kb-img"/></div></a></figure>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-operationnels-10-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-operationnels-10-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=ygB4SjvIGg0","linkTarget":true,"linkTitle":"Voir « La France, Naval Group et l'Australie, retour sur une idylle » sur YouTube (nouvel onglet)","uniqueID":"pd-operationnels-h22","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-operationnels-h22 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=ygB4SjvIGg0" class="kb-advanced-image-link" target="_blank" aria-label="Voir « La France, Naval Group et l'Australie, retour sur une idylle » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/ygB4SjvIGg0/hqdefault.jpg" alt="Vignette du film « La France, Naval Group et l'Australie, retour sur une idylle »" class="kb-img"/></div></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"20_b230eb-26","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
-<h3 class="kt-adv-heading20_b230eb-26 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading20_b230eb-26">Thales à Eurosatory 2012</h3>
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-operationnels-h23","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-operationnels-h23 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h23">La France, Naval Group et l'Australie, retour sur une idylle</h3>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h41","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-operationnels-h41 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h41">Eurosatory 2012 · 16 min</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-operationnels-h24","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-operationnels-h24 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-operationnels-h24">Pour le magazine Opérationnels · 12 min</p>
 <!-- /wp:kadence/advancedheading --></div></article>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
@@ -5084,8 +5028,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>20</wp:post_id>
 		<wp:post_date><![CDATA[2026-11-30 09:27:49]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-11-30 08:27:49]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-11-30 10:01:14]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-11-30 09:01:14]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:06:33]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:06:33]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[operationnels]]></wp:post_name>
@@ -6150,6 +6094,386 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
 		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Theatrum Belli]]></title>
+		<link>https://pascaldupont.fr/theatrum-belli/</link>
+		<pubDate>Mon, 30 Nov 2026 10:07:34 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://pascaldupont.fr/?page_id=61</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-theatrum-belli-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-2-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-theatrum-belli-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h1","color":"palette4","sizeType":"rem","margin":[0,"",20,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette4","linkHoverColor":"palette3","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h1 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-theatrum-belli-h1"><a href="/medias-defense/">← Médias</a></p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h2","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h2">Défense et sécurité · Médias</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-theatrum-belli-h3","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
+<h1 class="kt-adv-headingpd-theatrum-belli-h3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h3">Theatrum Belli</h1>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h4","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h4">Chez Theatrum Belli, j'ai créé la chaîne YouTube « Canal TB », participé à Nuntius Belli et collaboré à la veille sur les réseaux sociaux.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-theatrum-belli-9-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-10-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-theatrum-belli-10-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-theatrum-belli-8-r","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-3-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-theatrum-belli-3-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=ypQIBmMxru8","linkTarget":true,"linkTitle":"Voir « Chevaucher le Tigre » sur YouTube (nouvel onglet)","uniqueID":"pd-theatrum-belli-h5","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-theatrum-belli-h5 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=ypQIBmMxru8" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Chevaucher le Tigre » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/ypQIBmMxru8/hqdefault.jpg" alt="Vignette du film « Chevaucher le Tigre »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-theatrum-belli-h6","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-theatrum-belli-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h6">Chevaucher le Tigre</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h7","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h7">Eurosatory 2014 · 51 000 vues · 9 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-4-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-theatrum-belli-4-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=XHaB_xejsi0","linkTarget":true,"linkTitle":"Voir « Le général Vincent Desportes, à propos du Panhard CRAB » sur YouTube (nouvel onglet)","uniqueID":"pd-theatrum-belli-h8","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-theatrum-belli-h8 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=XHaB_xejsi0" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Le général Vincent Desportes, à propos du Panhard CRAB » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/XHaB_xejsi0/hqdefault.jpg" alt="Vignette du film « Le général Vincent Desportes, à propos du Panhard CRAB »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-theatrum-belli-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-theatrum-belli-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h9">Le général Vincent Desportes, à propos du Panhard CRAB</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h10","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h10 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h10">Eurosatory 2012 · 18 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-5-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-theatrum-belli-5-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=n7ahiCbSb0E","linkTarget":true,"linkTitle":"Voir « Thales à Eurosatory 2012 » sur YouTube (nouvel onglet)","uniqueID":"pd-theatrum-belli-h11","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-theatrum-belli-h11 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=n7ahiCbSb0E" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Thales à Eurosatory 2012 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/n7ahiCbSb0E/hqdefault.jpg" alt="Vignette du film « Thales à Eurosatory 2012 »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-theatrum-belli-h12","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-theatrum-belli-h12 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h12">Thales à Eurosatory 2012</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h13","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h13 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h13">Eurosatory 2012 · 16 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-6-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-theatrum-belli-6-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=QUhc5drglAs","linkTarget":true,"linkTitle":"Voir « Guerre en milieu urbain » sur YouTube (nouvel onglet)","uniqueID":"pd-theatrum-belli-h14","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-theatrum-belli-h14 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=QUhc5drglAs" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Guerre en milieu urbain » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/QUhc5drglAs/hqdefault.jpg" alt="Vignette du film « Guerre en milieu urbain »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h15","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h15 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h15">Entretien</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-theatrum-belli-h16","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-theatrum-belli-h16 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h16">Guerre en milieu urbain</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h17","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h17 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h17">Entretien avec Pierre Santoni, co-auteur de « L'ultime champ de bataille » · 17 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-theatrum-belli-7-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-theatrum-belli-7-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=J-EwxwK9gIQ","linkTarget":true,"linkTitle":"Voir « Armée française, seuil critique ? » sur YouTube (nouvel onglet)","uniqueID":"pd-theatrum-belli-h18","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-theatrum-belli-h18 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=J-EwxwK9gIQ" class="kb-advanced-image-link" target="_blank" aria-label="Voir « Armée française, seuil critique ? » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/J-EwxwK9gIQ/hqdefault.jpg" alt="Vignette du film « Armée française, seuil critique ? »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h19","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h19 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h19">Entretien</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-theatrum-belli-h20","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-theatrum-belli-h20 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h20">Armée française, seuil critique ?</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-theatrum-belli-h21","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-theatrum-belli-h21 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-theatrum-belli-h21">Entretien avec le général Pinard Legry, président de l'ASAF · juin 2012 · relayé par Zone Militaire · 14 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Chez Theatrum Belli : la chaîne Canal TB, Nuntius Belli, et des entretiens avec des experts de la défense.]]></excerpt:encoded>
+		<wp:post_id>61</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 11:07:34]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 10:07:34]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:07:34]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:07:34]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[theatrum-belli]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_transparent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_title]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_layout]]></wp:meta_key>
+		<wp:meta_value><![CDATA[fullwidth]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_sidebar_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_content_style]]></wp:meta_key>
+		<wp:meta_value><![CDATA[unboxed]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_vertical_padding]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature_position]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_header]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_footer]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_classname]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_pd_page]]></wp:meta_key>
+		<wp:meta_value><![CDATA[theatrum-belli]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[EDR]]></title>
+		<link>https://pascaldupont.fr/edr/</link>
+		<pubDate>Mon, 30 Nov 2026 10:07:49 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://pascaldupont.fr/?page_id=63</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-edr-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-2-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-edr-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h1","color":"palette4","sizeType":"rem","margin":[0,"",20,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette4","linkHoverColor":"palette3","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-edr-h1 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-edr-h1"><a href="/medias-defense/">← Médias</a></p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h2","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h2">Défense et sécurité · Médias</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-edr-h3","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
+<h1 class="kt-adv-headingpd-edr-h3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h3">European Defense Review</h1>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h4","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<p class="kt-adv-headingpd-edr-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h4">Les films officiels du show daily d'Eurosatory 2022, pour le partenaire média du salon.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-edr-3-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[0,"",32,""],"maxWidthUnit":"rem","padding":[0,"",40,""],"mobilePadding":[0,"",24,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-4-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-edr-4-c"><div class="kt-inside-inner-col"><!-- wp:embed {"url":"https://www.youtube.com/watch?v=iUGtVSS_B7U","type":"video","providerNameSlug":"youtube","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+https://www.youtube.com/watch?v=iUGtVSS_B7U
+</div></figure>
+<!-- /wp:embed -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h5","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.85,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-edr-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h5">Showreel Eurosatory 2022 : images tournées avec les industriels et les forces.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-edr-12-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[16,"",72,""],"maxWidthUnit":"rem","padding":[16,"",96,""],"mobilePadding":[8,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-13-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-edr-13-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h6","color":"palette4","sizeType":"rem","margin":[0,"",32,""],"htmlTag":"p","fontSize":[1.0625,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<p class="kt-adv-headingpd-edr-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h6">Quatre épisodes, quatre écritures : cinématique, pop-rock avec un plan-séquence de près de deux minutes, électro, puis un retour au cinéma. L'équivalent d'un 52 minutes tourné et monté en une dizaine de jours.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-edr-9-r","columns":4,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"margin":[0,"",0,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-5-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-edr-5-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=bhsuc7c241k","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)","uniqueID":"pd-edr-h7","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-edr-h7 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=bhsuc7c241k" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 1 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/bhsuc7c241k/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 1 »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h8","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h8">European Defense Review</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-edr-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-edr-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h9">EDR Show Daily, épisode 1</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h10","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h10 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h10">Eurosatory 2022 · 6 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-6-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-edr-6-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=AcNQO-oy2UA","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 2 » sur YouTube (nouvel onglet)","uniqueID":"pd-edr-h11","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-edr-h11 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=AcNQO-oy2UA" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 2 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/AcNQO-oy2UA/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 2 »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h12","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h12 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h12">European Defense Review</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-edr-h13","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-edr-h13 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h13">EDR Show Daily, épisode 2</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h14","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h14">Eurosatory 2022 · 4 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-7-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-edr-7-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=S3CpTXKa7iA","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 3 » sur YouTube (nouvel onglet)","uniqueID":"pd-edr-h15","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-edr-h15 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=S3CpTXKa7iA" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 3 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/S3CpTXKa7iA/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 3 »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h16","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h16 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h16">European Defense Review</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-edr-h17","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-edr-h17 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h17">EDR Show Daily, épisode 3</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h18","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h18 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h18">Eurosatory 2022 · 3 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-edr-8-c","htmlTag":"article","kbVersion":2,"className":"pd-carte"} -->
+<article class="wp-block-kadence-column kadence-columnpd-edr-8-c pd-carte"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"ratio":"land169","useRatio":true,"link":"https://www.youtube.com/watch?v=4PUFyZn7TV8","linkTarget":true,"linkTitle":"Voir « EDR Show Daily, épisode 4 » sur YouTube (nouvel onglet)","uniqueID":"pd-edr-h19","marginDesktop":[0,0,14,0],"borderRadius":[2,2,2,2]} -->
+<figure class="wp-block-kadence-image kb-imagepd-edr-h19 kb-image-is-ratio-size"><a href="https://www.youtube.com/watch?v=4PUFyZn7TV8" class="kb-advanced-image-link" target="_blank" aria-label="Voir « EDR Show Daily, épisode 4 » sur YouTube (nouvel onglet)" rel="noopener noreferrer"><div class="kb-is-ratio-image kb-image-ratio-land169"><img src="https://i.ytimg.com/vi/4PUFyZn7TV8/hqdefault.jpg" alt="Vignette du film « EDR Show Daily, épisode 4 »" class="kb-img"/></div></a></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h20","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",6,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h20 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h20">European Defense Review</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-edr-h21","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",6,""],"fontSize":[1.35,1.3,1.25],"fontHeight":[1.2,"",""]} -->
+<h3 class="kt-adv-headingpd-edr-h21 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h21">EDR Show Daily, épisode 4</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-edr-h22","color":"palette4","sizeType":"rem","margin":[0,"",6,""],"htmlTag":"p","fontSize":[0.92,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-edr-h22 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-edr-h22">Eurosatory 2022 · 3 min</p>
+<!-- /wp:kadence/advancedheading --></div></article>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-edr-10-g","margin":[{"desk":[36,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-edr-10-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-edr-11-b","text":"Tous les films Eurosatory 2022","link":"https://www.youtube.com/playlist?list=PLpV-5U4pNRWlCMZO7UaqWA7eWqIAEeJV3","target":"_blank","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"palette3","background":"transparent","colorHover":"palette9","backgroundHover":"palette3","borderStyle":[{"top":["#a9b6c0","solid",1],"right":["#a9b6c0","solid",1],"bottom":["#a9b6c0","solid",1],"left":["#a9b6c0","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#e8e6e1","solid",1],"right":["#e8e6e1","solid",1],"bottom":["#e8e6e1","solid",1],"left":["#e8e6e1","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"inheritStyles":"outline","typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Les films officiels du show daily d'Eurosatory 2022, pour European Defense Review, partenaire média du salon.]]></excerpt:encoded>
+		<wp:post_id>63</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-30 11:07:49]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-30 10:07:49]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-30 11:07:49]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-30 10:07:49]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[edr]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_transparent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_title]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_layout]]></wp:meta_key>
+		<wp:meta_value><![CDATA[fullwidth]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_sidebar_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_content_style]]></wp:meta_key>
+		<wp:meta_value><![CDATA[unboxed]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_vertical_padding]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature_position]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_header]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_footer]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_classname]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_pd_page]]></wp:meta_key>
+		<wp:meta_value><![CDATA[edr]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_oembed_3f7441bc1d6721247b6877c2c7bd7828]]></wp:meta_key>
+		<wp:meta_value><![CDATA[<iframe title="Showreel Eurosatory 2022" width="720" height="405" src="https://www.youtube.com/embed/iUGtVSS_B7U?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_oembed_time_3f7441bc1d6721247b6877c2c7bd7828]]></wp:meta_key>
+		<wp:meta_value><![CDATA[1796033270]]></wp:meta_value>
 		</wp:postmeta>
 							</item>
 				</channel>

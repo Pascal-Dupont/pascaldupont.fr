@@ -76,3 +76,10 @@
 - [x] Entretiens avec des vétérans : ce sont les films avec le capitaine Raymond Locci et le commandant Everrard (déjà sur Documentaires). Entrée ajoutée dans le sous-menu Histoire, renvoyant vers ces films.
 - [ ] Page sur le montage du film « Le 9e RCP dans la bataille de Souk Ahras » : reporté, « nous verrons en temps voulu ».
 - [ ] Classe Défense : commentaires élogieux à ajouter sous réserve de l'accord de leurs auteurs.
+
+## Mise à jour du 30 novembre 2026
+- [x] Histoire sort de « Défense et sécurité » et devient un onglet de premier niveau à part entière ; Défense et sécurité ne garde plus qu'Industriels et Médias.
+- [x] Theatrum Belli (chaîne Canal TB, Nuntius Belli, veille réseaux sociaux) : nouvelle page dans le sous-menu Médias, avec Chevaucher le Tigre, l'entretien avec le général Desportes, Thales à Eurosatory 2012, « Guerre en milieu urbain » (L'ultime champ de bataille) et l'entretien avec le général Pinard Legry.
+- [x] EDR (European Defense Review) : nouvelle page dans le sous-menu Médias, avec le showreel et les quatre épisodes du show daily Eurosatory 2022.
+- [x] Opérationnels : correction factuelle — pas de couverture Eurosatory, mais le FED 2021, Milipol 2021 et la relance de la chaîne audiovisuelle. Les entretiens de salon (PGM Précision x2) retirés de cette page, faute de lien établi avec Opérationnels.
+- [x] Documentaires : « Chroniques du 93 » remonté avant « La nuit leur appartient », plus important aux yeux de Pascal.
