@@ -1286,7 +1286,7 @@
       "items": [
         {
           "titre": "L'histoire du régiment, en chapitres",
-          "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production.",
+          "texte": "Des précurseurs à l'Algérie, en passant par la Seconde Guerre mondiale et l'Indochine : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment.",
           "url": "/histoire-1er-rcp/"
         },
         {
@@ -1301,12 +1301,13 @@
       "entete": {
         "surtitre": "Mémoire du 1er RCP",
         "titre": "L'histoire du régiment, en chapitres",
-        "texte": "Des précurseurs à l'Indochine, en passant par la libération de l'Alsace : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment. Le chapitre consacré à l'Algérie est en production."
+        "texte": "Des précurseurs à l'Algérie, en passant par la Seconde Guerre mondiale et l'Indochine : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment."
       },
       "films": [
         "RCP5",
         "RCP6",
         "RCP7",
+        "RCP8",
         "RCP4"
       ],
       "boutons": [
@@ -1733,10 +1734,19 @@
           {
             "id": "RCP8",
             "titre": "Histoire du régiment, chapitre 4",
-            "description": "L'Algérie · en production",
+            "description": "L'Algérie",
             "duree": "",
-            "liens": [],
-            "etiquette": "Bientôt"
+            "liens": [
+              {
+                "reseau": "Facebook",
+                "url": "https://www.facebook.com/share/v/1E7SKK5t22/"
+              },
+              {
+                "reseau": "Instagram",
+                "url": "https://www.instagram.com/reel/DgfjzWBInd9/"
+              }
+            ],
+            "etiquette": "Histoire"
           },
           {
             "id": "RCP9",
