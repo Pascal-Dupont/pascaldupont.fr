@@ -95,4 +95,4 @@
 - [ ] Erreurs 500 vues sur le site en ligne quand 23 pages sont demandées au même instant : voir un cache de pages ou l'offre OVH si cela se reproduit avec de vrais visiteurs.
 
 ## Version 3.4.1 (28 décembre 2026)
-- [ ] Carnets d'exil : passage du 16 janvier 1945 ajouté dans « Dans les carnets ». Zip à installer avant le 16 janvier 2027, avec l'accord de Thérèse.
+- [x] Carnets d'exil : passage du 16 janvier 1945 ajouté dans « Dans les carnets », en ligne et vérifié le 28 décembre 2026.
