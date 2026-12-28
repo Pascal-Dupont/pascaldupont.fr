@@ -313,7 +313,7 @@ function pd_creer_menu( $nom, $elements ) {
 }
 
 // Changer cette valeur à chaque nouvel envoi des pages : le réglage automatique (accueil, menus) est alors refait.
-const PD_VERSION_INSTALLATION = '3.4.0';
+const PD_VERSION_INSTALLATION = '3.4.1';
 
 function pd_installer_site() {
 	$p = pd_synchroniser_pages(); // crée ou met à jour chaque page à partir du thème ; voir plus haut

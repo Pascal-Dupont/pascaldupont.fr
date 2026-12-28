@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress/7.2" created="2026-12-28 15:45" -->
+	<!-- generator="WordPress/7.2" created="2026-12-28 15:59" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -29,7 +29,7 @@
 	<title>Pascal Dupont</title>
 	<link>https://pascaldupont.fr</link>
 	<description>Auteur-réalisateur documentaire</description>
-	<pubDate>Mon, 28 Dec 2026 15:45:44 +0000</pubDate>
+	<pubDate>Mon, 28 Dec 2026 15:59:29 +0000</pubDate>
 	<language>fr-FR</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url></wp:base_site_url>
@@ -404,8 +404,8 @@
 		<wp:post_id>4</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:19]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:19]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[a-propos]]></wp:post_name>
@@ -1132,8 +1132,8 @@
 		<wp:post_id>5</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[accueil]]></wp:post_name>
@@ -1258,8 +1258,8 @@
 		<wp:post_id>6</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[arquus]]></wp:post_name>
@@ -1396,8 +1396,8 @@
 		<wp:post_id>7</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[confidentialite]]></wp:post_name>
@@ -1520,8 +1520,8 @@
 		<wp:post_id>8</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[contact]]></wp:post_name>
@@ -2194,8 +2194,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>9</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:48]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:48]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[defense-et-securite]]></wp:post_name>
@@ -2628,8 +2628,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>10</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[documentaires]]></wp:post_name>
@@ -2822,8 +2822,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>11</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[edr]]></wp:post_name>
@@ -4014,8 +4014,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>12</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[films]]></wp:post_name>
@@ -4152,8 +4152,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>13</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[histoire]]></wp:post_name>
@@ -4366,8 +4366,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>14</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[histoire-1er-rcp]]></wp:post_name>
@@ -4522,8 +4522,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>15</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[industriels]]></wp:post_name>
@@ -4680,8 +4680,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>16</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[lakelab]]></wp:post_name>
@@ -4836,8 +4836,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>17</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[medias-defense]]></wp:post_name>
@@ -4966,8 +4966,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>18</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[mentions-legales]]></wp:post_name>
@@ -5174,8 +5174,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>19</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[operationnels]]></wp:post_name>
@@ -5364,8 +5364,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>20</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:45:37]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:45:37]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[prestations]]></wp:post_name>
@@ -5554,8 +5554,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>21</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[serie-serval]]></wp:post_name>
@@ -5684,8 +5684,8 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 		<wp:post_id>22</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[texelis-knds]]></wp:post_name>
@@ -6032,8 +6032,8 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 		<wp:post_id>23</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[thales]]></wp:post_name>
@@ -6302,8 +6302,8 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 		<wp:post_id>24</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[theatrum-belli]]></wp:post_name>
@@ -6432,8 +6432,8 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 		<wp:post_id>25</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:10]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:10]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:58:26]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:58:26]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[unac]]></wp:post_name>
@@ -6625,9 +6625,9 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-25-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",16,""],"maxWidthUnit":"rem","padding":[0,"",24,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-26-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-26-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h21","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"49_09d0c4-1e","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",16,""],"maxWidthUnit":"rem","padding":[0,"",24,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_93f401-6a","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_93f401-6a"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h21","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
 <h2 class="kt-adv-headingpd-carnets-dexil-h21 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h21">Dans les carnets</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -6670,7 +6670,29 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-24-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[36,0,40,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-22-c","kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-22-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-carnets-dexil-h26","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",6,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.2,1.2,1.15],"fontHeight":[1.4,"",""]} -->
-<h3 class="kt-adv-headingpd-carnets-dexil-h26 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h26">24 février 1945</h3>
+<h3 class="kt-adv-headingpd-carnets-dexil-h26 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h26">16 janvier 1945, 21 h 20</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Contrairement à son habitude, Jean descend à l'abri dès l'alerte. La première bombe tombe dix minutes plus tard, et les explosions roulent pendant plus d'une demi-heure. <mark style="background-color:rgba(0, 0, 0, 0);color:#1E3FA8" class="has-inline-color">« Car quel spectacle en sortant de notre trou! »</mark> Magdebourg brûle. <mark style="background-color:rgba(0, 0, 0, 0);color:#1E3FA8" class="has-inline-color">« d'ici on entend le ronflement du feu et par moments des explosions déchirent l'air. »</mark> Il est minuit quand les hommes se couchent.</p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-23-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-23-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-carnets-dexil-h27","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h27 pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-ciel-embrase.png" alt="Le ciel est entierement embrasé" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h28","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-headingpd-carnets-dexil-h28 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h28">Carnet n° 2, 16 janvier 1945</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_b74e1a-28","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[36,0,40,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_532ba6-87","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_532ba6-87"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"pd-carnets-dexil-h29","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",6,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.2,1.2,1.15],"fontHeight":[1.4,"",""]} -->
+<h3 class="kt-adv-headingpd-carnets-dexil-h29 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h29">24 février 1945</h3>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
@@ -6678,54 +6700,54 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-23-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-23-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-carnets-dexil-h27","className":"pd-exil-main"} -->
-<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h27 pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-reglement-club-moustaches.png" alt="Règlement du club des moustaquoitsch, en cinq articles, écrit de la main de Jean Raoul en février 1945" class="kb-img"/></figure>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-26-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-26-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-carnets-dexil-h30","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h30 pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-reglement-club-moustaches.png" alt="Règlement du club des moustaquoitsch, en cinq articles, écrit de la main de Jean Raoul en février 1945" class="kb-img"/></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h28","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
-<p class="kt-adv-headingpd-carnets-dexil-h28 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h28">Carnet n° 2, février 1945</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h31","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-headingpd-carnets-dexil-h31 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h31">Carnet n° 2, février 1945</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-29-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",80,""],"maxWidthUnit":"rem","padding":[0,"",104,""],"mobilePadding":[0,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-30-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-30-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-28-r","columns":1,"colLayout":"equal","padding":[48,0,0,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-27-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-27-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h29","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
-<h2 class="kt-adv-headingpd-carnets-dexil-h29 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h29">Un cheminot note l'heure</h2>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h30","color":"#101014","sizeType":"rem","margin":[0,"",24,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.125,"",""],"fontHeight":[1.65,"",""],"maxWidth":[640,"",""]} -->
-<p class="kt-adv-headingpd-carnets-dexil-h30 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h30">Jean a relevé les alertes aériennes comme on relève les trains. J'en ai compté 562, de décembre 1942 à avril 1945. Chaque trait bleu est une alerte, chaque trait orange un bombardement de Magdebourg. La nuit est au milieu.</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/image {"uniqueID":"pd-carnets-dexil-h31","className":"pd-exil-graphe"} -->
-<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h31 pd-exil-graphe"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-562-alertes-magdebourg.png" alt="Graphique des 562 alertes aériennes notées par Jean Raoul à Magdebourg entre décembre 1942 et avril 1945, rares en 1943, quotidiennes au printemps 1945" class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h32","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
-<p class="kt-adv-headingpd-carnets-dexil-h32 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h32">Relevé fait sur les deux carnets</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout --></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout -->
-
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-36-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#1E3FA8","align":"full","textColor":"#ffffff","tabletPadding":[80,"",80,""],"maxWidthUnit":"rem","padding":[104,"",104,""],"mobilePadding":[56,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-37-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-37-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-35-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"49_4b8eeb-3f","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",80,""],"maxWidthUnit":"rem","padding":[0,"",104,""],"mobilePadding":[0,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-33-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-33-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h33","color":"#ffffff","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
-<h2 class="kt-adv-headingpd-carnets-dexil-h33 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h33">Un film, et un livre</h2>
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-33-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_30cf71-c1","columns":1,"colLayout":"equal","padding":[48,0,0,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-30-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-30-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h32","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-headingpd-carnets-dexil-h32 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h32">Un cheminot note l'heure</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h33","color":"#101014","sizeType":"rem","margin":[0,"",24,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.125,"",""],"fontHeight":[1.65,"",""],"maxWidth":[640,"",""]} -->
+<p class="kt-adv-headingpd-carnets-dexil-h33 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h33">Jean a relevé les alertes aériennes comme on relève les trains. J'en ai compté 562, de décembre 1942 à avril 1945. Chaque trait bleu est une alerte, chaque trait orange un bombardement de Magdebourg. La nuit est au milieu.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/image {"uniqueID":"pd-carnets-dexil-h34","className":"pd-exil-graphe"} -->
+<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h34 pd-exil-graphe"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-562-alertes-magdebourg.png" alt="Graphique des 562 alertes aériennes notées par Jean Raoul à Magdebourg entre décembre 1942 et avril 1945, rares en 1943, quotidiennes au printemps 1945" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h35","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-headingpd-carnets-dexil-h35 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h35">Relevé fait sur les deux carnets</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_f91bf0-ae","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#1E3FA8","align":"full","textColor":"#ffffff","tabletPadding":[80,"",80,""],"maxWidthUnit":"rem","padding":[104,"",104,""],"mobilePadding":[56,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_8c8d6e-21","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_8c8d6e-21"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_d4165c-13","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_58e32e-37","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_58e32e-37"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h36","color":"#ffffff","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-headingpd-carnets-dexil-h36 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h36">Un film, et un livre</h2>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-34-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-34-c"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#ffffff"}}} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-37-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-37-c"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#ffffff"}}} -->
 <p class="has-text-color" style="color:#ffffff;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Que fait un pays de ceux qu'il a envoyés travailler chez l'ennemi, le jour où ils reviennent ? Le film part de cette question. Le livre donnera les deux carnets en entier, dans l'orthographe de Jean.</p>
 <!-- /wp:paragraph -->
 
@@ -6733,41 +6755,41 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <p class="has-text-color" style="color:#ffffff;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Les carnets sont numérisés et transcrits, mot pour mot. Lucile, ma compagne, y travaille avec moi, et ma mère, Thérèse, la fille de Jean, tient la page Facebook qui porte son nom. Des extraits ont paru dans <em>Guerres &amp; Histoire</em> en 2015. Si un éditeur ou un historien de la période passe par ici, il sera bien reçu.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-carnets-dexil-31-g","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-carnets-dexil-31-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-carnets-dexil-32-b","text":"Demander le dossier","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20demande%20de%20dossier","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#1E3FA8","background":"#ffffff","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#ffffff","solid",1],"right":["#ffffff","solid",1],"bottom":["#ffffff","solid",1],"left":["#ffffff","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"49_c05cb2-05","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns49_c05cb2-05"><!-- wp:kadence/singlebtn {"uniqueID":"49_01ca74-0b","text":"Demander le dossier","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20demande%20de%20dossier","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#1E3FA8","background":"#ffffff","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#ffffff","solid",1],"right":["#ffffff","solid",1],"bottom":["#ffffff","solid",1],"left":["#ffffff","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
 <!-- /wp:kadence/advancedbtn -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h34","color":"#ffffff","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
-<p class="kt-adv-headingpd-carnets-dexil-h34 pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h34">contact@pascaldupont.fr</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h37","color":"#ffffff","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
+<p class="kt-adv-headingpd-carnets-dexil-h37 pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h37">contact@pascaldupont.fr</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-38-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":100,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",0,""],"maxWidthUnit":"%","padding":[0,"",0,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil pd-exil-bord"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-39-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-39-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"link":"/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg","linkTarget":true,"linkTitle":"Agrandir la photo (nouvel onglet)","uniqueID":"pd-carnets-dexil-h35","className":"pd-exil-large"} -->
-<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h35 pd-exil-large"><a href="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg" class="kb-advanced-image-link" target="_blank" aria-label="Agrandir la photo (nouvel onglet)" rel="noopener noreferrer"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg" alt="Cinq hommes devant un baraquement à Magdebourg, Jean Raoul est le deuxième en partant de la gauche" class="kb-img"/></a></figure>
+<!-- wp:kadence/rowlayout {"uniqueID":"49_69c5e1-f8","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":100,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",0,""],"maxWidthUnit":"%","padding":[0,"",0,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil pd-exil-bord"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-42-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-42-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"link":"/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg","linkTarget":true,"linkTitle":"Agrandir la photo (nouvel onglet)","uniqueID":"pd-carnets-dexil-h38","className":"pd-exil-large"} -->
+<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h38 pd-exil-large"><a href="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg" class="kb-advanced-image-link" target="_blank" aria-label="Agrandir la photo (nouvel onglet)" rel="noopener noreferrer"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg" alt="Cinq hommes devant un baraquement à Magdebourg, Jean Raoul est le deuxième en partant de la gauche" class="kb-img"/></a></figure>
 <!-- /wp:kadence/image --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-45-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[14,"",80,""],"maxWidthUnit":"rem","padding":[14,"",104,""],"mobilePadding":[12,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-46-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-46-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h36","color":"#4a5663","sizeType":"rem","margin":[0,"",56,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
-<p class="kt-adv-headingpd-carnets-dexil-h36 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h36">Magdebourg. Jean Raoul est le deuxième en partant de la gauche</p>
+<!-- wp:kadence/rowlayout {"uniqueID":"49_d493be-a5","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[14,"",80,""],"maxWidthUnit":"rem","padding":[14,"",104,""],"mobilePadding":[12,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_7a98d8-85","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_7a98d8-85"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h39","color":"#4a5663","sizeType":"rem","margin":[0,"",56,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-headingpd-carnets-dexil-h39 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h39">Magdebourg. Jean Raoul est le deuxième en partant de la gauche</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-carnets-dexil-44-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-42-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-42-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h37","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
-<h2 class="kt-adv-headingpd-carnets-dexil-h37 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h37">Il reste quatre visages sans nom</h2>
+<!-- wp:kadence/rowlayout {"uniqueID":"49_45ee74-3c","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_b9b60d-b8","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_b9b60d-b8"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h40","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-headingpd-carnets-dexil-h40 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h40">Il reste quatre visages sans nom</h2>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-43-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-43-c"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-carnets-dexil-46-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-carnets-dexil-46-c"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
 <p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Sur cette photo prise à Magdebourg, Jean est le deuxième en partant de la gauche. Les quatre autres attendent encore leur nom.</p>
 <!-- /wp:paragraph -->
 
@@ -6775,24 +6797,24 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Les carnets citent Chaumont, Ducrocq, Ziefle, Mairesse, Rollot, Roudot, Présidial, Lambert (d'Arras), Gueudet (de Creil), Gabeloteau (de Paris), et Georges Zuberbuhler, prisonnier de guerre de Lunéville. La plupart travaillaient avec lui au dépôt, à Magdebourg ou à Buckau.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:kadence/image {"link":"/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg","linkTarget":true,"linkTitle":"Agrandir la photo (nouvel onglet)","uniqueID":"pd-carnets-dexil-h38","className":"pd-exil-seconde"} -->
-<figure class="wp-block-kadence-image kb-imagepd-carnets-dexil-h38 pd-exil-seconde"><a href="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" class="kb-advanced-image-link" target="_blank" aria-label="Agrandir la photo (nouvel onglet)" rel="noopener noreferrer"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" alt="Magdebourg. Entre camarades requis." class="kb-img"/></a></figure>
+<!-- wp:kadence/image {"link":"/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg","linkTarget":true,"linkTitle":"Agrandir la photo (nouvel onglet)","uniqueID":"49_a9fa97-a6","className":"pd-exil-seconde"} -->
+<figure class="wp-block-kadence-image kb-image49_a9fa97-a6 pd-exil-seconde"><a href="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" class="kb-advanced-image-link" target="_blank" aria-label="Agrandir la photo (nouvel onglet)" rel="noopener noreferrer"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" alt="Magdebourg. Entre camarades requis." class="kb-img"/></a></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h39","color":"#4a5663","sizeType":"rem","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
-<p class="kt-adv-headingpd-carnets-dexil-h39 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h39">Magdebourg. Entre camarades requis</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"49_ff3e5b-94","color":"#4a5663","sizeType":"rem","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_ff3e5b-94 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_ff3e5b-94">Magdebourg. Entre camarades requis</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
 <p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Si l'un de ces noms est celui de votre père, de votre grand-père ou d'un voisin, écrivez-moi. Une photo au fond d'un tiroir peut suffire.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-carnets-dexil-40-g","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-carnets-dexil-40-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-carnets-dexil-41-b","text":"Écrire à Pascal Dupont","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20un%20nom%20ou%20une%20photo","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ffffff","background":"#1E3FA8","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#1E3FA8","solid",1],"right":["#1E3FA8","solid",1],"bottom":["#1E3FA8","solid",1],"left":["#1E3FA8","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"49_fab9b4-c0","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns49_fab9b4-c0"><!-- wp:kadence/singlebtn {"uniqueID":"49_e213c2-15","text":"Écrire à Pascal Dupont","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20un%20nom%20ou%20une%20photo","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ffffff","background":"#1E3FA8","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#1E3FA8","solid",1],"right":["#1E3FA8","solid",1],"bottom":["#1E3FA8","solid",1],"left":["#1E3FA8","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
 <!-- /wp:kadence/advancedbtn -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-carnets-dexil-h40","color":"#101014","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
-<p class="kt-adv-headingpd-carnets-dexil-h40 pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-carnets-dexil-h40">contact@pascaldupont.fr, 06 86 31 15 96</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"49_d8ec44-f2","color":"#101014","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
+<p class="kt-adv-heading49_d8ec44-f2 pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_d8ec44-f2">contact@pascaldupont.fr, 06 86 31 15 96</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
@@ -6802,8 +6824,8 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 		<wp:post_id>49</wp:post_id>
 		<wp:post_date><![CDATA[2026-12-28 16:26:00]]></wp:post_date>
 		<wp:post_date_gmt><![CDATA[2026-12-28 15:26:00]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-28 16:44:33]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-28 15:44:33]]></wp:post_modified_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:59:23]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:59:23]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[carnets-dexil]]></wp:post_name>
