@@ -855,8 +855,10 @@ def page_carnets_dexil():
         t['attributes'].update({'typography': SANS, 'fontWeight': '600'})
         return t
 
-    def image(im, classe=None):
+    def image(im, classe=None, agrandir=False):
         a = {'url': PHOTOS + im['fichier'], 'alt': im.get('alt') or '%s. %s' % (im['lieu'], im['legende'])}
+        if agrandir:  # ouvre la photo entière : lire la lettre, reconnaître un visage
+            a.update({'link': PHOTOS + im['fichier'], 'linkTarget': True, 'linkTitle': 'Agrandir la photo (nouvel onglet)'})
         if classe:
             a['className'] = classe
         return {'name': 'kadence/image', 'attributes': a}
@@ -902,7 +904,7 @@ def page_carnets_dexil():
     i = c['intro']
     intro = section([deux([h2(i['titre'])], texte(i['paragraphes']) + [image(i['image'], 'pd-exil-main')])], bas=(72, 56, 40))
 
-    photos = section([P.rangee([P.colonne([image(ph, 'pd-exil-photo'), P.surtitre(ph['lieu'], couleur=BLEU, marge_bas=4), legende(ph['legende'])]) for ph in c['photos']],
+    photos = section([P.rangee([P.colonne([image(ph, 'pd-exil-photo', True), P.surtitre(ph['lieu'], couleur=BLEU, marge_bas=4), legende(ph['legende'])]) for ph in c['photos']],
                                layout='equal', tablette='two-grid', mobile='two-grid', gouttiere=[24, 20, 16], gouttiere_v=[32, 32, 28], columns=4)], haut=(0, 0, 0))
 
     k = c['carnets']
@@ -921,10 +923,10 @@ def page_carnets_dexil():
                      fond=BLEU, couleur='#ffffff')
 
     v = c['visages']
-    photo = P.section([image(v['photo'], 'pd-exil-large')], fond='#ffffff', texte=NOIR, padding=(0, 0, 0), classe='pd-exil pd-exil-bord')
+    photo = P.section([image(v['photo'], 'pd-exil-large', True)], fond='#ffffff', texte=NOIR, padding=(0, 0, 0), classe='pd-exil pd-exil-bord')
     photo['attributes'].update({'maxWidth': 100, 'maxWidthUnit': '%'})
     t = texte(v['paragraphes'])
-    seconde = [image(v['seconde'], 'pd-exil-seconde'), P.ligne(v['seconde']['legende'], 0.9, ENCRE_DOUX, 28, interligne=1.45)]
+    seconde = [image(v['seconde'], 'pd-exil-seconde', True), P.ligne(v['seconde']['legende'], 0.9, ENCRE_DOUX, 28, interligne=1.45)]
     visages = section([P.ligne(v['photo']['legende'], 0.9, ENCRE_DOUX, 56, interligne=1.45),
                        deux([h2(v['titre'])], t[:2] + seconde + t[2:] + [bouton(v['bouton']), P.ligne(v['adresse'], 1.0, NOIR, 0, classe='pd-exil-adresse')])], haut=(14, 14, 12))
     return c['titre'], [entete, intro, photos, carnets, alertes, projet, photo, visages]

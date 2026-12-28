@@ -544,6 +544,9 @@
            "attributes": {
             "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-escadrille.jpg",
             "alt": "Service militaire. Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune.",
+            "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-escadrille.jpg",
+            "linkTarget": true,
+            "linkTitle": "Agrandir la photo (nouvel onglet)",
             "className": "pd-exil-photo",
             "uniqueID": "pd-carnets-dexil-h9"
            }
@@ -630,6 +633,9 @@
            "attributes": {
             "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-designation-1942.jpg",
             "alt": "31 octobre 1942. « En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »",
+            "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-designation-1942.jpg",
+            "linkTarget": true,
+            "linkTitle": "Agrandir la photo (nouvel onglet)",
             "className": "pd-exil-photo",
             "uniqueID": "pd-carnets-dexil-h12"
            }
@@ -716,6 +722,9 @@
            "attributes": {
             "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-titre.jpg",
             "alt": "Vendredi 13 novembre 1942. La première page du carnet d'exil n° 1.",
+            "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-titre.jpg",
+            "linkTarget": true,
+            "linkTitle": "Agrandir la photo (nouvel onglet)",
             "className": "pd-exil-photo",
             "uniqueID": "pd-carnets-dexil-h15"
            }
@@ -802,6 +811,9 @@
            "attributes": {
             "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-magdebourg.jpg",
             "alt": "Magdebourg. Jean Raoul devant les baraquements.",
+            "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-magdebourg.jpg",
+            "linkTarget": true,
+            "linkTitle": "Agrandir la photo (nouvel onglet)",
             "className": "pd-exil-photo",
             "uniqueID": "pd-carnets-dexil-h18"
            }
@@ -2089,6 +2101,9 @@
        "attributes": {
         "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg",
         "alt": "Cinq hommes devant un baraquement à Magdebourg, Jean Raoul est le deuxième en partant de la gauche",
+        "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg",
+        "linkTarget": true,
+        "linkTitle": "Agrandir la photo (nouvel onglet)",
         "className": "pd-exil-large",
         "uniqueID": "pd-carnets-dexil-h35"
        }
@@ -2317,6 +2332,9 @@
            "attributes": {
             "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg",
             "alt": "Magdebourg. Entre camarades requis.",
+            "link": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg",
+            "linkTarget": true,
+            "linkTitle": "Agrandir la photo (nouvel onglet)",
             "className": "pd-exil-seconde",
             "uniqueID": "pd-carnets-dexil-h38"
            }

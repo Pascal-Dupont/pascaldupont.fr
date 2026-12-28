@@ -139,7 +139,8 @@ ul.pd-faits, .entry-content ul.pd-faits { list-style: none; margin: 8px 0 0; pad
 ul.pd-faits li { margin: 0; padding: .55rem 0; border-bottom: 1px solid #2c3a49; font-size: .95rem; color: #a9b6c0; }
 
 /* Page Carnets d'exil : blanc et bleu d'encre, visage de Jean Raoul dans l'en-tête (classes pd-exil-*) */
-.pd-exil .kb-img { display: block; }
+.pd-exil .kb-img, .pd-exil .kb-image-link, .pd-exil figure > a { display: block; }
+.pd-exil figure > a { cursor: zoom-in; }
 .pd-exil mark.has-inline-color { border-bottom: 0; font-weight: 500; }
 .pd-exil-tete .pd-exil-tete-texte { display: flex; flex-direction: column; justify-content: flex-start; }
 .pd-exil-tete .pd-exil-tete-texte > .kt-inside-inner-col { display: flex; flex: 1 0 auto; flex-direction: column; justify-content: flex-start; width: 100%; padding: clamp(24px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(28px, 4vw, 48px); background: linear-gradient(rgba(11, 21, 70, 0) 45%, rgba(11, 21, 70, .92) 88%); }

@@ -89,3 +89,7 @@
 - [ ] Titre manuscrit « Carnet d'Exil » : le « l » final est coupé net à droite dans l'image fournie. Fournir un scan plus large si possible.
 - [ ] Page Facebook au nom de Jean Raoul (tenue par Thérèse) : adresse à fournir pour en faire un lien.
 - [ ] Portrait de Jean Raoul : fichier actuel 740 × 1096. Une version plus grande serait plus nette sur grand écran.
+
+## Version 3.4.0 (28 décembre 2026)
+- [x] Images du bas de page chargées à l'approche, photos des Carnets d'exil agrandissables, aperçu de partage propre pour Histoire du 1er RCP et LAKELAB, description de la page Prestations, identifiant de connexion masqué aux visiteurs.
+- [ ] Erreurs 500 vues sur le site en ligne quand 23 pages sont demandées au même instant : voir un cache de pages ou l'offre OVH si cela se reproduit avec de vrais visiteurs.

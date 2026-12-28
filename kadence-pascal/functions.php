@@ -313,7 +313,7 @@ function pd_creer_menu( $nom, $elements ) {
 }
 
 // Changer cette valeur à chaque nouvel envoi des pages : le réglage automatique (accueil, menus) est alors refait.
-const PD_VERSION_INSTALLATION = '3.3.0';
+const PD_VERSION_INSTALLATION = '3.4.0';
 
 function pd_installer_site() {
 	$p = pd_synchroniser_pages(); // crée ou met à jour chaque page à partir du thème ; voir plus haut
@@ -494,12 +494,16 @@ add_action(
 		printf( '<meta property="og:url" content="%s">' . "\n", esc_url( get_permalink() ) );
 		printf( '<meta property="og:locale" content="fr_FR">' . "\n" );
 		// Image d'aperçu lors d'un partage : celle de la page si elle en a une, sinon la vignette de « Classe Défense ».
-		if ( is_page( 'carnets-dexil' ) ) {
-			printf( '<meta property="og:image" content="%s">' . "\n", esc_url( get_stylesheet_directory_uri() . '/assets/photos/carnets-dexil-partage-1200x630.jpg' ) );
-			echo '<meta property="og:image:width" content="1200">' . "\n" . '<meta property="og:image:height" content="630">' . "\n";
-		} else {
-			printf( '<meta property="og:image" content="%s">' . "\n", esc_url( 'https://i.ytimg.com/vi/nPQhUB8pEj8/hqdefault.jpg' ) );
-		}
+		$apercus = array(
+			'carnets-dexil'    => 'photos/carnets-dexil-partage-1200x630.jpg',
+			'histoire-1er-rcp' => 'vignettes/rcp8.jpg',
+			'lakelab'          => 'photos/lakelab-foret.jpg',
+		);
+		$slug  = (string) get_post_field( 'post_name', get_queried_object_id() );
+		$image = isset( $apercus[ $slug ] ) && file_exists( get_stylesheet_directory() . '/assets/' . $apercus[ $slug ] )
+			? get_stylesheet_directory_uri() . '/assets/' . $apercus[ $slug ]
+			: 'https://i.ytimg.com/vi/nPQhUB8pEj8/hqdefault.jpg';
+		printf( '<meta property="og:image" content="%s">' . "\n", esc_url( $image ) );
 		printf( '<meta name="twitter:card" content="summary_large_image">' . "\n" );
 		if ( is_front_page() ) {
 			// Fiche « personne » pour les moteurs de recherche.
@@ -612,4 +616,55 @@ add_action(
 		}
 	},
 	3
+);
+
+
+/* ------------------------------------------------------------------ */
+/* Vitesse et discrétion                                               */
+/* ------------------------------------------------------------------ */
+
+// Les images du bas de page ne se chargent qu'à l'approche : seules les quatre premières partent tout de suite.
+add_filter(
+	'the_content',
+	function ( $contenu ) {
+		$n = 0;
+		return (string) preg_replace_callback(
+			'/<img\b[^>]*>/i',
+			function ( $m ) use ( &$n ) {
+				++$n;
+				return ( $n <= 4 || false !== stripos( $m[0], ' loading=' ) ) ? $m[0] : preg_replace( '/^<img\b/i', '<img loading="lazy"', $m[0] );
+			},
+			$contenu
+		);
+	},
+	99
+);
+
+// L'identifiant de connexion n'a pas à être visible des visiteurs.
+add_filter(
+	'rest_endpoints',
+	function ( $routes ) {
+		if ( ! is_user_logged_in() ) {
+			unset( $routes['/wp/v2/users'], $routes['/wp/v2/users/(?P<id>[\\d]+)'] );
+		}
+		return $routes;
+	}
+);
+add_filter(
+	'wp_sitemaps_add_provider',
+	function ( $fournisseur, $nom ) {
+		return 'users' === $nom ? false : $fournisseur;
+	},
+	10,
+	2
+);
+add_action(
+	'template_redirect',
+	function () {
+		if ( is_author() ) {
+			wp_safe_redirect( home_url( '/' ), 301 );
+			exit;
+		}
+	},
+	1
 );
