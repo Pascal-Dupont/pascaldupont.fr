@@ -85,7 +85,7 @@
 - [x] Documentaires : « Chroniques du 93 » remonté avant « La nuit leur appartient », plus important aux yeux de Pascal.
 
 ## Carnets d'exil (page /carnets-dexil/, 28 décembre 2026)
-- [ ] Date de la photo des cinq hommes : l'ancienne section disait « Magdebourg, 4 août 1944 », la nouvelle légende ne donne pas de date. À confirmer avant de la remettre.
+- [x] Photo des cinq hommes : légende sans date, décision de Pascal (28 décembre 2026). L'ancienne section disait « 4 août 1944 ».
 - [ ] Titre manuscrit « Carnet d'Exil » : le « l » final est coupé net à droite dans l'image fournie. Fournir un scan plus large si possible.
 - [ ] Page Facebook au nom de Jean Raoul (tenue par Thérèse) : adresse à fournir pour en faire un lien.
 - [ ] Portrait de Jean Raoul : fichier actuel 740 × 1096. Une version plus grande serait plus nette sur grand écran.
