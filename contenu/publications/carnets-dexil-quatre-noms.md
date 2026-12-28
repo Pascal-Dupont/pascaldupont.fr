@@ -1,7 +1,7 @@
 # Publication « Qui les reconnaît ? »
 
 Visuel : `carnets-dexil-quatre-noms.png` (1080 × 1350, Facebook et Instagram).
-Dates proposées : dimanche 3 janvier 2027 vers 19 h, relance samedi 16 janvier 2027.
+Dates proposées : dimanche 3 janvier 2027 vers 19 h, relance samedi 16 janvier 2027 à 21 h 28 (carnets-dexil-16-janvier-1945.md).
 
 Cinq hommes devant un baraquement, à Magdebourg, pendant la guerre. Un seul a retrouvé son nom.
 
