@@ -1007,13 +1007,11 @@
         }
       },
       "projet": {
-        "surtitre": "En développement · Documentaire, livre illustré, cinéma",
+        "surtitre": "En développement · Film documentaire et livre",
         "titre": "Carnets d'exil",
-        "soustitre": "Jean Raoul, cheminot lorrain requis pour l'Allemagne, 1942-1944",
+        "soustitre": "Jean Raoul, requis à Magdebourg, 1942-1945",
         "paragraphes": [
-          "Le 13 octobre 1942, vers 15 heures, une affiche est apposée au dépôt de Blainville : la première liste des requis pour l'Allemagne. Sept noms, dont celui de Jean Raoul, ajusteur au dépôt. Le 12 novembre, il quitte Nancy pour le dépôt de Magdebourg.",
-          "Pendant deux ans, il tient un carnet. Les camarades, le travail, les permissions, les prisonniers russes, puis les bombardements de Magdebourg, le débarquement, l'attentat contre Hitler. Une écriture sobre, précise, parfois ironique, au jour le jour, jusqu'au 6 octobre 1944.",
-          "Jean Raoul était mon grand-père. Ses carnets viennent d'être entièrement numérisés et transcrits. J'en fais un documentaire, et pourquoi pas un livre illustré puis un film de cinéma."
+          "Jean Raoul, cheminot de Lunéville, est requis en octobre 1942 pour travailler en Allemagne. À Magdebourg, il répare des locomotives, note 562 alertes aériennes et remplit deux carnets, jusqu'à son retour en mai 1945. C'était mon grand-père. Un film documentaire et un livre sont en développement."
         ],
         "extrait": {
           "texte": "C'était la 1re liste des requis pour l'Allemagne. Elle comprenait 7 noms dont le mien. Cette fois, plus de doute, c'est bien vrai.",
@@ -1021,41 +1019,16 @@
         },
         "images": [
           {
-            "fichier": "jean-raoul-portrait.jpg",
+            "fichier": "jean-raoul-portrait-nb.jpg",
             "lieu": "Jean Raoul",
             "legende": "Photographie d'identité, restaurée."
-          },
-          {
-            "fichier": "jean-raoul-carnet-titre.jpg",
-            "lieu": "Vendredi 13 novembre 1942",
-            "legende": "La première page du carnet d'exil n° 1."
-          },
-          {
-            "fichier": "jean-raoul-escadrille.jpg",
-            "lieu": "Service militaire",
-            "legende": "Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune."
-          },
-          {
-            "fichier": "jean-raoul-designation-1942.jpg",
-            "lieu": "31 octobre 1942",
-            "legende": "« En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »"
-          },
-          {
-            "fichier": "jean-raoul-magdebourg.jpg",
-            "lieu": "Magdebourg",
-            "legende": "Jean Raoul devant les baraquements."
-          },
-          {
-            "fichier": "jean-raoul-camarades-1944.jpg",
-            "lieu": "Magdebourg, 4 août 1944",
-            "legende": "Jean Raoul et ses camarades."
-          },
-          {
-            "fichier": "jean-raoul-cinq-camarades.jpg",
-            "lieu": "Magdebourg",
-            "legende": "Entre camarades requis."
           }
-        ]
+        ],
+        "bouton": {
+          "texte": "Voir la page Carnets d'exil",
+          "url": "/carnets-dexil/",
+          "style": "plein"
+        }
       }
     },
     "industriels": {
@@ -1290,6 +1263,11 @@
           "url": "/histoire-1er-rcp/"
         },
         {
+          "titre": "Carnets d'exil",
+          "texte": "Deux carnets, 284 pages, écrits à Magdebourg par un cheminot de Lunéville requis en Allemagne. Un film documentaire et un livre en développement.",
+          "url": "/carnets-dexil/"
+        },
+        {
           "titre": "Entretiens avec des vétérans",
           "texte": "Le capitaine Raymond Locci et le commandant Everrard, parachutistes de la guerre d'Indochine, témoignent face caméra pour l'amicale du 1er RCP.",
           "url": "/documentaires/#film-5"
@@ -1398,6 +1376,129 @@
           "style": "contour"
         }
       ]
+    },
+    "carnets-dexil": {
+      "titre": "Carnets d'exil",
+      "entete": {
+        "h1": "Carnets d'exil",
+        "titre_image": "carnets-dexil-titre-manuscrit.png",
+        "titre_alt": "Carnet d'Exil, titre dessiné par Jean Raoul sur la couverture de ses carnets",
+        "fond": "carnets-dexil-magdebourg-camp-cheminots.jpg",
+        "portrait": "jean-raoul-portrait-nb.jpg",
+        "portrait_alt": "Jean Raoul, photographie d'identité, restaurée",
+        "lignes": [
+          "Jean Raoul, cheminot de Lunéville, requis à Magdebourg de novembre 1942 à mai 1945",
+          "Film documentaire et livre de Pascal Dupont, en développement"
+        ]
+      },
+      "intro": {
+        "titre": "Mon grand-père avait vingt-huit ans et un métier utile",
+        "paragraphes": [
+          "En octobre 1942, c'était une mauvaise combinaison. Le 13, une affiche est posée au dépôt de Blainville, en Lorraine : sept cheminots iront travailler en Allemagne, et le nom de Jean Raoul est dans la liste. C'est la Relève, quelques mois avant la loi sur le STO. Vichy échange trois ouvriers qualifiés contre un prisonnier.",
+          "Il arrive à Magdebourg le vendredi 13 novembre, béret sur la tête. Personne ne l'attend.",
+          "Il y restera deux ans et demi, à réparer des locomotives. Il écrira aussi deux carnets, 284 pages destinées à ses parents, au cas où il ne rentrerait pas. Il est rentré. Les carnets aussi, et il n'en revenait pas lui-même :"
+        ],
+        "image": {
+          "fichier": "jean-raoul-carnet-ouf.png",
+          "alt": "Par bonheur je les ai ramené moi même. Ouf !!!!"
+        }
+      },
+      "photos": [
+        {
+          "fichier": "jean-raoul-escadrille.jpg",
+          "lieu": "Service militaire",
+          "legende": "Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune."
+        },
+        {
+          "fichier": "jean-raoul-designation-1942.jpg",
+          "lieu": "31 octobre 1942",
+          "legende": "« En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »"
+        },
+        {
+          "fichier": "jean-raoul-carnet-titre.jpg",
+          "lieu": "Vendredi 13 novembre 1942",
+          "legende": "La première page du carnet d'exil n° 1."
+        },
+        {
+          "fichier": "jean-raoul-magdebourg.jpg",
+          "lieu": "Magdebourg",
+          "legende": "Jean Raoul devant les baraquements."
+        }
+      ],
+      "carnets": {
+        "titre": "Dans les carnets",
+        "extraits": [
+          {
+            "titre": "4 juin 1943, en pleine nuit",
+            "texte": "Une permission. Trente-cinq gares et quarante-deux heures de train, par la Hollande et la Belgique, pour arriver devant la maison de ses parents. [[« la porte s'ouvrait; la même qui, sept mois plus tôt s'était refermée derrière moi... »]] Dix jours plus tard, il repart pour l'Allemagne.",
+            "image": {
+              "fichier": "jean-raoul-carnet-coups-de-sonnette.png",
+              "alt": "trois petits coups de sonnette..."
+            }
+          },
+          {
+            "titre": "9 août 1944",
+            "texte": "Un quartier de Magdebourg éventré par les bombes, des gens encore ensevelis dans les caves. Juste en face, les fenêtres sont grandes ouvertes.",
+            "image": {
+              "fichier": "jean-raoul-carnet-piano.png",
+              "alt": "quelqu'un tapotait sur un piano!"
+            }
+          },
+          {
+            "titre": "24 février 1945",
+            "texte": "Entre deux alertes, les huit hommes de la chambre fondent un club de moustachus. Règlement en cinq articles, concours prévu pour le 24 mars. L'article III impose de garder la bacchante jusqu'à la fin des hostilités. Elle tiendra un mois : il fallait bien se moucher, et ménager les mouchoirs.",
+            "image": {
+              "fichier": "jean-raoul-reglement-club-moustaches.png",
+              "alt": "Règlement du club des moustaquoitsch, en cinq articles, écrit de la main de Jean Raoul en février 1945",
+              "legende": "Carnet n° 2, février 1945"
+            }
+          }
+        ]
+      },
+      "alertes": {
+        "titre": "Un cheminot note l'heure",
+        "texte": "Jean a relevé les alertes aériennes comme on relève les trains. J'en ai compté 562, de décembre 1942 à avril 1945. Chaque trait bleu est une alerte, chaque trait orange un bombardement de Magdebourg. La nuit est au milieu.",
+        "image": {
+          "fichier": "jean-raoul-562-alertes-magdebourg.png",
+          "alt": "Graphique des 562 alertes aériennes notées par Jean Raoul à Magdebourg entre décembre 1942 et avril 1945, rares en 1943, quotidiennes au printemps 1945",
+          "legende": "Relevé fait sur les deux carnets"
+        }
+      },
+      "projet": {
+        "titre": "Un film, et un livre",
+        "paragraphes": [
+          "Que fait un pays de ceux qu'il a envoyés travailler chez l'ennemi, le jour où ils reviennent ? Le film part de cette question. Le livre donnera les deux carnets en entier, dans l'orthographe de Jean.",
+          "Les carnets sont numérisés et transcrits, mot pour mot. Lucile, ma compagne, y travaille avec moi, et ma mère, Thérèse, la fille de Jean, tient la page Facebook qui porte son nom. Des extraits ont paru dans <em>Guerres & Histoire</em> en 2015. Si un éditeur ou un historien de la période passe par ici, il sera bien reçu."
+        ],
+        "bouton": {
+          "texte": "Demander le dossier",
+          "url": "mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20demande%20de%20dossier"
+        },
+        "adresse": "contact@pascaldupont.fr"
+      },
+      "visages": {
+        "photo": {
+          "fichier": "jean-raoul-camarades-magdebourg-visages-a-nommer.jpg",
+          "alt": "Cinq hommes devant un baraquement à Magdebourg, Jean Raoul est le deuxième en partant de la gauche",
+          "legende": "Magdebourg. Jean Raoul est le deuxième en partant de la gauche"
+        },
+        "titre": "Il reste quatre visages sans nom",
+        "paragraphes": [
+          "Sur cette photo prise à Magdebourg, Jean est le deuxième en partant de la gauche. Les quatre autres attendent encore leur nom.",
+          "Les carnets citent Chaumont, Ducrocq, Ziefle, Mairesse, Rollot, Roudot, Présidial, Lambert (d'Arras), Gueudet (de Creil), Gabeloteau (de Paris), et Georges Zuberbuhler, prisonnier de guerre de Lunéville. La plupart travaillaient avec lui au dépôt, à Magdebourg ou à Buckau.",
+          "Si l'un de ces noms est celui de votre père, de votre grand-père ou d'un voisin, écrivez-moi. Une photo au fond d'un tiroir peut suffire."
+        ],
+        "seconde": {
+          "fichier": "jean-raoul-cinq-camarades.jpg",
+          "alt": "Magdebourg. Entre camarades requis.",
+          "legende": "Magdebourg. Entre camarades requis"
+        },
+        "bouton": {
+          "texte": "Écrire à Pascal Dupont",
+          "url": "mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20un%20nom%20ou%20une%20photo"
+        },
+        "adresse": "contact@pascaldupont.fr, 06 86 31 15 96"
+      }
     }
   },
   "films": {
@@ -2643,6 +2744,7 @@
     "histoire-1er-rcp": "L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.",
     "prestations": "Films institutionnels et documentaires, portraits, captations d'événements, stratégie et communication.",
     "theatrum-belli": "Chez Theatrum Belli : la chaîne Canal TB, Nuntius Belli, et des entretiens avec des experts de la défense.",
-    "edr": "Les films officiels du show daily d'Eurosatory 2022, pour European Defense Review, partenaire média du salon."
+    "edr": "Les films officiels du show daily d'Eurosatory 2022, pour European Defense Review, partenaire média du salon.",
+    "carnets-dexil": "Les carnets de Jean Raoul, cheminot de Lunéville requis en Allemagne de 1942 à 1945. Un film documentaire et un livre en développement, par son petit-fils."
   }
 }

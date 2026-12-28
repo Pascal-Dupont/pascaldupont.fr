@@ -16,7 +16,7 @@
 <!-- 7. WordPress will then import each of the posts, pages, comments, categories, etc. -->
 <!--    contained in this file into your site. -->
 
-	<!-- generator="WordPress/7.1.5" created="2026-12-05 07:56" -->
+	<!-- generator="WordPress/7.2" created="2026-12-28 15:27" -->
 <rss version="2.0"
 	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
 	xmlns:content="http://purl.org/rss/1.0/modules/content/"
@@ -29,8 +29,8 @@
 	<title>Pascal Dupont</title>
 	<link>https://pascaldupont.fr</link>
 	<description>Auteur-réalisateur documentaire</description>
-	<pubDate>Sat, 05 Dec 2026 07:56:07 +0000</pubDate>
-	<language>en-US</language>
+	<pubDate>Mon, 28 Dec 2026 15:27:55 +0000</pubDate>
+	<language>fr-FR</language>
 	<wp:wxr_version>1.2</wp:wxr_version>
 	<wp:base_site_url></wp:base_site_url>
 	<wp:base_blog_url></wp:base_blog_url>
@@ -38,12 +38,12 @@
 		<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[admin]]></wp:author_login><wp:author_email><![CDATA[admin@exemple.test]]></wp:author_email><wp:author_display_name><![CDATA[admin]]></wp:author_display_name><wp:author_first_name><![CDATA[]]></wp:author_first_name><wp:author_last_name><![CDATA[]]></wp:author_last_name></wp:author>
 
 				
-	<generator>https://wordpress.org/?v=7.1.5</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 
 		<item>
 		<title><![CDATA[À propos]]></title>
 		<link>https://pascaldupont.fr/a-propos/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/a-propos/</guid>
 		<description></description>
@@ -401,11 +401,11 @@
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Auteur-réalisateur documentaire depuis vingt ans. Défense, mémoire combattante et transmission.]]></excerpt:encoded>
-		<wp:post_id>6</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>4</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[a-propos]]></wp:post_name>
@@ -471,7 +471,7 @@
 					<item>
 		<title><![CDATA[Accueil]]></title>
 		<link>https://pascaldupont.fr/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/accueil/</guid>
 		<description></description>
@@ -1129,11 +1129,11 @@
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Documentaires pour la télévision, portraits de témoins, films de mémoire. Je réalise aussi des films pour les institutions et les industriels de la défense.]]></excerpt:encoded>
-		<wp:post_id>7</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>5</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[accueil]]></wp:post_name>
@@ -1199,7 +1199,7 @@
 					<item>
 		<title><![CDATA[Arquus]]></title>
 		<link>https://pascaldupont.fr/arquus/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/arquus/</guid>
 		<description></description>
@@ -1255,11 +1255,11 @@
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Un reportage tourné à Milipol 2021, pour OPS TV, à l'occasion d'une présentation d'Arquus.]]></excerpt:encoded>
-		<wp:post_id>8</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>6</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[arquus]]></wp:post_name>
@@ -1325,7 +1325,7 @@
 					<item>
 		<title><![CDATA[Politique de confidentialité]]></title>
 		<link>https://pascaldupont.fr/confidentialite/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/confidentialite/</guid>
 		<description></description>
@@ -1393,11 +1393,11 @@
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>9</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>7</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[confidentialite]]></wp:post_name>
@@ -1463,7 +1463,7 @@
 					<item>
 		<title><![CDATA[Devis et contact]]></title>
 		<link>https://pascaldupont.fr/contact/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/contact/</guid>
 		<description></description>
@@ -1517,11 +1517,11 @@
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Un film, un portrait, une captation ? Décrivez-moi votre idée, je vous réponds personnellement.]]></excerpt:encoded>
-		<wp:post_id>10</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>8</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[contact]]></wp:post_name>
@@ -1587,7 +1587,7 @@
 					<item>
 		<title><![CDATA[Défense et sécurité]]></title>
 		<link>https://pascaldupont.fr/defense-et-securite/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/defense-et-securite/</guid>
 		<description></description>
@@ -2191,11 +2191,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Ancien combattant de l'infanterie parachutiste et officier de réserve, je connais le terrain, le vocabulaire et les contraintes de la communication de défense. Je réalise des films pour des régiments, des industriels et des salons.]]></excerpt:encoded>
-		<wp:post_id>11</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>9</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[defense-et-securite]]></wp:post_name>
@@ -2269,21 +2269,21 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Documentaires]]></title>
 		<link>https://pascaldupont.fr/documentaires/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/documentaires/</guid>
 		<description></description>
 		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-2-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h1","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h1","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h1">Auteur-réalisateur</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-documentaires-h2","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-documentaires-h2","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
 <h1 class="kt-adv-headingpd-documentaires-h2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h2">Documentaires</h1>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h3","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h3","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h3">Des films d'auteur pour la télévision et pour les fondations, tournés au plus près de ceux qu'ils racontent : la banlieue, la nuit parisienne, l'Amazonie, les blessés qui se relèvent, les derniers témoins.</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
@@ -2299,11 +2299,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-6-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-6-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h5","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-6-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h5","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h5">Fondation Résilience · 2026</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h6","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h6","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h6">Classe Défense</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2343,11 +2343,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-13-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-13-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h8","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-13-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h8","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h8">France 4 · 2010</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h9","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h9 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h9">Chroniques du 93</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2355,11 +2355,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">En 2010, j'ai décidé de passer la barrière du périphérique. Caméra à l'épaule, j'ai suivi jour et nuit les policiers de la compagnie d'intervention et de sécurisation de Seine-Saint-Denis, d'Aubervilliers à Bobigny, d'Aulnay-sous-Bois à La Courneuve. Un énorme succès, et un film qui fait encore aujourd'hui référence sur les violences urbaines.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h10","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h10","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
 <p class="kt-adv-headingpd-documentaires-h10 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h10">« À la première personne, le réalisateur Pascal Dupont nous fait vivre les jours et les nuits sous tension des policiers du 93. »</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h11","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h11","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h11">France Télévisions, communiqué de presse, 9 novembre 2010</p>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2399,11 +2399,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-20-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-20-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h13","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-20-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h13","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h13 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h13">W9 · 2008</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h14","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h14","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h14 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h14">La nuit leur appartient</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2443,11 +2443,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-28-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-28-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h16","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-28-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h16","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h16 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h16">Avec Pierre Bayle</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h17","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h17","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h17 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h17">Voix d'Amazonie</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2485,11 +2485,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-35-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-35-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h19","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-35-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h19","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h19 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h19">Amicale du 1er RCP · 2025</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h20","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h20","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h20 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h20">Capitaine Raymond Locci</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2525,11 +2525,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-42-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-42-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h22","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-42-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h22","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h22 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h22">Amicale du 1er RCP · 2025</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h23","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h23","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.6,2.2,1.9],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h23 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h23">Commandant Everrard</h2>
 <!-- /wp:kadence/advancedheading -->
 
@@ -2555,175 +2555,81 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-56-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"anchor":"carnets-d-exil","kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-57-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-57-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-54-r","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,32],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[56,40,0],"colLayout":"equal","firstColumnWidth":38,"secondColumnWidth":62,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/rowlayout {"uniqueID":"10_8c4632-fe","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"anchor":"carnets-d-exil","kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-52-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-52-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"10_7296f7-c6","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,0,32],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[56,40,0],"colLayout":"equal","verticalAlignment":"middle","firstColumnWidth":38,"secondColumnWidth":62,"padding":[0,0,0,0],"kbVersion":2} -->
 <!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-46-c","kbVersion":2} -->
 <div class="wp-block-kadence-column kadence-columnpd-documentaires-46-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h24","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h24"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-portrait.jpg" alt="Jean Raoul. Photographie d'identité, restaurée." class="kb-img"/></figure>
+<figure class="wp-block-kadence-image kb-imagepd-documentaires-h24"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-portrait-nb.jpg" alt="Jean Raoul. Photographie d'identité, restaurée." class="kb-img"/></figure>
 <!-- /wp:kadence/image -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h25","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h25","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h25 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h25">Jean Raoul</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h26","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h26","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h26 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h26">Photographie d'identité, restaurée.</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-53-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-53-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h27","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h27 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h27">En développement · Documentaire, livre illustré, cinéma</p>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-49-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-documentaires-49-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h27","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h27 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h27">En développement · Film documentaire et livre</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h28","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",8,""],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h28","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
 <h2 class="kt-adv-headingpd-documentaires-h28 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h28">Carnets d'exil</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h29","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",24,""],"htmlTag":"p","fontSize":[1.3,1.2,1.1],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h29 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h29">Jean Raoul, cheminot lorrain requis pour l'Allemagne, 1942-1944</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h29","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",24,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.3,1.2,1.1],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h29 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h29">Jean Raoul, requis à Magdebourg, 1942-1945</p>
 <!-- /wp:kadence/advancedheading -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
-<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Le 13 octobre 1942, vers 15 heures, une affiche est apposée au dépôt de Blainville : la première liste des requis pour l'Allemagne. Sept noms, dont celui de Jean Raoul, ajusteur au dépôt. Le 12 novembre, il quitte Nancy pour le dépôt de Magdebourg.</p>
+<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Jean Raoul, cheminot de Lunéville, est requis en octobre 1942 pour travailler en Allemagne. À Magdebourg, il répare des locomotives, note 562 alertes aériennes et remplit deux carnets, jusqu'à son retour en mai 1945. C'était mon grand-père. Un film documentaire et un livre sont en développement.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
-<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Pendant deux ans, il tient un carnet. Les camarades, le travail, les permissions, les prisonniers russes, puis les bombardements de Magdebourg, le débarquement, l'attentat contre Hitler. Une écriture sobre, précise, parfois ironique, au jour le jour, jusqu'au 6 octobre 1944.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.0625rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#a9b6c0"}}} -->
-<p class="has-text-color" style="color:#a9b6c0;margin-top:0;margin-bottom:1.1rem;font-size:1.0625rem;line-height:1.65">Jean Raoul était mon grand-père. Ses carnets viennent d'être entièrement numérisés et transcrits. J'en fais un documentaire, et pourquoi pas un livre illustré puis un film de cinéma.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h30","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h30","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","fontStyle":"italic","margin":[0,"",6,""],"padding":[0,0,0,16],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.35,1.25,1.15],"fontHeight":[1.35,"",""],"borderStyle":[{"top":["","",""],"right":["","",""],"bottom":["","",""],"left":["#c8b287","solid",2],"unit":"px"}]} -->
 <p class="kt-adv-headingpd-documentaires-h30 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h30">« C'était la 1re liste des requis pour l'Allemagne. Elle comprenait 7 noms dont le mien. Cette fois, plus de doute, c'est bien vrai. »</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h31","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h31","color":"palette4","sizeType":"rem","typography":"IBM Plex Mono","fontWeight":"400","margin":[0,"",22,""],"padding":[0,0,0,18],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.8,"",""],"fontHeight":[1.6,"",""]} -->
 <p class="kt-adv-headingpd-documentaires-h31 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h31">Jean Raoul, Carnet d'exil n° 1, novembre 1942</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-<!-- /wp:kadence/rowlayout -->
-
-<!-- wp:spacer {"height":"48px"} -->
-<div style="height:48px" aria-hidden="true" class="wp-block-spacer"></div>
-<!-- /wp:spacer -->
-
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-55-r","columns":3,"tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[40,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-47-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-47-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h32","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h32"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-titre.jpg" alt="Vendredi 13 novembre 1942. La première page du carnet d'exil n° 1." class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h33","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h33 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h33">Vendredi 13 novembre 1942</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h34","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h34 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h34">La première page du carnet d'exil n° 1.</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-48-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-48-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h35","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h35"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-escadrille.jpg" alt="Service militaire. Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune." class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h36","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h36 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h36">Service militaire</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h37","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h37 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h37">Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune.</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-49-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-49-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h38","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h38"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-designation-1942.jpg" alt="31 octobre 1942. « En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »" class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h39","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h39 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h39">31 octobre 1942</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h40","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h40 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h40">« En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-50-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-50-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h41","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h41"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-magdebourg.jpg" alt="Magdebourg. Jean Raoul devant les baraquements." class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h42","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h42 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h42">Magdebourg</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h43","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h43 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h43">Jean Raoul devant les baraquements.</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-51-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-51-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h44","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h44"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-1944.jpg" alt="Magdebourg, 4 août 1944. Jean Raoul et ses camarades." class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h45","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h45 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h45">Magdebourg, 4 août 1944</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h46","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h46 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h46">Jean Raoul et ses camarades.</p>
-<!-- /wp:kadence/advancedheading --></div></div>
-<!-- /wp:kadence/column -->
-
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-52-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-52-c"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"pd-documentaires-h47","marginDesktop":[0,0,10,0],"borderRadius":[2,2,2,2]} -->
-<figure class="wp-block-kadence-image kb-imagepd-documentaires-h47"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" alt="Magdebourg. Entre camarades requis." class="kb-img"/></figure>
-<!-- /wp:kadence/image -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h48","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h48 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h48">Magdebourg</p>
-<!-- /wp:kadence/advancedheading -->
-
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h49","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h49 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h49">Entre camarades requis.</p>
-<!-- /wp:kadence/advancedheading --></div></div>
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"10_ffea5c-1e","margin":[{"desk":[8,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns10_ffea5c-1e"><!-- wp:kadence/singlebtn {"uniqueID":"10_7ff50e-a2","text":"Voir la page Carnets d'exil","link":"/carnets-dexil/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- /wp:kadence/advancedbtn --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-documentaires-60-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-documentaires-61-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-documentaires-61-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h50","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h50 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h50">En écriture</p>
+<!-- wp:kadence/rowlayout {"uniqueID":"10_effff4-a8","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette8","align":"full","textColor":"palette3","tabletPadding":[72,"",72,""],"maxWidthUnit":"rem","padding":[96,"",96,""],"mobilePadding":[56,"",56,""],"borderStyle":[{"top":["#2c3a49","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"10_f37374-b4","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column10_f37374-b4"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h32","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h32 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h32">En écriture</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h51","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
-<h2 class="kt-adv-headingpd-documentaires-h51 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h51">Une dizaine de projets</h2>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h33","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[3.2,2.6,2.1],"fontHeight":[1.1,"",""]} -->
+<h2 class="kt-adv-headingpd-documentaires-h33 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h33">Une dizaine de projets</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h52","color":"palette4","sizeType":"rem","margin":[0,"",8,""],"htmlTag":"p","fontSize":[1.0625,"",""],"fontHeight":[1.6,"",""],"maxWidth":[672,"",""]} -->
-<p class="kt-adv-headingpd-documentaires-h52 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h52">Ces dernières semaines, une dizaine de projets de documentaires ont pris forme. Producteurs, diffuseurs, fondations : parlons-en.</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-documentaires-h34","color":"palette4","sizeType":"rem","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.0625,"",""],"fontHeight":[1.6,"",""],"maxWidth":[672,"",""]} -->
+<p class="kt-adv-headingpd-documentaires-h34 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-documentaires-h34">Ces dernières semaines, une dizaine de projets de documentaires ont pris forme. Producteurs, diffuseurs, fondations : parlons-en.</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"pd-documentaires-58-g","margin":[{"desk":[32,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
-<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btnspd-documentaires-58-g"><!-- wp:kadence/singlebtn {"uniqueID":"pd-documentaires-59-b","text":"Parler d'un projet","link":"/contact/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"10_5ef927-0a","margin":[{"desk":[32,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns10_5ef927-0a"><!-- wp:kadence/singlebtn {"uniqueID":"10_eb5f24-aa","text":"Parler d'un projet","link":"/contact/","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ece8df","background":"palette1","colorHover":"#ece8df","backgroundHover":"palette2","borderStyle":[{"top":["#a3302f","solid",1],"right":["#a3302f","solid",1],"bottom":["#a3302f","solid",1],"left":["#a3302f","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#c0403d","solid",1],"right":["#c0403d","solid",1],"bottom":["#c0403d","solid",1],"left":["#c0403d","solid",1],"unit":"px"}],"borderRadius":[2,2,2,2],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
 <!-- /wp:kadence/advancedbtn --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Documentaires d'auteur pour la télévision et pour les fondations : Classe Défense, La nuit leur appartient, Chroniques du 93, Voix d'Amazonie, portraits d'anciens.]]></excerpt:encoded>
-		<wp:post_id>12</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>10</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:27:48]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:27:48]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[documentaires]]></wp:post_name>
@@ -2789,7 +2695,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[EDR]]></title>
 		<link>https://pascaldupont.fr/edr/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/edr/</guid>
 		<description></description>
@@ -2913,11 +2819,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Les films officiels du show daily d'Eurosatory 2022, pour European Defense Review, partenaire média du salon.]]></excerpt:encoded>
-		<wp:post_id>13</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>11</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[edr]]></wp:post_name>
@@ -2991,7 +2897,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Films]]></title>
 		<link>https://pascaldupont.fr/films/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/films/</guid>
 		<description></description>
@@ -4105,11 +4011,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Documentaires pour la télévision, portraits de témoins, films de mémoire, films de défense et d'entreprise, clips. Chaque vignette ouvre le film.]]></excerpt:encoded>
-		<wp:post_id>14</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:55:57]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:55:57]]></wp:post_modified_gmt>
+		<wp:post_id>12</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[films]]></wp:post_name>
@@ -4175,65 +4081,79 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Histoire]]></title>
 		<link>https://pascaldupont.fr/histoire/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/histoire/</guid>
 		<description></description>
-		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-1-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-2-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-histoire-2-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h1","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h1">Mémoire combattante</p>
+		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"13_98fdef-90","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[72,"",48,""],"maxWidthUnit":"rem","padding":[88,"",56,""],"mobilePadding":[48,"",32,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"13_0df435-9a","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column13_0df435-9a"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"13_cc102f-50","color":"palette5","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-heading13_cc102f-50 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_cc102f-50">Mémoire combattante</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"pd-histoire-h2","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
-<h1 class="kt-adv-headingpd-histoire-h2 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h2">Histoire</h1>
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"13_039cd2-87","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",20,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[4.4,3.4,2.6],"fontHeight":[1.1,"",""],"maxWidth":[880,"",""]} -->
+<h1 class="kt-adv-heading13_039cd2-87 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_039cd2-87">Histoire</h1>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h3","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h3">La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes, et d'autres travaux à venir.</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"13_de0828-af","color":"palette4","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.15,"",""],"fontHeight":[1.6,"",""],"maxWidth":[720,"",""]} -->
+<p class="kt-adv-heading13_de0828-af wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_de0828-af">La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes, et d'autres travaux à venir.</p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->
 
-<!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-6-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-7-c","kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-histoire-7-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-5-r","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-3-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-histoire-3-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h4","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
-<h2 class="kt-adv-headingpd-histoire-h4 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h4">L'histoire du régiment, en chapitres</h2>
+<!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-7-s","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"palette9","align":"full","textColor":"palette3","tabletPadding":[24,"",72,""],"maxWidthUnit":"rem","padding":[24,"",96,""],"mobilePadding":[16,"",56,""],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-8-c","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-histoire-8-c"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"pd-histoire-6-r","columns":3,"tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[48,40,40],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[40,32,0],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"13_d5a4a5-95","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column13_d5a4a5-95"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"13_8dd263-57","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
+<h2 class="kt-adv-heading13_8dd263-57 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_8dd263-57">L'histoire du régiment, en chapitres</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h5","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h5 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h5">Des précurseurs à l'Algérie, en passant par la Seconde Guerre mondiale et l'Indochine : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment.</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"13_ae3f42-ee","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
+<p class="kt-adv-heading13_ae3f42-ee wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_ae3f42-ee">Des précurseurs à l'Algérie, en passant par la Seconde Guerre mondiale et l'Indochine : l'histoire du 1er régiment de chasseurs parachutistes racontée en films, publiés sur les pages officielles du régiment.</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h6","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h6 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-histoire-h6"><a href="/histoire-1er-rcp/">En savoir plus →</a></p>
+<!-- wp:kadence/advancedheading {"uniqueID":"13_080816-68","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-heading13_080816-68 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-heading13_080816-68"><a href="/histoire-1er-rcp/">En savoir plus →</a></p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 
-<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-4-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
-<div class="wp-block-kadence-column kadence-columnpd-histoire-4-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h7","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
-<h2 class="kt-adv-headingpd-histoire-h7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h7">Entretiens avec des vétérans</h2>
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"13_976afe-a5","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column13_976afe-a5"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"13_7e69b2-b8","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
+<h2 class="kt-adv-heading13_7e69b2-b8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_7e69b2-b8">Carnets d'exil</h2>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h8","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h8 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h8">Le capitaine Raymond Locci et le commandant Everrard, parachutistes de la guerre d'Indochine, témoignent face caméra pour l'amicale du 1er RCP.</p>
+<!-- wp:kadence/advancedheading {"uniqueID":"13_a80524-27","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
+<p class="kt-adv-heading13_a80524-27 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading13_a80524-27">Deux carnets, 284 pages, écrits à Magdebourg par un cheminot de Lunéville requis en Allemagne. Un film documentaire et un livre en développement.</p>
 <!-- /wp:kadence/advancedheading -->
 
-<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h9","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
-<p class="kt-adv-headingpd-histoire-h9 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-histoire-h9"><a href="/documentaires/#film-5">En savoir plus →</a></p>
+<!-- wp:kadence/advancedheading {"uniqueID":"13_215ab0-67","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-heading13_215ab0-67 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-heading13_215ab0-67"><a href="/carnets-dexil/">En savoir plus →</a></p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"pd-histoire-5-c","padding":[20,0,0,0],"borderStyle":[{"top":["#c8b287","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-columnpd-histoire-5-c"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h10","color":"palette3","sizeType":"rem","typography":"Newsreader","fontWeight":"400","margin":[0,"",12,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.9,1.7,1.5],"fontHeight":[1.15,"",""]} -->
+<h2 class="kt-adv-headingpd-histoire-h10 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h10">Entretiens avec des vétérans</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h11","color":"palette4","sizeType":"rem","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.55,"",""]} -->
+<p class="kt-adv-headingpd-histoire-h11 wp-block-kadence-advancedheading" data-kb-block="kb-adv-headingpd-histoire-h11">Le capitaine Raymond Locci et le commandant Everrard, parachutistes de la guerre d'Indochine, témoignent face caméra pour l'amicale du 1er RCP.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"pd-histoire-h12","color":"palette3","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","linkStyle":"underline","linkColor":"palette3","linkHoverColor":"palette2","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""]} -->
+<p class="kt-adv-headingpd-histoire-h12 wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-headingpd-histoire-h12"><a href="/documentaires/#film-5">En savoir plus →</a></p>
 <!-- /wp:kadence/advancedheading --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout --></div></div>
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[La mémoire combattante, racontée en films : l'histoire du 1er régiment de chasseurs parachutistes et des entretiens avec des vétérans.]]></excerpt:encoded>
-		<wp:post_id>15</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:55:39]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:55:39]]></wp:post_modified_gmt>
+		<wp:post_id>13</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:27:13]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:27:13]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[histoire]]></wp:post_name>
@@ -4299,7 +4219,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Histoire du 1er RCP]]></title>
 		<link>https://pascaldupont.fr/histoire-1er-rcp/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/histoire-1er-rcp/</guid>
 		<description></description>
@@ -4443,11 +4363,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[L'histoire du 1er régiment de chasseurs parachutistes, racontée en films, chapitre après chapitre.]]></excerpt:encoded>
-		<wp:post_id>16</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:55:25]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:55:25]]></wp:post_modified_gmt>
+		<wp:post_id>14</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[histoire-1er-rcp]]></wp:post_name>
@@ -4513,7 +4433,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Industriels]]></title>
 		<link>https://pascaldupont.fr/industriels/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:50 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/industriels/</guid>
 		<description></description>
@@ -4599,11 +4519,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Des films réalisés pour les industriels de la défense eux-mêmes : Thales, Arquus, l'UNAC et Texelis (KNDS France).]]></excerpt:encoded>
-		<wp:post_id>17</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:50]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:50]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:50]]></wp:post_modified_gmt>
+		<wp:post_id>15</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[industriels]]></wp:post_name>
@@ -4669,7 +4589,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[LAKELAB]]></title>
 		<link>https://pascaldupont.fr/lakelab/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/lakelab/</guid>
 		<description></description>
@@ -4757,11 +4677,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[LAKELAB est la contraction de « FabLab » et de « lac » : un laboratoire d'expérimentation au bord de l'eau. Lucile et moi y menons nos recherches en photographie, cinéma, musique et culture en général.]]></excerpt:encoded>
-		<wp:post_id>18</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>16</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[lakelab]]></wp:post_name>
@@ -4827,7 +4747,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Médias]]></title>
 		<link>https://pascaldupont.fr/medias-defense/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/medias-defense/</guid>
 		<description></description>
@@ -4913,11 +4833,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Collaborations avec les médias de la défense : le magazine Opérationnels et la série sur l'opération Serval.]]></excerpt:encoded>
-		<wp:post_id>19</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>17</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[medias-defense]]></wp:post_name>
@@ -4983,7 +4903,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Mentions légales]]></title>
 		<link>https://pascaldupont.fr/mentions-legales/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/mentions-legales/</guid>
 		<description></description>
@@ -5043,11 +4963,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>20</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>18</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[mentions-legales]]></wp:post_name>
@@ -5113,7 +5033,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Opérationnels]]></title>
 		<link>https://pascaldupont.fr/operationnels/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/operationnels/</guid>
 		<description></description>
@@ -5251,11 +5171,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Films réalisés pour le magazine Opérationnels, et captations de salon depuis 2012.]]></excerpt:encoded>
-		<wp:post_id>21</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>19</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[operationnels]]></wp:post_name>
@@ -5321,7 +5241,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Prestations]]></title>
 		<link>https://pascaldupont.fr/prestations/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/prestations/</guid>
 		<description></description>
@@ -5441,11 +5361,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
-		<wp:post_id>22</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>20</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[prestations]]></wp:post_name>
@@ -5511,7 +5431,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Série Serval]]></title>
 		<link>https://pascaldupont.fr/serie-serval/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/serie-serval/</guid>
 		<description></description>
@@ -5631,11 +5551,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Mali, 2013 : dix-huit films sur l'opération Serval, vus plus de deux millions de fois et repris par la presse.]]></excerpt:encoded>
-		<wp:post_id>23</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>21</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[serie-serval]]></wp:post_name>
@@ -5701,7 +5621,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Texelis / KNDS France]]></title>
 		<link>https://pascaldupont.fr/texelis-knds/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/texelis-knds/</guid>
 		<description></description>
@@ -5761,11 +5681,11 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Un film tourné avec le 1er RCP, dans le cadre du partenariat avec Texelis, aujourd'hui KNDS France.]]></excerpt:encoded>
-		<wp:post_id>24</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>22</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[texelis-knds]]></wp:post_name>
@@ -5831,7 +5751,7 @@ https://www.youtube.com/watch?v=iUGtVSS_B7U
 					<item>
 		<title><![CDATA[Thales]]></title>
 		<link>https://pascaldupont.fr/thales/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/thales/</guid>
 		<description></description>
@@ -6109,11 +6029,11 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Films de présentation réalisés avec Thales et avec le 1er RCP.]]></excerpt:encoded>
-		<wp:post_id>25</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>23</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[thales]]></wp:post_name>
@@ -6195,7 +6115,7 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 					<item>
 		<title><![CDATA[Theatrum Belli]]></title>
 		<link>https://pascaldupont.fr/theatrum-belli/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/theatrum-belli/</guid>
 		<description></description>
@@ -6379,11 +6299,11 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Chez Theatrum Belli : la chaîne Canal TB, Nuntius Belli, et des entretiens avec des experts de la défense.]]></excerpt:encoded>
-		<wp:post_id>26</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>24</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[theatrum-belli]]></wp:post_name>
@@ -6449,7 +6369,7 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 					<item>
 		<title><![CDATA[UNAC]]></title>
 		<link>https://pascaldupont.fr/unac/</link>
-		<pubDate>Sat, 05 Dec 2026 07:52:51 +0000</pubDate>
+		<pubDate>Mon, 28 Dec 2026 15:25:52 +0000</pubDate>
 		<dc:creator><![CDATA[admin]]></dc:creator>
 		<guid isPermaLink="false">https://pascaldupont.fr/unac/</guid>
 		<description></description>
@@ -6509,11 +6429,11 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 <!-- /wp:kadence/column -->
 <!-- /wp:kadence/rowlayout -->]]></content:encoded>
 		<excerpt:encoded><![CDATA[Un film issu du partenariat entre l'UNAC et le 1er régiment de chasseurs parachutistes.]]></excerpt:encoded>
-		<wp:post_id>27</wp:post_id>
-		<wp:post_date><![CDATA[2026-12-05 08:52:51]]></wp:post_date>
-		<wp:post_date_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_date_gmt>
-		<wp:post_modified><![CDATA[2026-12-05 08:52:51]]></wp:post_modified>
-		<wp:post_modified_gmt><![CDATA[2026-12-05 07:52:51]]></wp:post_modified_gmt>
+		<wp:post_id>25</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:25:52]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:25:52]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:25:52]]></wp:post_modified_gmt>
 		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
 		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
 		<wp:post_name><![CDATA[unac]]></wp:post_name>
@@ -6570,6 +6490,376 @@ https://www.youtube.com/watch?v=8yt6AzOWHPk
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[_pd_page]]></wp:meta_key>
 		<wp:meta_value><![CDATA[unac]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							</item>
+					<item>
+		<title><![CDATA[Carnets d'exil]]></title>
+		<link>https://pascaldupont.fr/carnets-dexil/</link>
+		<pubDate>Mon, 28 Dec 2026 15:26:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">https://pascaldupont.fr/?page_id=49</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:kadence/rowlayout {"uniqueID":"49_eb9d3b-d9","tabletLayout":"equal","collapseGutter":"none","columnGutter":"none","colLayout":"equal","htmlTag":"section","bgColor":"#0B1546","bgImg":"/wp-content/themes/kadence-pascal/assets/photos/carnets-dexil-magdebourg-camp-cheminots.jpg","bgImgPosition":"50% 70%","align":"full","firstColumnWidth":56,"secondColumnWidth":44,"textColor":"#ffffff","tabletPadding":[0,0,0,0],"padding":[0,0,0,0],"mobilePadding":[0,0,0,0],"kbVersion":2,"className":"pd-exil pd-exil-tete"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_72e893-58","kbVersion":2,"className":"pd-exil-tete-texte"} -->
+<div class="wp-block-kadence-column kadence-column49_72e893-58 pd-exil-tete-texte"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_814135-ed","color":"#ffffff","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","linkStyle":"underline","linkColor":"#ffffff","linkHoverColor":"#ffffff","fontSize":[0.9,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-retour"} -->
+<p class="kt-adv-heading49_814135-ed pd-exil-retour wp-block-kadence-advancedheading hls-underline" data-kb-block="kb-adv-heading49_814135-ed"><a href="/histoire/">← Histoire</a></p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"level":1,"uniqueID":"49_7364d8-67","markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"className":"screen-reader-text"} -->
+<h1 class="kt-adv-heading49_7364d8-67 screen-reader-text wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_7364d8-67">Carnets d'exil</h1>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/image {"uniqueID":"49_3e4b4e-99","className":"pd-exil-titre"} -->
+<figure class="wp-block-kadence-image kb-image49_3e4b4e-99 pd-exil-titre"><img src="/wp-content/themes/kadence-pascal/assets/photos/carnets-dexil-titre-manuscrit.png" alt="Carnet d'Exil, titre dessiné par Jean Raoul sur la couverture de ses carnets" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_93a56e-e6","color":"#ffffff","sizeType":"rem","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.3,1.15,1.15],"fontHeight":[1.4,"",""],"maxWidth":[560,"",""]} -->
+<p class="kt-adv-heading49_93a56e-e6 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_93a56e-e6">Jean Raoul, cheminot de Lunéville, requis à Magdebourg de novembre 1942 à mai 1945</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_7df032-d1","color":"#ffffff","sizeType":"rem","fontWeight":"500","margin":[0,"",8,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.3,1.15,1.15],"fontHeight":[1.4,"",""],"maxWidth":[560,"",""]} -->
+<p class="kt-adv-heading49_7df032-d1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_7df032-d1">Film documentaire et livre de Pascal Dupont, en développement</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_df0896-18","kbVersion":2,"className":"pd-exil-tete-visage"} -->
+<div class="wp-block-kadence-column kadence-column49_df0896-18 pd-exil-tete-visage"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_913bea-7e","className":"pd-exil-portrait"} -->
+<figure class="wp-block-kadence-image kb-image49_913bea-7e pd-exil-portrait"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-portrait-nb.jpg" alt="Jean Raoul, photographie d'identité, restaurée" class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_57617f-50","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[80,"",56,""],"maxWidthUnit":"rem","padding":[104,"",72,""],"mobilePadding":[56,"",40,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_824f67-1f","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_824f67-1f"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_49a6b7-7d","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_c32f3b-de","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_c32f3b-de"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_e8d703-22","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-heading49_e8d703-22 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_e8d703-22">Mon grand-père avait vingt-huit ans et un métier utile</h2>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_72ad2a-31","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_72ad2a-31"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">En octobre 1942, c'était une mauvaise combinaison. Le 13, une affiche est posée au dépôt de Blainville, en Lorraine : sept cheminots iront travailler en Allemagne, et le nom de Jean Raoul est dans la liste. C'est la Relève, quelques mois avant la loi sur le STO. Vichy échange trois ouvriers qualifiés contre un prisonnier.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Il arrive à Magdebourg le vendredi 13 novembre, béret sur la tête. Personne ne l'attend.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Il y restera deux ans et demi, à réparer des locomotives. Il écrira aussi deux carnets, 284 pages destinées à ses parents, au cas où il ne rentrerait pas. Il est rentré. Les carnets aussi, et il n'en revenait pas lui-même :</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/image {"uniqueID":"49_fb4ad3-ae","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-image49_fb4ad3-ae pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-ouf.png" alt="Par bonheur je les ai ramené moi même. Ouf !!!!" class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_89a02d-73","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",80,""],"maxWidthUnit":"rem","padding":[0,"",104,""],"mobilePadding":[0,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_4ba0f4-bc","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_4ba0f4-bc"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_70b4d0-88","columns":4,"mobileLayout":"two-grid","tabletLayout":"two-grid","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[32,32,28],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[24,20,16],"colLayout":"equal","padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_d969c9-4b","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_d969c9-4b"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_5b80a0-3e","className":"pd-exil-photo"} -->
+<figure class="wp-block-kadence-image kb-image49_5b80a0-3e pd-exil-photo"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-escadrille.jpg" alt="Service militaire. Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune." class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_d16aab-a7","color":"#1E3FA8","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-heading49_d16aab-a7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_d16aab-a7">Service militaire</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_8312ee-e0","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_8312ee-e0 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_8312ee-e0">Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_4674c6-6d","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_4674c6-6d"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_ae4788-65","className":"pd-exil-photo"} -->
+<figure class="wp-block-kadence-image kb-image49_ae4788-65 pd-exil-photo"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-designation-1942.jpg" alt="31 octobre 1942. « En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_1c84f9-78","color":"#1E3FA8","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-heading49_1c84f9-78 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_1c84f9-78">31 octobre 1942</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_21cd7f-e0","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_21cd7f-e0 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_21cd7f-e0">« En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_4b2763-41","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_4b2763-41"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_4b5d59-f6","className":"pd-exil-photo"} -->
+<figure class="wp-block-kadence-image kb-image49_4b5d59-f6 pd-exil-photo"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-titre.jpg" alt="Vendredi 13 novembre 1942. La première page du carnet d'exil n° 1." class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_bff602-08","color":"#1E3FA8","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-heading49_bff602-08 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_bff602-08">Vendredi 13 novembre 1942</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_2b52e7-e7","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_2b52e7-e7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_2b52e7-e7">La première page du carnet d'exil n° 1.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_649196-99","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_649196-99"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_317e1f-4f","className":"pd-exil-photo"} -->
+<figure class="wp-block-kadence-image kb-image49_317e1f-4f pd-exil-photo"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-magdebourg.jpg" alt="Magdebourg. Jean Raoul devant les baraquements." class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_f0552c-8d","color":"#1E3FA8","sizeType":"rem","letterSpacing":0.14,"letterSpacingType":"em","typography":"IBM Plex Mono","fontWeight":"500","margin":[0,"",4,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"textTransform":"uppercase","htmlTag":"p","fontSize":[0.75,"",""],"fontHeight":[1.5,"",""]} -->
+<p class="kt-adv-heading49_f0552c-8d wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_f0552c-8d">Magdebourg</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_52d224-d3","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_52d224-d3 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_52d224-d3">Jean Raoul devant les baraquements.</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_ec8c00-fc","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",16,""],"maxWidthUnit":"rem","padding":[0,"",24,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_545e57-13","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_545e57-13"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_ee2fe1-32","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-heading49_ee2fe1-32 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_ee2fe1-32">Dans les carnets</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_9f80c0-c9","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[36,0,40,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_f48dc6-78","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_f48dc6-78"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"49_30698b-34","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",6,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.2,1.2,1.15],"fontHeight":[1.4,"",""]} -->
+<h3 class="kt-adv-heading49_30698b-34 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_30698b-34">4 juin 1943, en pleine nuit</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Une permission. Trente-cinq gares et quarante-deux heures de train, par la Hollande et la Belgique, pour arriver devant la maison de ses parents. <mark style="background-color:rgba(0, 0, 0, 0);color:#1E3FA8" class="has-inline-color">« la porte s'ouvrait; la même qui, sept mois plus tôt s'était refermée derrière moi... »</mark> Dix jours plus tard, il repart pour l'Allemagne.</p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_cd47b6-4e","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_cd47b6-4e"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_7ce557-8c","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-image49_7ce557-8c pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-coups-de-sonnette.png" alt="trois petits coups de sonnette..." class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_061ec0-22","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[36,0,40,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_790b87-ea","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_790b87-ea"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"49_4feac0-77","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",6,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.2,1.2,1.15],"fontHeight":[1.4,"",""]} -->
+<h3 class="kt-adv-heading49_4feac0-77 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_4feac0-77">9 août 1944</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Un quartier de Magdebourg éventré par les bombes, des gens encore ensevelis dans les caves. Juste en face, les fenêtres sont grandes ouvertes.</p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_cc2a34-81","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_cc2a34-81"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_1ac928-fa","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-image49_1ac928-fa pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-piano.png" alt="quelqu'un tapotait sur un piano!" class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_c674d0-ce","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[36,0,40,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_496e2f-a7","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_496e2f-a7"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"level":3,"uniqueID":"49_b98cb1-81","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",6,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[1.2,1.2,1.15],"fontHeight":[1.4,"",""]} -->
+<h3 class="kt-adv-heading49_b98cb1-81 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_b98cb1-81">24 février 1945</h3>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Entre deux alertes, les huit hommes de la chambre fondent un club de moustachus. Règlement en cinq articles, concours prévu pour le 24 mars. L'article III impose de garder la bacchante jusqu'à la fin des hostilités. Elle tiendra un mois : il fallait bien se moucher, et ménager les mouchoirs.</p>
+<!-- /wp:paragraph --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_c051a0-38","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_c051a0-38"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_8c3de4-3c","className":"pd-exil-main"} -->
+<figure class="wp-block-kadence-image kb-image49_8c3de4-3c pd-exil-main"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-reglement-club-moustaches.png" alt="Règlement du club des moustaquoitsch, en cinq articles, écrit de la main de Jean Raoul en février 1945" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_4c1546-bc","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_4c1546-bc wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_4c1546-bc">Carnet n° 2, février 1945</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_fabbd5-1c","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",80,""],"maxWidthUnit":"rem","padding":[0,"",104,""],"mobilePadding":[0,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_b8250e-3a","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_b8250e-3a"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_47ad8a-08","columns":1,"colLayout":"equal","padding":[48,0,0,0],"borderStyle":[{"top":["#101014","solid",1],"right":["","",""],"bottom":["","",""],"left":["","",""],"unit":"px"}],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_621b83-ce","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_621b83-ce"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_1bf66b-08","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",16,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-heading49_1bf66b-08 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_1bf66b-08">Un cheminot note l'heure</h2>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_7d02d8-6e","color":"#101014","sizeType":"rem","margin":[0,"",24,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1.125,"",""],"fontHeight":[1.65,"",""],"maxWidth":[640,"",""]} -->
+<p class="kt-adv-heading49_7d02d8-6e wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_7d02d8-6e">Jean a relevé les alertes aériennes comme on relève les trains. J'en ai compté 562, de décembre 1942 à avril 1945. Chaque trait bleu est une alerte, chaque trait orange un bombardement de Magdebourg. La nuit est au milieu.</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/image {"uniqueID":"49_2169d0-58","className":"pd-exil-graphe"} -->
+<figure class="wp-block-kadence-image kb-image49_2169d0-58 pd-exil-graphe"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-562-alertes-magdebourg.png" alt="Graphique des 562 alertes aériennes notées par Jean Raoul à Magdebourg entre décembre 1942 et avril 1945, rares en 1943, quotidiennes au printemps 1945" class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_ddf866-a7","color":"#4a5663","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_ddf866-a7 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_ddf866-a7">Relevé fait sur les deux carnets</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_fc34dc-9b","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#1E3FA8","align":"full","textColor":"#ffffff","tabletPadding":[80,"",80,""],"maxWidthUnit":"rem","padding":[104,"",104,""],"mobilePadding":[56,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_df7f4f-6d","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_df7f4f-6d"><div class="kt-inside-inner-col"><!-- wp:kadence/rowlayout {"uniqueID":"49_051e79-5c","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_ab8b95-ff","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_ab8b95-ff"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_48b79f-61","color":"#ffffff","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-heading49_48b79f-61 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_48b79f-61">Un film, et un livre</h2>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_67e2c3-af","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_67e2c3-af"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#ffffff"}}} -->
+<p class="has-text-color" style="color:#ffffff;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Que fait un pays de ceux qu'il a envoyés travailler chez l'ennemi, le jour où ils reviennent ? Le film part de cette question. Le livre donnera les deux carnets en entier, dans l'orthographe de Jean.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#ffffff"}}} -->
+<p class="has-text-color" style="color:#ffffff;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Les carnets sont numérisés et transcrits, mot pour mot. Lucile, ma compagne, y travaille avec moi, et ma mère, Thérèse, la fille de Jean, tient la page Facebook qui porte son nom. Des extraits ont paru dans <em>Guerres &amp; Histoire</em> en 2015. Si un éditeur ou un historien de la période passe par ici, il sera bien reçu.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"49_e8e8da-62","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns49_e8e8da-62"><!-- wp:kadence/singlebtn {"uniqueID":"49_f316fe-91","text":"Demander le dossier","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20demande%20de%20dossier","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#1E3FA8","background":"#ffffff","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#ffffff","solid",1],"right":["#ffffff","solid",1],"bottom":["#ffffff","solid",1],"left":["#ffffff","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- /wp:kadence/advancedbtn -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_ebf876-bb","color":"#ffffff","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
+<p class="kt-adv-heading49_ebf876-bb pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_ebf876-bb">contact@pascaldupont.fr</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_b63b3b-be","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":100,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[0,"",0,""],"maxWidthUnit":"%","padding":[0,"",0,""],"mobilePadding":[0,"",0,""],"kbVersion":2,"className":"pd-exil pd-exil-bord"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_bf758a-43","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_bf758a-43"><div class="kt-inside-inner-col"><!-- wp:kadence/image {"uniqueID":"49_c5e460-bd","className":"pd-exil-large"} -->
+<figure class="wp-block-kadence-image kb-image49_c5e460-bd pd-exil-large"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-magdebourg-visages-a-nommer.jpg" alt="Cinq hommes devant un baraquement à Magdebourg, Jean Raoul est le deuxième en partant de la gauche" class="kb-img"/></figure>
+<!-- /wp:kadence/image --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_4c6216-a6","columns":1,"colLayout":"equal","htmlTag":"section","maxWidth":72,"bgColor":"#ffffff","align":"full","textColor":"#101014","tabletPadding":[14,"",80,""],"maxWidthUnit":"rem","padding":[14,"",104,""],"mobilePadding":[12,"",56,""],"kbVersion":2,"className":"pd-exil"} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_c12c8e-45","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_c12c8e-45"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_c91e63-73","color":"#4a5663","sizeType":"rem","margin":[0,"",56,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_c91e63-73 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_c91e63-73">Magdebourg. Jean Raoul est le deuxième en partant de la gauche</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:kadence/rowlayout {"uniqueID":"49_e460c1-8f","tabletLayout":"row","collapseGutter":"custom","tabletRowGutter":"custom","mobileRowGutter":"custom","customRowGutter":[0,24,20],"columnGutter":"custom","tabletGutter":"custom","mobileGutter":"custom","customGutter":[72,0,0],"colLayout":"equal","firstColumnWidth":42,"secondColumnWidth":58,"padding":[0,0,0,0],"kbVersion":2} -->
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_f17386-8b","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_f17386-8b"><div class="kt-inside-inner-col"><!-- wp:kadence/advancedheading {"uniqueID":"49_e40d4e-f1","color":"#101014","sizeType":"rem","typography":"Hanken Grotesk","fontWeight":"600","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"fontSize":[2.75,2.3,1.9],"fontHeight":[1.12,"",""]} -->
+<h2 class="kt-adv-heading49_e40d4e-f1 wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_e40d4e-f1">Il reste quatre visages sans nom</h2>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+
+<!-- wp:kadence/column {"borderWidth":["","","",""],"uniqueID":"49_8620f1-86","kbVersion":2} -->
+<div class="wp-block-kadence-column kadence-column49_8620f1-86"><div class="kt-inside-inner-col"><!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Sur cette photo prise à Magdebourg, Jean est le deuxième en partant de la gauche. Les quatre autres attendent encore leur nom.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Les carnets citent Chaumont, Ducrocq, Ziefle, Mairesse, Rollot, Roudot, Présidial, Lambert (d'Arras), Gueudet (de Creil), Gabeloteau (de Paris), et Georges Zuberbuhler, prisonnier de guerre de Lunéville. La plupart travaillaient avec lui au dépôt, à Magdebourg ou à Buckau.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/image {"uniqueID":"49_4ad040-ce","className":"pd-exil-seconde"} -->
+<figure class="wp-block-kadence-image kb-image49_4ad040-ce pd-exil-seconde"><img src="/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg" alt="Magdebourg. Entre camarades requis." class="kb-img"/></figure>
+<!-- /wp:kadence/image -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_87af75-df","color":"#4a5663","sizeType":"rem","margin":[0,"",28,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[0.9,"",""],"fontHeight":[1.45,"",""]} -->
+<p class="kt-adv-heading49_87af75-df wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_87af75-df">Magdebourg. Entre camarades requis</p>
+<!-- /wp:kadence/advancedheading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"1.125rem","lineHeight":"1.65"},"spacing":{"margin":{"top":"0","bottom":"1.1rem"}},"color":{"text":"#101014"}}} -->
+<p class="has-text-color" style="color:#101014;margin-top:0;margin-bottom:1.1rem;font-size:1.125rem;line-height:1.65">Si l'un de ces noms est celui de votre père, de votre grand-père ou d'un voisin, écrivez-moi. Une photo au fond d'un tiroir peut suffire.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:kadence/advancedbtn {"hAlign":"left","uniqueID":"49_57986d-75","margin":[{"desk":[16,"",0,""],"tablet":["","","",""],"mobile":["","","",""]}],"gap":[0.9,"",""],"gapUnit":"rem"} -->
+<div class="wp-block-kadence-advancedbtn kb-buttons-wrap kb-btns49_57986d-75"><!-- wp:kadence/singlebtn {"uniqueID":"49_c4a2a6-10","text":"Écrire à Pascal Dupont","link":"mailto:contact@pascaldupont.fr?subject=Carnets%20d%27exil%2C%20un%20nom%20ou%20une%20photo","padding":[0.9,1.5,0.9,1.5],"paddingUnit":"rem","color":"#ffffff","background":"#1E3FA8","colorHover":"#101014","backgroundHover":"#FF5A1F","borderStyle":[{"top":["#1E3FA8","solid",1],"right":["#1E3FA8","solid",1],"bottom":["#1E3FA8","solid",1],"left":["#1E3FA8","solid",1],"unit":"px"}],"borderHoverStyle":[{"top":["#FF5A1F","solid",1],"right":["#FF5A1F","solid",1],"bottom":["#FF5A1F","solid",1],"left":["#FF5A1F","solid",1],"unit":"px"}],"borderRadius":[0,0,0,0],"typography":[{"size":[0.95,"",""],"sizeType":"rem","lineHeight":[1.2,"",""],"lineType":"","letterSpacing":[0.04,"",""],"letterType":"em","textTransform":"","family":"","google":false,"style":"","weight":"500","variant":"","subset":"","loadGoogle":false}]} /--></div>
+<!-- /wp:kadence/advancedbtn -->
+
+<!-- wp:kadence/advancedheading {"uniqueID":"49_fa8a06-e0","color":"#101014","sizeType":"rem","margin":[0,"",0,""],"markBorder":"","markBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"tabletMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"mobileMarkBorderStyles":[{"top":[null,"",""],"right":[null,"",""],"bottom":[null,"",""],"left":[null,"",""],"unit":"px"}],"htmlTag":"p","fontSize":[1,"",""],"fontHeight":[1.6,"",""],"className":"pd-exil-adresse"} -->
+<p class="kt-adv-heading49_fa8a06-e0 pd-exil-adresse wp-block-kadence-advancedheading" data-kb-block="kb-adv-heading49_fa8a06-e0">contact@pascaldupont.fr, 06 86 31 15 96</p>
+<!-- /wp:kadence/advancedheading --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout --></div></div>
+<!-- /wp:kadence/column -->
+<!-- /wp:kadence/rowlayout -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Les carnets de Jean Raoul, cheminot de Lunéville requis en Allemagne de 1942 à 1945. Un film documentaire et un livre en développement, par son petit-fils.]]></excerpt:encoded>
+		<wp:post_id>49</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-28 16:26:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-28 15:26:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-28 16:26:44]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-28 15:26:44]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[carnets-dexil]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+														<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_transparent]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_title]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_layout]]></wp:meta_key>
+		<wp:meta_value><![CDATA[fullwidth]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_sidebar_id]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_content_style]]></wp:meta_key>
+		<wp:meta_value><![CDATA[unboxed]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_vertical_padding]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature]]></wp:meta_key>
+		<wp:meta_value><![CDATA[hide]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_feature_position]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_header]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_footer]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_kad_post_classname]]></wp:meta_key>
+		<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+							<wp:postmeta>
+		<wp:meta_key><![CDATA[_pd_page]]></wp:meta_key>
+		<wp:meta_value><![CDATA[carnets-dexil]]></wp:meta_value>
 		</wp:postmeta>
 							<wp:postmeta>
 		<wp:meta_key><![CDATA[footnotes]]></wp:meta_key>

@@ -825,16 +825,109 @@ def page_documentaires():
             une,
             P.colonne([P.surtitre(pj['surtitre'], marge_bas=8), P.titre(pj['titre'], 2, taille=(3.2, 2.6, 2.1), marge_bas=8),
                        P.ligne(pj['soustitre'], (1.3, 1.2, 1.1), TEXTE, 24, police=SERIF, italique=True)]
-                      + [P.paragraphe(t, DOUX) for t in pj['paragraphes']] + citations(P, [pj['extrait']])),
-        ], layout='equal', firstColumnWidth=38, secondColumnWidth=62, gouttiere=[56, 40, 0], gouttiere_v=[0, 0, 32], verticalAlignment='top'),
-            {'name': 'core/spacer', 'attributes': {'height': '48px'}},
-            P.rangee(imgs[1:], layout='equal', tablette='two-grid', mobile='row', gouttiere=[24, 20, 0], gouttiere_v=[40, 32, 28], columns=3)],
+                      + [P.paragraphe(t, DOUX) for t in pj['paragraphes']] + citations(P, [pj['extrait']])
+                      + [P.boutons([pj['bouton']], marge_haut=8)]),
+        ], layout='equal', firstColumnWidth=38, secondColumnWidth=62, gouttiere=[56, 40, 0], gouttiere_v=[0, 0, 32], verticalAlignment='middle')],
             fond=NUIT if len(c['films']) % 2 else ARDOISE, ancre='carnets-d-exil', bordures=bord))
     e = c['ecriture']
     blocs.append(P.section(P.entete_section(e['surtitre'], e['titre'], e['texte'], marge_bas=8) + [P.boutons([e['bouton']], marge_haut=32)],
                            fond=(NUIT if len(c['films']) % 2 else ARDOISE) if c.get('projet') else (ARDOISE if len(c['films']) % 2 else NUIT),
                            bordures=[{'top': [HEX[LIGNE], 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}]))
     return c['titre'], blocs
+
+
+BLEU, BLEU_NUIT, NOIR, SANS = '#1E3FA8', '#0B1546', '#101014', 'Hanken Grotesk'
+
+
+def page_carnets_dexil():
+    """Page Carnets d'exil : mise en page propre (blanc et bleu d'encre), portrait de Jean Raoul en tête.
+    Les réglages que Kadence ne sait pas faire sont dans assets/site.css (classes pd-exil-*)."""
+    P = Page('carnets-dexil')
+    c = SITE['pages']['carnets-dexil']
+
+    def h2(texte, couleur=NOIR, marge_bas=28):
+        t = P.titre(texte, 2, taille=(2.75, 2.3, 1.9), couleur=couleur, marge_bas=marge_bas, interligne=1.12)
+        t['attributes'].update({'typography': SANS, 'fontWeight': '600'})
+        return t
+
+    def h3(texte):
+        t = P.titre(texte, 3, taille=(1.2, 1.2, 1.15), couleur=NOIR, marge_bas=6, interligne=1.4)
+        t['attributes'].update({'typography': SANS, 'fontWeight': '600'})
+        return t
+
+    def image(im, classe=None):
+        a = {'url': PHOTOS + im['fichier'], 'alt': im.get('alt') or '%s. %s' % (im['lieu'], im['legende'])}
+        if classe:
+            a['className'] = classe
+        return {'name': 'kadence/image', 'attributes': a}
+
+    def legende(texte, couleur=ENCRE_DOUX):
+        return P.ligne(texte, 0.9, couleur, 0, interligne=1.45)
+
+    def texte(paragraphes, couleur=NOIR):
+        rendus = []
+        for x in paragraphes:
+            x = x.replace('[[', '<mark style="background-color:rgba(0, 0, 0, 0);color:%s" class="has-inline-color">' % BLEU).replace(']]', '</mark>')
+            rendus.append(P.paragraphe(x, couleur, taille='1.125rem'))
+        return rendus
+
+    def deux(gauche, droite, **attr):
+        return P.rangee([P.colonne(gauche), P.colonne(droite)], layout='equal', firstColumnWidth=42, secondColumnWidth=58, tablette='row', mobile='row',
+                        gouttiere=[72, 0, 0], gouttiere_v=[0, 24, 20], **attr)
+
+    def bouton(b, inverse=False):
+        g = P.boutons([b], marge_haut=16)
+        clair, fonce = ('#ffffff', BLEU) if inverse else (BLEU, '#ffffff')
+        g['innerBlocks'][0]['attributes'].update({'background': clair, 'color': fonce, 'backgroundHover': '#FF5A1F', 'colorHover': NOIR,
+                                                  'borderStyle': P._bord(clair), 'borderHoverStyle': P._bord('#FF5A1F'), 'borderRadius': [0, 0, 0, 0]})
+        return g
+
+    # En-tête : le titre de la main de Jean sur le camp de Magdebourg, et son visage, entier, à droite.
+    e = c['entete']
+    entete = {'name': 'kadence/rowlayout', 'attributes': {
+        'uniqueID': P.uid('s'), 'kbVersion': 2, 'columns': 2, 'colLayout': 'equal', 'firstColumnWidth': 56, 'secondColumnWidth': 44,
+        'mobileLayout': 'row', 'tabletLayout': 'equal', 'align': 'full', 'htmlTag': 'section', 'bgColor': BLEU_NUIT, 'textColor': '#ffffff',
+        'padding': [0, 0, 0, 0], 'tabletPadding': [0, 0, 0, 0], 'mobilePadding': [0, 0, 0, 0], 'paddingUnit': 'px', 'columnGutter': 'none', 'collapseGutter': 'none',
+        'className': 'pd-exil pd-exil-tete', 'bgImg': PHOTOS + e['fond'], 'bgImgSize': 'cover', 'bgImgPosition': '50% 70%', 'bgImgAttachment': 'scroll', 'bgImgRepeat': 'no-repeat'},
+        'innerBlocks': [
+            P.colonne([P.ligne('<a href="/histoire/">← Histoire</a>', 0.9, '#ffffff', 0, liens=('#ffffff', '#ffffff'), classe='pd-exil-retour'),
+                       {'name': 'kadence/advancedheading', 'attributes': {'content': fr(e['h1']), 'level': 1, 'className': 'screen-reader-text'}},
+                       image({'fichier': e['titre_image'], 'alt': e['titre_alt']}, 'pd-exil-titre')]
+                      + [P.ligne(x, (1.3, 1.15, 1.15), '#ffffff', 8, largeur=560, interligne=1.4, graisse='500') for x in e['lignes']], className='pd-exil-tete-texte'),
+            P.colonne([image({'fichier': e['portrait'], 'alt': e['portrait_alt']}, 'pd-exil-portrait')], className='pd-exil-tete-visage')]}
+
+    def section(enfants, haut=(104, 80, 56), bas=(104, 80, 56), fond='#ffffff', couleur=NOIR):
+        return P.section(enfants, fond=fond, texte=couleur, padding=haut, padding_bas=bas, classe='pd-exil')
+
+    i = c['intro']
+    intro = section([deux([h2(i['titre'])], texte(i['paragraphes']) + [image(i['image'], 'pd-exil-main')])], bas=(72, 56, 40))
+
+    photos = section([P.rangee([P.colonne([image(ph, 'pd-exil-photo'), P.surtitre(ph['lieu'], couleur=BLEU, marge_bas=4), legende(ph['legende'])]) for ph in c['photos']],
+                               layout='equal', tablette='two-grid', mobile='two-grid', gouttiere=[24, 20, 16], gouttiere_v=[32, 32, 28], columns=4)], haut=(0, 0, 0))
+
+    k = c['carnets']
+    filet = [{'top': [NOIR, 'solid', 1], 'right': ['', '', ''], 'bottom': ['', '', ''], 'left': ['', '', ''], 'unit': 'px'}]
+    rangs = [deux([h3(x['titre'])] + texte([x['texte']]),
+                  [image(x['image'], 'pd-exil-main')] + ([legende(x['image']['legende'])] if x['image'].get('legende') else []),
+                  borderStyle=filet, padding=[36, 0, 40, 0], paddingUnit='px') for x in k['extraits']]
+    carnets = section([h2(k['titre'])] + rangs, haut=(0, 0, 0), bas=(24, 16, 0))
+
+    a = c['alertes']
+    alertes = section([P.rangee([P.colonne([h2(a['titre'], marge_bas=16), P.ligne(a['texte'], 1.125, NOIR, 24, largeur=640, interligne=1.65), image(a['image'], 'pd-exil-graphe'),
+                                            legende(a['image']['legende'])])], borderStyle=filet, padding=[48, 0, 0, 0], paddingUnit='px')], haut=(0, 0, 0))
+
+    pj = c['projet']
+    projet = section([deux([h2(pj['titre'], '#ffffff')], texte(pj['paragraphes'], '#ffffff') + [bouton(pj['bouton'], True), P.ligne(pj['adresse'], 1.0, '#ffffff', 0, classe='pd-exil-adresse')])],
+                     fond=BLEU, couleur='#ffffff')
+
+    v = c['visages']
+    photo = P.section([image(v['photo'], 'pd-exil-large')], fond='#ffffff', texte=NOIR, padding=(0, 0, 0), classe='pd-exil pd-exil-bord')
+    photo['attributes'].update({'maxWidth': 100, 'maxWidthUnit': '%'})
+    t = texte(v['paragraphes'])
+    seconde = [image(v['seconde'], 'pd-exil-seconde'), P.ligne(v['seconde']['legende'], 0.9, ENCRE_DOUX, 28, interligne=1.45)]
+    visages = section([P.ligne(v['photo']['legende'], 0.9, ENCRE_DOUX, 56, interligne=1.45),
+                       deux([h2(v['titre'])], t[:2] + seconde + t[2:] + [bouton(v['bouton']), P.ligne(v['adresse'], 1.0, NOIR, 0, classe='pd-exil-adresse')])], haut=(14, 14, 12))
+    return c['titre'], [entete, intro, photos, carnets, alertes, projet, photo, visages]
 
 
 def page_lakelab():
@@ -886,6 +979,7 @@ PAGES = {
     'medias-defense': lambda: page_hub('medias-defense'), 'operationnels': page_operationnels, 'serie-serval': page_serie_serval,
     'theatrum-belli': page_theatrum_belli, 'edr': page_edr,
     'histoire': lambda: page_hub('histoire'), 'histoire-1er-rcp': page_histoire_1er_rcp,
+    'carnets-dexil': page_carnets_dexil,
     'prestations': page_prestations,
     'mentions-legales': lambda: page_legale('mentions-legales'), 'confidentialite': lambda: page_legale('confidentialite'),
 }

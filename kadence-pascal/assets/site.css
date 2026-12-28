@@ -137,3 +137,36 @@ ul.pd-bandeau-noms li { margin: 0; }
 /* Page Documentaires : repères factuels sous le texte (liste pd-faits) */
 ul.pd-faits, .entry-content ul.pd-faits { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid #2c3a49; }
 ul.pd-faits li { margin: 0; padding: .55rem 0; border-bottom: 1px solid #2c3a49; font-size: .95rem; color: #a9b6c0; }
+
+/* Page Carnets d'exil : blanc et bleu d'encre, visage de Jean Raoul dans l'en-tête (classes pd-exil-*) */
+.pd-exil .kb-img { display: block; }
+.pd-exil mark.has-inline-color { border-bottom: 0; font-weight: 500; }
+.pd-exil-tete .pd-exil-tete-texte { display: flex; flex-direction: column; justify-content: flex-start; }
+.pd-exil-tete .pd-exil-tete-texte > .kt-inside-inner-col { display: flex; flex: 1 0 auto; flex-direction: column; justify-content: flex-start; width: 100%; padding: clamp(24px, 3vw, 40px) clamp(20px, 4vw, 56px) clamp(28px, 4vw, 48px); background: linear-gradient(rgba(11, 21, 70, 0) 45%, rgba(11, 21, 70, .92) 88%); }
+.pd-exil-tete .pd-exil-titre { margin: clamp(16px, 3vw, 36px) 0 auto !important; padding-bottom: 48px; }
+.pd-exil-tete .pd-exil-titre img { width: min(760px, 100%); height: auto; }
+.pd-exil-tete .pd-exil-retour a { text-decoration: none; }
+.pd-exil-tete .pd-exil-retour a:hover { text-decoration: underline; }
+.pd-exil-tete .pd-exil-tete-visage > .kt-inside-inner-col, .pd-exil-tete .pd-exil-portrait { height: 100%; margin: 0; }
+.pd-exil-tete .pd-exil-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+.pd-exil .pd-exil-main img { width: min(620px, 100%); height: auto; }
+.pd-exil .pd-exil-photo { margin-bottom: 14px; }
+.pd-exil .pd-exil-photo img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; object-position: 50% 0; filter: grayscale(1); }
+.pd-exil .pd-exil-seconde { margin: 12px 0 10px; }
+.pd-exil .pd-exil-seconde img { width: min(420px, 100%); height: auto; filter: grayscale(1); }
+.pd-exil .pd-exil-large, .pd-exil .pd-exil-large img { width: 100%; margin: 0; }
+.pd-exil-bord > .kt-row-column-wrap { padding-left: 0 !important; padding-right: 0 !important; max-width: none; }
+.pd-exil .pd-exil-adresse { margin-top: 14px !important; }
+.pd-exil .pd-exil-graphe { overflow-x: auto; margin-bottom: 10px; }
+.pd-exil .pd-exil-graphe img { width: 100%; min-width: 820px; max-width: none; height: auto; }
+@media (min-width: 768px) {
+	.pd-exil-tete > .kt-row-column-wrap { min-height: clamp(560px, 86vh, 860px); align-content: stretch; grid-template-rows: 1fr; }
+	.pd-exil-tete .pd-exil-tete-visage { position: relative; }
+	.pd-exil-tete .pd-exil-portrait { position: absolute; inset: 0; }
+}
+@media (max-width: 767px) {
+	.pd-exil-tete .pd-exil-tete-visage { order: -1; }
+	.pd-exil-tete .pd-exil-portrait img { aspect-ratio: 6 / 7; }
+	.pd-exil-tete .pd-exil-titre { margin-top: 12px !important; padding-bottom: 28px; }
+	.pd-exil .pd-exil-graphe::before { content: "Faites glisser pour voir la suite \2192"; position: sticky; left: 0; display: inline-block; margin-bottom: 8px; font-size: .9rem; color: #4a5663; }
+}

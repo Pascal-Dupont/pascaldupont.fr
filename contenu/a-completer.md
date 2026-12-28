@@ -83,3 +83,9 @@
 - [x] EDR (European Defense Review) : nouvelle page dans le sous-menu Médias, avec le showreel et les quatre épisodes du show daily Eurosatory 2022.
 - [x] Opérationnels : correction factuelle — pas de couverture Eurosatory, mais le FED 2021, Milipol 2021 et la relance de la chaîne audiovisuelle. Les entretiens de salon (PGM Précision x2) retirés de cette page, faute de lien établi avec Opérationnels.
 - [x] Documentaires : « Chroniques du 93 » remonté avant « La nuit leur appartient », plus important aux yeux de Pascal.
+
+## Carnets d'exil (page /carnets-dexil/, 28 décembre 2026)
+- [ ] Date de la photo des cinq hommes : l'ancienne section disait « Magdebourg, 4 août 1944 », la nouvelle légende ne donne pas de date. À confirmer avant de la remettre.
+- [ ] Titre manuscrit « Carnet d'Exil » : le « l » final est coupé net à droite dans l'image fournie. Fournir un scan plus large si possible.
+- [ ] Page Facebook au nom de Jean Raoul (tenue par Thérèse) : adresse à fournir pour en faire un lien.
+- [ ] Portrait de Jean Raoul : fichier actuel 740 × 1096. Une version plus grande serait plus nette sur grand écran.

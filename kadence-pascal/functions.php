@@ -313,7 +313,7 @@ function pd_creer_menu( $nom, $elements ) {
 }
 
 // Changer cette valeur à chaque nouvel envoi des pages : le réglage automatique (accueil, menus) est alors refait.
-const PD_VERSION_INSTALLATION = '3.2.0';
+const PD_VERSION_INSTALLATION = '3.3.0';
 
 function pd_installer_site() {
 	$p = pd_synchroniser_pages(); // crée ou met à jour chaque page à partir du thème ; voir plus haut
@@ -390,6 +390,7 @@ function pd_installer_site() {
 				'page'    => $p['histoire'],
 				'enfants' => array(
 					array( 'titre' => 'Histoire du 1er RCP', 'page' => $p['histoire-1er-rcp'] ),
+					array( 'titre' => 'Carnets d\'exil', 'page' => $p['carnets-dexil'] ),
 					array( 'titre' => 'Entretiens avec des vétérans', 'url' => '/documentaires/#film-5' ),
 				),
 			),
@@ -460,6 +461,14 @@ add_action(
 /* Référencement : description et aperçu de partage                    */
 /* ------------------------------------------------------------------ */
 
+// Titre pour les moteurs de recherche, quand il doit différer du titre de la page.
+add_filter(
+	'pre_get_document_title',
+	function ( $titre ) {
+		return is_page( 'carnets-dexil' ) ? 'Carnets d’exil, un requis lorrain à Magdebourg | Pascal Dupont' : $titre;
+	}
+);
+
 // Chaque page peut porter un « extrait » (Réglages de la page) : il sert de description.
 add_action(
 	'init',
@@ -484,8 +493,13 @@ add_action(
 		printf( '<meta property="og:description" content="%s">' . "\n", esc_attr( $description ) );
 		printf( '<meta property="og:url" content="%s">' . "\n", esc_url( get_permalink() ) );
 		printf( '<meta property="og:locale" content="fr_FR">' . "\n" );
-		// Image d'aperçu lors d'un partage : la vignette de « Classe Défense », à défaut d'une photo choisie.
-		printf( '<meta property="og:image" content="%s">' . "\n", esc_url( 'https://i.ytimg.com/vi/nPQhUB8pEj8/hqdefault.jpg' ) );
+		// Image d'aperçu lors d'un partage : celle de la page si elle en a une, sinon la vignette de « Classe Défense ».
+		if ( is_page( 'carnets-dexil' ) ) {
+			printf( '<meta property="og:image" content="%s">' . "\n", esc_url( get_stylesheet_directory_uri() . '/assets/photos/carnets-dexil-partage-1200x630.jpg' ) );
+			echo '<meta property="og:image:width" content="1200">' . "\n" . '<meta property="og:image:height" content="630">' . "\n";
+		} else {
+			printf( '<meta property="og:image" content="%s">' . "\n", esc_url( 'https://i.ytimg.com/vi/nPQhUB8pEj8/hqdefault.jpg' ) );
+		}
 		printf( '<meta name="twitter:card" content="summary_large_image">' . "\n" );
 		if ( is_front_page() ) {
 			// Fiche « personne » pour les moteurs de recherche.

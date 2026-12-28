@@ -2911,7 +2911,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-documentaires-56-s",
+    "uniqueID": "pd-documentaires-51-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -2971,7 +2971,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-documentaires-57-c",
+      "uniqueID": "pd-documentaires-52-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -2984,7 +2984,7 @@
       {
        "name": "kadence/rowlayout",
        "attributes": {
-        "uniqueID": "pd-documentaires-54-r",
+        "uniqueID": "pd-documentaires-50-r",
         "kbVersion": 2,
         "columns": 2,
         "colLayout": "equal",
@@ -3016,7 +3016,7 @@
         "rowGutterType": "px",
         "firstColumnWidth": 38,
         "secondColumnWidth": 62,
-        "verticalAlignment": "top"
+        "verticalAlignment": "middle"
        },
        "innerBlocks": [
         {
@@ -3035,7 +3035,7 @@
           {
            "name": "kadence/image",
            "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-portrait.jpg",
+            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-portrait-nb.jpg",
             "alt": "Jean Raoul. Photographie d'identité, restaurée.",
             "borderRadius": [
              2,
@@ -3121,7 +3121,7 @@
         {
          "name": "kadence/column",
          "attributes": {
-          "uniqueID": "pd-documentaires-53-c",
+          "uniqueID": "pd-documentaires-49-c",
           "kbVersion": 2,
           "borderWidth": [
            "",
@@ -3134,7 +3134,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "En développement · Documentaire, livre illustré, cinéma",
+            "content": "En développement · Film documentaire et livre",
             "htmlTag": "p",
             "typography": "IBM Plex Mono",
             "googleFont": false,
@@ -3199,7 +3199,7 @@
           {
            "name": "kadence/advancedheading",
            "attributes": {
-            "content": "Jean Raoul, cheminot lorrain requis pour l'Allemagne, 1942-1944",
+            "content": "Jean Raoul, requis à Magdebourg, 1942-1945",
             "htmlTag": "p",
             "fontSize": [
              1.3,
@@ -3231,49 +3231,7 @@
           {
            "name": "core/paragraph",
            "attributes": {
-            "content": "Le 13 octobre 1942, vers 15 heures, une affiche est apposée au dépôt de Blainville : la première liste des requis pour l'Allemagne. Sept noms, dont celui de Jean Raoul, ajusteur au dépôt. Le 12 novembre, il quitte Nancy pour le dépôt de Magdebourg.",
-            "style": {
-             "typography": {
-              "fontSize": "1.0625rem",
-              "lineHeight": "1.65"
-             },
-             "spacing": {
-              "margin": {
-               "top": "0",
-               "bottom": "1.1rem"
-              }
-             },
-             "color": {
-              "text": "#a9b6c0"
-             }
-            }
-           }
-          },
-          {
-           "name": "core/paragraph",
-           "attributes": {
-            "content": "Pendant deux ans, il tient un carnet. Les camarades, le travail, les permissions, les prisonniers russes, puis les bombardements de Magdebourg, le débarquement, l'attentat contre Hitler. Une écriture sobre, précise, parfois ironique, au jour le jour, jusqu'au 6 octobre 1944.",
-            "style": {
-             "typography": {
-              "fontSize": "1.0625rem",
-              "lineHeight": "1.65"
-             },
-             "spacing": {
-              "margin": {
-               "top": "0",
-               "bottom": "1.1rem"
-              }
-             },
-             "color": {
-              "text": "#a9b6c0"
-             }
-            }
-           }
-          },
-          {
-           "name": "core/paragraph",
-           "attributes": {
-            "content": "Jean Raoul était mon grand-père. Ses carnets viennent d'être entièrement numérisés et transcrits. J'en fais un documentaire, et pourquoi pas un livre illustré puis un film de cinéma.",
+            "content": "Jean Raoul, cheminot de Lunéville, est requis en octobre 1942 pour travailler en Allemagne. À Magdebourg, il répare des locomotives, note 562 alertes aériennes et remplit deux carnets, jusqu'à son retour en mai 1945. C'était mon grand-père. Un film documentaire et un livre sont en développement.",
             "style": {
              "typography": {
               "fontSize": "1.0625rem",
@@ -3392,644 +3350,150 @@
             "paddingType": "px",
             "uniqueID": "pd-documentaires-h31"
            }
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "name": "core/spacer",
-       "attributes": {
-        "height": "48px"
-       }
-      },
-      {
-       "name": "kadence/rowlayout",
-       "attributes": {
-        "uniqueID": "pd-documentaires-55-r",
-        "kbVersion": 2,
-        "columns": 3,
-        "colLayout": "equal",
-        "mobileLayout": "row",
-        "padding": [
-         0,
-         0,
-         0,
-         0
-        ],
-        "paddingUnit": "px",
-        "tabletLayout": "two-grid",
-        "columnGutter": "custom",
-        "tabletGutter": "custom",
-        "mobileGutter": "custom",
-        "customGutter": [
-         24,
-         20,
-         0
-        ],
-        "gutterType": "px",
-        "collapseGutter": "custom",
-        "tabletRowGutter": "custom",
-        "mobileRowGutter": "custom",
-        "customRowGutter": [
-         40,
-         32,
-         28
-        ],
-        "rowGutterType": "px"
-       },
-       "innerBlocks": [
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-47-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-carnet-titre.jpg",
-            "alt": "Vendredi 13 novembre 1942. La première page du carnet d'exil n° 1.",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h32"
-           }
           },
           {
-           "name": "kadence/advancedheading",
+           "name": "kadence/advancedbtn",
            "attributes": {
-            "content": "Vendredi 13 novembre 1942",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h33"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "La première page du carnet d'exil n° 1.",
-            "htmlTag": "p",
-            "fontSize": [
+            "uniqueID": "pd-documentaires-47-g",
+            "hAlign": "left",
+            "gap": [
              0.9,
              "",
              ""
             ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
+            "gapUnit": "rem",
             "margin": [
-             0,
-             "",
-             0,
-             ""
+             {
+              "desk": [
+               8,
+               "",
+               0,
+               ""
+              ],
+              "tablet": [
+               "",
+               "",
+               "",
+               ""
+              ],
+              "mobile": [
+               "",
+               "",
+               "",
+               ""
+              ]
+             }
             ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h34"
-           }
-          }
-         ]
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-48-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-escadrille.jpg",
-            "alt": "Service militaire. Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune.",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h35"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Service militaire",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h36"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Mécanicien aérien, devant l'insigne de la 4e escadrille : un hibou perché sur un croissant de lune.",
-            "htmlTag": "p",
-            "fontSize": [
-             0.9,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             0,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h37"
-           }
-          }
-         ]
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-49-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-designation-1942.jpg",
-            "alt": "31 octobre 1942. « En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h38"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "31 octobre 1942",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h39"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "« En vue d'assurer la relève des prisonniers, vous êtes désigné pour aller travailler en Allemagne. »",
-            "htmlTag": "p",
-            "fontSize": [
-             0.9,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             0,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h40"
-           }
-          }
-         ]
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-50-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-magdebourg.jpg",
-            "alt": "Magdebourg. Jean Raoul devant les baraquements.",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h41"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Magdebourg",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h42"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Jean Raoul devant les baraquements.",
-            "htmlTag": "p",
-            "fontSize": [
-             0.9,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             0,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h43"
-           }
-          }
-         ]
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-51-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-camarades-1944.jpg",
-            "alt": "Magdebourg, 4 août 1944. Jean Raoul et ses camarades.",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h44"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Magdebourg, 4 août 1944",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h45"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Jean Raoul et ses camarades.",
-            "htmlTag": "p",
-            "fontSize": [
-             0.9,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             0,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h46"
-           }
-          }
-         ]
-        },
-        {
-         "name": "kadence/column",
-         "attributes": {
-          "uniqueID": "pd-documentaires-52-c",
-          "kbVersion": 2,
-          "borderWidth": [
-           "",
-           "",
-           "",
-           ""
-          ]
-         },
-         "innerBlocks": [
-          {
-           "name": "kadence/image",
-           "attributes": {
-            "url": "/wp-content/themes/kadence-pascal/assets/photos/jean-raoul-cinq-camarades.jpg",
-            "alt": "Magdebourg. Entre camarades requis.",
-            "borderRadius": [
-             2,
-             2,
-             2,
-             2
-            ],
-            "borderRadiusUnit": "px",
-            "marginDesktop": [
-             0,
-             0,
-             10,
-             0
-            ],
-            "marginUnit": "px",
-            "uniqueID": "pd-documentaires-h47"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Magdebourg",
-            "htmlTag": "p",
-            "typography": "IBM Plex Mono",
-            "googleFont": false,
-            "fontWeight": "500",
-            "fontSize": [
-             0.75,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "letterSpacing": 0.14,
-            "letterSpacingType": "em",
-            "textTransform": "uppercase",
-            "color": "palette5",
-            "margin": [
-             0,
-             "",
-             4,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h48"
-           }
-          },
-          {
-           "name": "kadence/advancedheading",
-           "attributes": {
-            "content": "Entre camarades requis.",
-            "htmlTag": "p",
-            "fontSize": [
-             0.9,
-             "",
-             ""
-            ],
-            "sizeType": "rem",
-            "fontHeight": [
-             1.5,
-             "",
-             ""
-            ],
-            "fontHeightType": "",
-            "color": "palette4",
-            "margin": [
-             0,
-             "",
-             0,
-             ""
-            ],
-            "marginType": "px",
-            "uniqueID": "pd-documentaires-h49"
-           }
+            "marginUnit": "px"
+           },
+           "innerBlocks": [
+            {
+             "name": "kadence/singlebtn",
+             "attributes": {
+              "uniqueID": "pd-documentaires-48-b",
+              "text": "Voir la page Carnets d'exil",
+              "link": "/carnets-dexil/",
+              "borderRadius": [
+               2,
+               2,
+               2,
+               2
+              ],
+              "borderRadiusUnit": "px",
+              "padding": [
+               0.9,
+               1.5,
+               0.9,
+               1.5
+              ],
+              "paddingUnit": "rem",
+              "typography": [
+               {
+                "size": [
+                 0.95,
+                 "",
+                 ""
+                ],
+                "sizeType": "rem",
+                "lineHeight": [
+                 1.2,
+                 "",
+                 ""
+                ],
+                "lineType": "",
+                "letterSpacing": [
+                 0.04,
+                 "",
+                 ""
+                ],
+                "letterType": "em",
+                "textTransform": "",
+                "family": "",
+                "google": false,
+                "style": "",
+                "weight": "500",
+                "variant": "",
+                "subset": "",
+                "loadGoogle": false
+               }
+              ],
+              "color": "#ece8df",
+              "background": "palette1",
+              "colorHover": "#ece8df",
+              "backgroundHover": "palette2",
+              "borderStyle": [
+               {
+                "top": [
+                 "#a3302f",
+                 "solid",
+                 1
+                ],
+                "right": [
+                 "#a3302f",
+                 "solid",
+                 1
+                ],
+                "bottom": [
+                 "#a3302f",
+                 "solid",
+                 1
+                ],
+                "left": [
+                 "#a3302f",
+                 "solid",
+                 1
+                ],
+                "unit": "px"
+               }
+              ],
+              "borderHoverStyle": [
+               {
+                "top": [
+                 "#c0403d",
+                 "solid",
+                 1
+                ],
+                "right": [
+                 "#c0403d",
+                 "solid",
+                 1
+                ],
+                "bottom": [
+                 "#c0403d",
+                 "solid",
+                 1
+                ],
+                "left": [
+                 "#c0403d",
+                 "solid",
+                 1
+                ],
+                "unit": "px"
+               }
+              ]
+             }
+            }
+           ]
           }
          ]
         }
@@ -4042,7 +3506,7 @@
   {
    "name": "kadence/rowlayout",
    "attributes": {
-    "uniqueID": "pd-documentaires-60-s",
+    "uniqueID": "pd-documentaires-55-s",
     "kbVersion": 2,
     "columns": 1,
     "colLayout": "equal",
@@ -4101,7 +3565,7 @@
     {
      "name": "kadence/column",
      "attributes": {
-      "uniqueID": "pd-documentaires-61-c",
+      "uniqueID": "pd-documentaires-56-c",
       "kbVersion": 2,
       "borderWidth": [
        "",
@@ -4142,7 +3606,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-documentaires-h50"
+        "uniqueID": "pd-documentaires-h32"
        }
       },
       {
@@ -4173,7 +3637,7 @@
          ""
         ],
         "marginType": "px",
-        "uniqueID": "pd-documentaires-h51"
+        "uniqueID": "pd-documentaires-h33"
        }
       },
       {
@@ -4207,13 +3671,13 @@
          ""
         ],
         "maxWidthType": "px",
-        "uniqueID": "pd-documentaires-h52"
+        "uniqueID": "pd-documentaires-h34"
        }
       },
       {
        "name": "kadence/advancedbtn",
        "attributes": {
-        "uniqueID": "pd-documentaires-58-g",
+        "uniqueID": "pd-documentaires-53-g",
         "hAlign": "left",
         "gap": [
          0.9,
@@ -4249,7 +3713,7 @@
         {
          "name": "kadence/singlebtn",
          "attributes": {
-          "uniqueID": "pd-documentaires-59-b",
+          "uniqueID": "pd-documentaires-54-b",
           "text": "Parler d'un projet",
           "link": "/contact/",
           "borderRadius": [
